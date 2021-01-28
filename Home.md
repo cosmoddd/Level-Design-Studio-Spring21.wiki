@@ -1,3 +1,9 @@
 Welcome to the Level-Design-Studio-Spring21 wiki!
 
-More info coming soon...
+**Useful Terminology:**
+
+
+
+**Useful Links:**
+
+https://level-design.org
