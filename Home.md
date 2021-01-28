@@ -36,3 +36,5 @@ https://level-design.org
 
 **whiteboxing** - see: greybox (this is also a software dev testing term, not dreictly related)
 
+**Weenie** - big visual landmark you can see from anywhere
+
