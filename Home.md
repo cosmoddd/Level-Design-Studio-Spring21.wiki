@@ -34,7 +34,7 @@ https://level-design.org
 
 **RealtimeCSG** - 3rd Party Open-Source Level Editor for editing shapes inside Unity using CSG techniques familiar to the Hammer workflow.
 
-**whiteboxing** - see: greybox (this is also a software dev testing term, not dreictly related)
+**whiteboxing** - see: greybox (this is also a software dev testing term, not directly related)
 
 **Weenie** - big visual landmark you can see from anywhere
 
