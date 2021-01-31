@@ -1,3 +1,5 @@
+**CHECK YOUR NYU GMAIL ACCOUNT FOR A COLLABORATION INVITE.**
+
 Welcome to the Level-Design-Studio-Spring21 wiki.  Here we will provide a variety of useful tools for you to use in your level design practice.  This is also the space for you to keep up your devlog work.  
 
 ## Useful Links
