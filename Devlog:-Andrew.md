@@ -13,4 +13,4 @@ there's a kind of interesting little story behind this:
 
 The Denton house was originally a colonial farmhouse that was converted to a "Georgian-Style Mansion" in the 1800s. After WWI the building served as a funeral home, and then as several restaurants before the plot of land was bought by McDonalds in the 80s. The Original plan was to demolish the structure and build a franchise, but the residents of New Hyde Park managed to get the building a historical designation. Unable to knock it down, McDonald's just slapped a drive-thru on the back and converted the building into a McDonald's franchise, preserving the majority of both the interior and exterior. 
 
-
+I would say that the general uniformity of McDonald's restaurants is there to reinforce the idea of McDonald's as more of a service than an experience. To give it an instant recognizability, like a phonebooth or a fire hydrant. You know exactly what it's for and what it is because there's some standard around the way that they generally appear. Mc
