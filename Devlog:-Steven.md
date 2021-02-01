@@ -7,3 +7,5 @@ Personally speaking, I am more interested in how Wittkower abstracted everything
 
 #2: Can you think of a building where you live near or visited where its appearance is at odds with its purpose? Where the architectural form clashes with its use? Feel free to riff a bit here. Picture would be nice but optional.
 
+Shanghai South Railway station is an important hub for travelers to switch transportation in Shanghai. It serves most trains to the cities of Zhejiang and the Southern provinces of China. The building looks like a giant UFO laying on the ground, which looks modern and fascinating. However, the circular structure is at odds with its purpose of efficiently sending travelers to ports. When people are inside the building, the looping space would easily make them lose direction. The building doesn't have a corner or end. The lack of landmarks makes it hard for people to locate themselves and quickly find the best route. It causes the result that people who are not familiar with this building would easily miss trains.
+![](https://en.wikipedia.org/wiki/Shanghai_South_railway_station#/media/File:Shanghai_South_Railway_Station_01.jpg)
