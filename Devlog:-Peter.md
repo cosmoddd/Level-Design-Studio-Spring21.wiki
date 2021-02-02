@@ -9,3 +9,4 @@ I think personally I am more interested in Wittkover's abstraction in Alberti's 
 
 2. Can you think of a building where you live near or visited where its appearance is at odds with its purpose? Where the architectural form clashes with its use? Feel free to riff a bit here. Picture would be nice but optional.
 
+During my families annual trip to South Korea, we were visiting Geoungju and we came across this [Starbucks](https://imgur.com/fgu3Jnd) which felt strangely out of place.
