@@ -4,4 +4,5 @@ Devlog 1 - 2/2: Naginsky – Column and Wall
 
 2. Can you think of a building where you live near or visited where its appearance is at odds with its purpose? Where the architectural form clashes with its use? Feel free to riff a bit here. Picture would be nice but optional.
      I live in Shenzhen, China. There is a building here called haiwang mansion. The strange thing about this building is that a statue appears out of thin air on the glass side of the building. This statue has no actual function, just for decoration. After doing some research, I found out that this building used to be very close to the sea. The designer worried that people thought it would be dangerous to be in such a building. Therefore, they made a statue of Poseidon and a trident to symbolize the peace of the ocean.
-/Users/lynntrassh/Downloads/海王大厦1.jpg
+![](https://ibb.co/SKt1tkp)
+
