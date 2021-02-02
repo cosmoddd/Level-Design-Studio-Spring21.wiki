@@ -15,4 +15,5 @@ https://j.17qq.com/article/qnhffhqky.html
 
 https://www.photophoto.cn/pic/36354491.html
 
+This is the tower plan:
 https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC1u_KC1WNDtS5bG5Zz1Jdy1O698wFfJVofg&usqp=CAU
