@@ -1,1 +1,3 @@
-Devlog
+**After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in how Wittkover abstracted everything in Alberti's projects?**
+
+I see value in both views. I was initially drawn towards the traditional approach of engaging with architecture and saw the intrinsic value of learning the context and space in which the work exists. Seeing the context allows for a more complete engagement with the work and the people that made it. It brings to light the reasoning behind the aesthetic decisions. As I continued to watch the video I started to understand what Wittkover was attempting to convey with his dramatic simplification of Alberti’s works. By removing the context he managed to extract the formal structures that Alberti was working with and could then utilize these concepts in wider contexts without being bogged down by the history of the work.
