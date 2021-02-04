@@ -1,3 +1,10 @@
+# Devlog 2
+
+**Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?**
+
+**Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?**
+
+
 # Devlog 1
 **After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in how Wittkover abstracted everything in Alberti's projects?**
 
@@ -8,8 +15,3 @@ I am personally more drawn to the more traditional approach to architecture. I t
 
 Shikumen is an architecture style combining the Chinese traditional architecture with the western style. It was mainly for residential purposes for people who lived in Shanghai last century. Around 60% of the population lived in Shikumen last century. After I was born, the residents in Shanghai started to move to apartments. A lot of the Shikumen buildings are demolished so the land can be used to build apartments to house more people. The people who still lived in the Shikumen after I was born were usually lower class. However, some Shikumens are intentionally preserved to be tourist attractions, because of their unique architecture and they are among symbols of Shanghai. They became very popular tourist attractions and attracted a lot of business. Here is a Shikumen Starbucks. Shikumen Starbucks(https://images.app.goo.gl/tDqAo7z2AnLK3axy8) Shikumen used for residential(https://images.app.goo.gl/2Bu1ZTcfhFVd5wHK7)
 
-# Devlog 2
-
-**Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?**
-
-**Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?**
