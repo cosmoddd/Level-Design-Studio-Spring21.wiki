@@ -1,5 +1,10 @@
 Hello, this is my devlog.
 
+**Devlog - 02:**
+Most useful & How I would use: Movement / Visual Language (shape contrast)
+
+Didn't resonate: Gates & Valves. 
+
 **Devlog - 01:**
 I think that Wittkower's approach in looking at buildings through abstraction is more interesting to me. I like how that approach strips down the building into its basic proportions, devoid of any cultural/religious/historical connotation, as mentioned in the video. Because of that approach, you get to see what makes a building/structure "fundamentally" work through shapes and forms. This creates an easier breakdown of buildings/structures, which makes errors or mismatching ideas easier to identify and solve.
 
