@@ -26,8 +26,10 @@ Watching: Level Design Workshop: Blockmesh and Lighting Tips
 ### Questions:
 #### Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
 
-
+The pinch and leading lines. These two tips lead the player in intuitive ways. They make use of human eye attention to create visual guidance. Without providing extra information for players to digest, these implicit guidances work well and efficiently. Compared with POI (point of interest) which forces the camera to focus on a certain point, the pinch and leading lines are more moderate and natural because they are parts of the environment. The player won't feel to be forced or guided in a certain direction.
 
 #### Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
+
+The light and god rays. Though I understand that lights can draw players' attention, light and god rays are expensive and kind of uncontrollable. Firstly, light effects could vary in different hardware (e.g. some old computer or low-end mobile phone). It's risky if the designer relies on the lighting for level design. Secondly, players might be unaware of the intention. It's hard to place the light/rays precisely to ensure that players can notice and understand the intention of the light. The player might treat it as a coincidence rather than a intentional design detail.
 
 
