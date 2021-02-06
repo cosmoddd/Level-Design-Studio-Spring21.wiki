@@ -1,10 +1,11 @@
 **Devlog 2:**
 
 #1: Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
-Landmark is the most useful tip for me. For large-scale level design, I would easily get lose and don't know where to jump in at first. According to David Shaver, the landmark is a good way for standardizing at an early stage. By first editing the landmark, the designer would always see it from distance and shape every sub-level accordingly. For functionality, the landmark is a neat way to draw players to a certain direction, they would clearly know where to go at just a glance. The landmark would also bring a sense of coherence to the player. Since it is always 
+
+Landmark is the most useful tip for me. For large-scale level design, I would easily get lose and don't know where to jump in at first. According to David Shaver, the landmark is a good way for standardizing at an early stage. By first editing the landmark, the designer would always see it from distance and shape every sub-level accordingly. For functionality, the landmark is a neat way to draw players to a certain direction, they would clearly know where to go at just a glance. The landmark would also bring an experience of coherence since it is always in the perspective. 
 
 #2: Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
-
+I do agree that the language of shape plays an important role in level guidance. But how David Shaver summarizes how different types of shapes would affect players didn't resonate with me. He mentioned that round shapes are non-threatening, rectangular shapes are stable and diagonals are viewed as aggressive. His theory is based on our recognition of nature and is not convincing in special scenes. For example, in a level builds in a background of space, artificial diagonal platforms might be useful for players while round objects could represent asteroids which are harmful. The key point is to let players learn how shapes are connected to affordance and denying affordance in different level designs.
 
 **Devlog 1:**
 
