@@ -1,6 +1,6 @@
 # W1 Homework
 
-Watching Naginsky - Column and Wall Video
+Watching: Naginsky - Column and Wall Video
 
 ### Questions:
 #### After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in how Wittkover abstracted everything in Alberti's projects?
@@ -17,3 +17,17 @@ https://www.photophoto.cn/pic/36354491.html
 
 This is the tower plan:
 https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC1u_KC1WNDtS5bG5Zz1Jdy1O698wFfJVofg&usqp=CAU
+
+
+# W2 Homework
+
+Watching: Level Design Workshop: Blockmesh and Lighting Tips
+
+### Questions:
+#### Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
+
+
+
+#### Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
+
+
