@@ -1,3 +1,10 @@
+**Devlog 2:**
+
+#1: Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
+
+#2: Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
+
+
 **Devlog 1:**
 
 #1: After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in in how Wittkover abstracted everything in Alberti's projects?
