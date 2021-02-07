@@ -1,11 +1,17 @@
 ***
 ## Week 2 Devlog
 ### Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
-xxxxxxx
+I think it is very important for level design to make players forget that they are walking in a "designed" world during the game.
+When the player enters an area, the door behind him suddenly closes automatically, and then a bunch of enemies rush out. This will make the player feel that he is being targeted by the mechanism, and he will feel that the designer is plotting against him.
+The designer should try to make the player not feel the presence of the designer during the game, so that the player will not be overly distracted by the "design", thinking that it is just a part of the environment.
+There is an example in the video that I think is very good, that is, in the "gates and valves" part, the player jumped off a relatively high obstacle, and then found that he could not climb the platform that he just jumped off. This is a very natural valve, jumping off the platform is the player's own choice, and it won't let the player feel that they are being tricked by the game design.
 
 
 ### Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
-xxx
+I don't really agree with the two parts of "visual language shape" and "pinching" in the video.
+I think these methods is good ways to analyze a scene or picture created by the designer, but as a guide for design levels, it may not have very good results.
+It may not be a good idea to let the level mechanism affect the art performance of the game scene too much. In this way, there may be too many complicated elements to be considered in the game scene design process, which invisibly increases a lot of work, and the effect is not necessarily very good. At the same time, this will also restrict the work of art design and increase the workload of communication between different types of work.
+
 
 
 ***
