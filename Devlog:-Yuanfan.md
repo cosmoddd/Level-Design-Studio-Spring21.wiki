@@ -1,3 +1,12 @@
+***
+## Week 2 Devlog
+### Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
+xxxxxxx
+
+
+### Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
+xxx
+
 
 ***
 ## Week 1 Devlog
