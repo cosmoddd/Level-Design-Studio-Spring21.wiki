@@ -13,3 +13,15 @@ More reading about the history can be found here: https://casaloma.ca/history/
 Overall, the unfinished building has always seemed confused as to what purpose it serves. It was so difficult to find a proper use for the building, that historically it was almost demolished altogether ( https://attractionsontario.ca/attraction-listings/casa-loma/ ) Even in recent years, there is some debate about its worth keeping, and whether or not it should be demolished (as in this article from The Star https://www.thestar.com/news/gta/2011/05/22/why_are_we_trying_to_save_casa_loma_when_we_could_just_tear_it_down.html )
 
 Less historically, portables were the worst buildings for classes to be run in. They were functional in the sense that all the students could fit, but they lacked the necessities to make it a suitably useable building all year round for classes. Oftentimes it was stiflingly hot as summer drew near, and frigidly cold in the winter (to the point of needing coats during class) due to thin walls and poor heating in the construction. Aesthetically they were terrible to look at, and often clashed with the main school building's sturdier looking architecture. Additionally, the dimensions of the portable often ended in suboptimal desk layouts inside, which meant structuring a class space was all the more difficult. 
+
+#Week 2 Devlog
+
+1. Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
+
+One tip I found particularly useful was the jump test - seeing where the player may try and jump up, and marking it as a spot to cover up, or make look further inaccessible seems like an excellent playtest method (in both 2D and 3D games)! I think this would extend to other movement controls as well, like potentially a dash-style ability. Certainly it is frustrating as a player to think certain ledges are the intended path when they are not (but equally as frustrating is having a grabbable section not look like it's something to interact with). 
+
+Additionally, I find myself often being drawn to using volumetric style lighting, and so the section on lighting really resonated with me. Even though it is heavier on processing power, I believe light is such a good way to guide players in a level (and I thin additionally, they can give a player or playtester a sense of the atmosphere of the level even before all the art is in the game. Is is heavily in shadow and darkness? Blindingly bright? Patches of warm light? Or something more cold and sterile? All of these act as both good blockout and good vibe additions. 
+
+2. Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
+
+The movement technique didn't personally resonate with me, but I am also not as well versed in animation. It seems less directly impactful in projects that may have fewer iterations on the testing level, and if I was to forgo any of the points mentioned, it would be this one.
