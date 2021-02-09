@@ -1,5 +1,5 @@
 ### 02.08
-# LEVEL DESIGN WORKSHOP - BLOCKMESH AND LIGHTING TIPS
+# Level Design Workshop: Blockmesh and Lighting Tips
 
 _Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?_
 
@@ -11,7 +11,7 @@ I always find the stuff about different basic shapes triggering explicit emotion
 
 
 ### 02.02
-# NAGINSKY - COLUMN AND WALL
+# Naginsky: Column and Wall
 
 _After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in in how Wittkover abstracted everything in Alberti's projects?_
 
