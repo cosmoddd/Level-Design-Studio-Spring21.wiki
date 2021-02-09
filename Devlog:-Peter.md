@@ -10,3 +10,13 @@ I think personally I am more interested in Wittkover's abstraction in Alberti's 
 2. Can you think of a building where you live near or visited where its appearance is at odds with its purpose? Where the architectural form clashes with its use? Feel free to riff a bit here. Picture would be nice but optional.
 
 During my family's annual trip to South Korea, we were visiting Geoungju and we came across this [Starbucks](https://imgur.com/fgu3Jnd) which felt strangely out of place. Compared to the likes of cliche Starbucks locations such as ones found in [Florida](https://imgur.com/xQjKUwL) there is distinct uniqueness about the location found in Geoungju. This Starbucks imbues traditional Korean architecture patterns found in houses during the Goryeo period in Korean history. Lacking any sense of modern architectural development this Starbucks's layout is similar to that of a home with a counter. It even bends further into the gimmick and has a traditional Korean seating [arrangement](https://imgur.com/a5f7Ix8), found mainly in [Korean Barbeque](https://imgur.com/G256T9O) locations or Homes. 
+
+
+
+## Devlog 2 - 2/8/2021
+
+1. Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
+
+
+2. Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
+
