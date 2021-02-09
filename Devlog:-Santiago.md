@@ -1,3 +1,4 @@
+Dev Log 1:
 **After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in how Wittkover abstracted everything in Alberti's projects?**
 
 I see value in both views. I was initially drawn towards the traditional approach of engaging with architecture and saw the intrinsic value of learning the context and space in which the work exists. Seeing the context allows for a more complete engagement with the work and the people that made it. It brings to light the reasoning behind the aesthetic decisions. As I continued to watch the video I started to understand what Wittkover was attempting to convey with his dramatic simplification of Alberti’s works. By removing the context he managed to extract the formal structures that Alberti was working with and could then utilize these concepts in wider contexts without being bogged down by the history of the work.
@@ -7,3 +8,10 @@ I see value in both views. I was initially drawn towards the traditional approac
 Costa Rica’s Center of Culture and Children’s Museum is located in the old central penitentiary. The building’s façade mimics a fort with several turrets that functioned as watchtowers in its previous life. The transformation of a jail to a cultural center in which learning and feels off. The imposing high walls of the façade are intimidating yet the yellow color does make it more approachable, but it does still feel disconnected from its current purpose. 
 
 ![](https://images.visitarcostarica.com/museo-de-los-ninos-costa-rica.jpg)
+
+Dev Log 2:
+**Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?**
+The most useful tip I found in the presentation was the use of denying affordances it seems obvious but I feel like it needs to be said. If players are only told this is where you should go but not you can't go anywhere else they might spend time attempting many wrong routes just because there was no indication that it is simply not possible to go that way. The incorporation of these so early in the design process also surprised me since I would have thought that even primitive art like we see in the example might come at a later stage. 
+
+**Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?**
+One technique that didn't quite resonate with me is the extent to which they say visual language influences the player. Yes, we do have subconscious associations for shapes and colors but I think this is pushing it to the extreme and we can use many of the other techniques such as pinching or framing to more directly influence the players expereince of a level. I think the overall composition of the level should be the central focus of blockmesh.
