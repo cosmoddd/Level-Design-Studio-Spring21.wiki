@@ -8,7 +8,8 @@ I would say that I am somewhat split on both sides, at least when thinking of it
 
 I would say the [Jefferson Market branch of the NY Public Library](https://programminglibrarian.org/sites/default/files/nypl_exterior_jeffersonmarket_from_their_site.jpg) comes to mind. It has a bit of a double-whammy on this one, as it looks like a gothic church of some kind at first glance, but in reality was originally a courthouse. It then later on became used as the library, causing a clash between the original appearance of the building and its purpose.
 
-# Week 2 - Blockmesh and Lighting GDC
+
+# Week 2 - Blockmesh and Lighting
 
 ### Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
 
