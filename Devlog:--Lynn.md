@@ -1,3 +1,14 @@
+Devlog 2 - 2/9: GDC talk Level Design Workshop: Blockmesh
+
+1. Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
+Adding Affordance & Denying Affordance: I think affordance is a very important thing to think about, both for designers to make a level or for a player to internalize the external constraints of the game. It is definitely useful to have the basic affordance elements to be sketched out in order for the designers to predict the behaviors of players.
+
+2. Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
+Leading Lines: I don't quiet get the idea of this leading line. I understand that in actual game, such model would probably covered by UVs and made to be natural and seamless to the surroundings (but somehow it is still subconsciously guiding the player?). It makes sense to me, however, I don't think its gonna work every time because there will be scenario when the line feels too odd to be in the space. 
+
+
+
+
 Devlog 1 - 2/2: Naginsky – Column and Wall
 1. After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkower? Or are you more interested in how Wittkover abstracted everything in Alberti's projects?
 
