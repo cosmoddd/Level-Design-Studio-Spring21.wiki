@@ -10,6 +10,8 @@ _Were there any tips or techniques that personally didn't resonate with you, or 
 I always find the stuff about different basic shapes triggering explicit emotions or feelings at some sort of primordial, lizard-brain level to be fairly unconvincing. This kind of thinking crops up a lot in a number of different design disciplines, I've seen a few videos of graphic designers or UX designers espousing the same theories before. I think it has to do with a broader project among a certain ilk of designers to try and justify or rationalize the discipline into something scientific and reproducible. But to me it comes off as close-minded and prescriptive. Squares and triangles and circles don't _mean_ anything intrinsically. At least, nothing universal or objective. Even if there is some physical evidence that, when presented with an image of a square, specific neurons fire in our brains that are related to "shelter" or "stability." Shapes mean different things across different times and cultures. Malevich used a red square to symbolize the Bolsheviks, while El Lissitzky famously used a red triangle or wedge. It turned out that, within the specific context of Russian Constructivism, the color red was more important than the shape it happened to take.
 
 
+
+
 ### 02.02
 # Naginsky: Column and Wall
 
