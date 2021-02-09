@@ -3,3 +3,8 @@ I’m a little torn, on one hand I resonate with the abstraction that Wittkover 
 
 
 What initially comes to mind to me when I read this prompt is all the old colonial buildings I see around the city I grew up in. Most major Indian cities have these really old colonial stone buildings that have now been repurposed into everything from schools, to pubs to army barracks. The school I attended till 8th grade had a bunch of these old stone structures as part of its campus. Internally these buildings felt very forcefully repurposed, Where you could tell these buildings were designed for a different time and for different purposes but it’s here now so might as well use it. Here’s a picture of one those buildings that turned into Bangalore’s premier [Hard Rock Cafes](https://b.zmtcdn.com/data/pictures/2/50462/f9ec4ed9e51664c518149505179f54e1.jpg?fit=around|750:500&crop=750:500;*,*)
+
+Devlog #2 
+1. Pinching & Framing: The idea of pinching combined with framing really resonated with me. A lot of the reason I think is because of how great those shots looked when you turn a corner and a strong visual landmark is framed in the shot. It serves both as a strong visual for the player but also mechanically as a landmark. I’m big into cinematic shots and pinching with framing really captures that without any forced camera movements. 
+
+2. Visual Language-Shape: I would say I found all the tips to be helpful but if I had to pick one that resonated the least it would probably be the shapes. I wasn’t too convinced about the circles haha. I get the triangles and the squares being indicative of danger and stability respectively but the examples he showed for the circles and how they corresponded to the grass was something I wasn’t too convinced about. 
