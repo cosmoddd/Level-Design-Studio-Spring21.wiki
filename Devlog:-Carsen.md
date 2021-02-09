@@ -1,4 +1,4 @@
-# Week 1 - Wittkower
+# Week 1 - Wittkover
 
 ### After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in in how Wittkover abstracted everything in Alberti's projects?
 
