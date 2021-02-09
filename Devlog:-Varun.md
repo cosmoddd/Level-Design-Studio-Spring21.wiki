@@ -1,3 +1,13 @@
+**DEVLOG 02**
+
+**Q1.** Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
+
+**Ans.** Tips which I found most useful in the video are things like color, shape and use of landmarks (or weenies). These core elements remind me of the previous video we saw about Wittkower's analysis where we learn how core 3d shapes are utilized in creating balance, illusion and symmetry in Alberti's works. Similarly, in level design, or more specifically level blockmeshes, these core shapes are what drives and conveys the ideas of the designer and give a good sense of what they are trying to convey. Color is another element which helps in understanding what the blocks in blockmeshes stand for and adding that in during this phase of game development certainly sounds very helpful.
+
+**Q2.** Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
+
+**Ans.** Tips like adding leading lines, gates & valves and pinching points are parts of AAA game design in general which I find overused and slightly annoying. I think having either one of them at times makes sense but having all of them together in the same level feels like way too much of spoon-feeding to the players. This has been my issue with recent Naughty Dog games too, where I felt that there were literal arrows ins the level indicating players where to go, which actually goes against the so-called "real-ness" and "grounded-ness" that they are striving for. I don't think real world is ever that good at giving directions and their otherwise realistic looking environments would feel more natural if they make it so that the players have to explore more and learn more to figure out way to cross the level.
+
 **DEVLOG 01**
 
 **Q1.** After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in how Wittkover abstracted everything in Alberti's projects?
