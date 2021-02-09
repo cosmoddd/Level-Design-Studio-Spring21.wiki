@@ -13,4 +13,4 @@ I would say the [Jefferson Market branch of the NY Public Library](https://progr
 
 ### Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
 
-###Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
+### Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
