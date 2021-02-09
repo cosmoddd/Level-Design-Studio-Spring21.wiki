@@ -1,3 +1,17 @@
+# Week 2 Devlog
+
+**1. Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?**
+
+One tip I found particularly useful was the jump test - seeing where the player may try and jump up, and marking it as a spot to cover up, or make look further inaccessible seems like an excellent playtest method (in both 2D and 3D games)! I think this would extend to other movement controls as well, like potentially a dash-style ability. Certainly it is frustrating as a player to think certain ledges are the intended path when they are not (but equally as frustrating is having a grabbable section not look like it's something to interact with). 
+
+Additionally, I find myself often being drawn to using volumetric style lighting, and so the section on lighting really resonated with me. Even though it is heavier on processing power, I believe light is such a good way to guide players in a level (and I thin additionally, they can give a player or playtester a sense of the atmosphere of the level even before all the art is in the game. Is is heavily in shadow and darkness? Blindingly bright? Patches of warm light? Or something more cold and sterile? All of these act as both good blockout and good vibe additions. 
+
+One tip I found myself unintentionally using the entire time, even before watching the video, was framing and composition, which may be because I come from an arts and design background. I also despise my camera being stolen in games that otherwise have free movement, so I found myself quite heavily considering what the player would see from many points of view, and tried to guide them to the best spots with the layout. 
+
+**2. Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?**
+
+The movement technique didn't personally resonate with me, but I am also not as well versed in animation. It seems less directly impactful in projects that may have fewer iterations on the testing level, and if I was to forgo any of the points mentioned, it would be this one. I would be more likely to consider repetitive motions, rather than  a one of motion that a player has the chance to miss. It felt like it had the least payoff out of all the tips, and it is something I personally  notice less when I'm playing as well. 
+
 # Week One Devlog
 
 **1.After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in in how Wittkover abstracted everything in Alberti's projects?**
@@ -14,14 +28,3 @@ Overall, the unfinished building has always seemed confused as to what purpose i
 
 Less historically, portables were the worst buildings for classes to be run in. They were functional in the sense that all the students could fit, but they lacked the necessities to make it a suitably useable building all year round for classes. Oftentimes it was stiflingly hot as summer drew near, and frigidly cold in the winter (to the point of needing coats during class) due to thin walls and poor heating in the construction. Aesthetically they were terrible to look at, and often clashed with the main school building's sturdier looking architecture. Additionally, the dimensions of the portable often ended in suboptimal desk layouts inside, which meant structuring a class space was all the more difficult. 
 
-# Week 2 Devlog
-
-**1. Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?**
-
-One tip I found particularly useful was the jump test - seeing where the player may try and jump up, and marking it as a spot to cover up, or make look further inaccessible seems like an excellent playtest method (in both 2D and 3D games)! I think this would extend to other movement controls as well, like potentially a dash-style ability. Certainly it is frustrating as a player to think certain ledges are the intended path when they are not (but equally as frustrating is having a grabbable section not look like it's something to interact with). 
-
-Additionally, I find myself often being drawn to using volumetric style lighting, and so the section on lighting really resonated with me. Even though it is heavier on processing power, I believe light is such a good way to guide players in a level (and I thin additionally, they can give a player or playtester a sense of the atmosphere of the level even before all the art is in the game. Is is heavily in shadow and darkness? Blindingly bright? Patches of warm light? Or something more cold and sterile? All of these act as both good blockout and good vibe additions. 
-
-**2. Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?**
-
-The movement technique didn't personally resonate with me, but I am also not as well versed in animation. It seems less directly impactful in projects that may have fewer iterations on the testing level, and if I was to forgo any of the points mentioned, it would be this one.
