@@ -2,7 +2,12 @@
 
 **Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?**
 
+I am surprised how much things are determined and designed during a blockmesh phase. I did not think about so many aspects of a level when designing my levels on paper. The first thing I learned is the term affordance in level design. I understand how important it is to have affordance defined and communicated well in 3D levels. Many games basically rely on it for this entire game to function. The idea of affordance is probably the most important tip for me. Then the color and shape of the blockmesh definitely the most practical tip among all tips for my personal practice. I saw this example of using color to define the texture of the ground and objects. I understand the method is very effective to communicate at your level with other people. 
+
+
 **Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?**
+
+I understand the craft and thought went into a lot of naughty dog’s levels. Naughty dog really focused on the pacing and narrative so they have to make the level very linear. They have to block out a lot of seemingly open areas to keep the player controlled character on a set path. Naughty dog also utilizes all these mentioned techniques a lot to lead all players to the destination of the level. The level has to be designed for the worst player that cannot navigate a path. So when a more experienced player plays the level, they are in a linear level with too many hints leading to the end. Whenever they try to explore a bit in the level, they get denied for the level design. The whole exploration experience may be a bit easy/boring for this kind of player. Especially in a world where games with massive open levels that encourage players to explore existed. In my opinion, naughty dog games are usually carried by its character and narrative. Their levels have to be designed to fit a lot of requirements. I also feel like the levels are designed to be easy to explore so the players can focus on the narrative and character of the game. However games nowadays have already improved on this issue. The rise of tomb raider has a difficulty setting for exploration that when set to the highest difficulty changes the color of ledges to a more natural color, etc. Naughty dog also started to include open areas that encourage more exploration in their new games. 
 
 
 # Devlog 1
