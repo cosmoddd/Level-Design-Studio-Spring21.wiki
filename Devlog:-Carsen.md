@@ -13,4 +13,8 @@ I would say the [Jefferson Market branch of the NY Public Library](https://progr
 
 ### Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
 
+Honestly, I have to say that most of the tips seem extremely useful. I am currently working on my capstone project and beginning to get into some level design for it, and every tip he brought up I could see myself implementing in my own project. One of the tips we are planning on using already is using landmarks/weenies, and I think using the pinching techniques to guide the player's camera towards those sounds very useful and natural instead of a forced camera pan. Again, I'm looking through the list of tips right now and it's hard to decide which ones I found the *most* useful, when they all are super great!
+
 ### Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
+
+Not really, no. Maybe I'm just a sucker for Naughty Dog and their level design, but I found everything to be quite helpful even if I won't necessarily use some of those techniques in the same way just due to smaller teams / budget / tools etc.
