@@ -17,8 +17,7 @@ During my family's annual trip to South Korea, we were visiting Geoungju and we 
 
 1. Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
 
-
-
+Personally, I was really attracted to the practice of color. Utilizing color allows for players to visually construct the theme of the level. It's a nice way of communicating between designers and players. Colors can be subtle in indicating the direction in the context of the environment. Also through keeping consistency, designers can build trust in players decreasing their frustrations when exploring. For my levels, I intend to have rundown overhangs that have explicit vines hanging underneath the roof. The vine and overhang colors will shine due to the background being a stone gray so in the future, players will understand the area allows for an event.  
 
 2. Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
 
