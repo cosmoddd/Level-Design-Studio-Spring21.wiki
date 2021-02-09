@@ -1,8 +1,11 @@
 # Devlog 2:
 
 ### Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
+The tips I found most useful were the ones regarding adding affordances, leading lines, and the visual language of shape. 
+Oftentimes, I'll find myself designing a level to conceptually fit a gameplay mechanic, but things become confused and difficult when trying to fit this into the more detailed elements of the design. I have trouble communicating and emphasizing what you can and can't do with your character in a space, I'm not sure how to specifically overcome this, but adding these affordance indicators as you go, and establishing a dictionary of these indicators is something I'm trying to focus on. Leading lines and shape interest me for similar reasons, they provide more tool to suggest the experience you intended, without forcing the environment to adhere only to said experience. When I was making levels for POV, I felt like often-times, I would make halls and pathways that don't let you view things from every angle (kinda the point of the game) because I thought it made the solution too abstract.
 
 ### Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
+I feel like all of the advice here seemed reasonable and well explained, but if I had to pick one that I don't think I would use that often, its probably the idea of the gate/valve. For sure, it's useful when you need it, but I think I object to the valve specifically.  Like I was talking about above, I'm interested in the more subtle ways to suggest the intended path. Forcing the player to close the door behind them is necessary to prevent backtracking, but I think there are probably less direct ways to do this.
 
 # Devlog 1:
 
