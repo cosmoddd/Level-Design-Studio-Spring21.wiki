@@ -32,4 +32,19 @@ The pinch and leading lines. These two tips lead the player in intuitive ways. T
 
 The light and god rays. Though I understand that lights can draw players' attention, light and god rays are expensive and kind of uncontrollable. Firstly, light effects could vary in different hardware (e.g. some old computer or low-end mobile phone). It's risky if the designer relies on the lighting for level design. Secondly, players might be unaware of the intention. It's hard to place the light/rays precisely to ensure that players can notice and understand the intention of the light. The player might treat it as a coincidence rather than a intentional design detail.
 
+# W3 Homework
 
+Watching: Architecture in Level Design
+
+### Questions:
+
+#### 1. Are there any techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work? 
+
+
+
+#### Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
+
+Fujian Tulou
+
+https://lh3.googleusercontent.com/proxy/RrBs2jHc62ObvFDRh3aTFSli9SzhWlRglI-RxgK__G6laJanqom_N7NBLd4ksH9HHLkPJFQccNNZHNkjcOgoa_aTFqCuCVleD6Qn9TvNFrLnkw
+https://lh3.googleusercontent.com/proxy/c3yapQuAseleF9d4DqM6XyS0r0iY7_Ghp8tx8cCAbOtzvOkzdQSSWR5PYfsU7BqBYFAa1yT3xuJiQ2ugfV8kwIBuOG8F1VSbKa1Y56KvNGzg6pr8QWtxKMZUkddKlBIjFLAwUjwaaqBZQTs
