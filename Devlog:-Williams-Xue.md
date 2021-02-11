@@ -44,7 +44,11 @@ Watching: Architecture in Level Design
 
 #### Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
 
-Fujian Tulou
+Architecture name: Fujian Tulou
+Gameplays:
+1. Stealth on the roof, and don't be noticed by the guards on the opposite balcony.
+2. Kill enemies on each floor (from the top to the bottom). Kill enemies on the higher floors first so that other enemies on the lower floors won't know.
+3. Reach the middle circular yard finally and beat the final boss (the command of this village).
 
 https://lh3.googleusercontent.com/proxy/RrBs2jHc62ObvFDRh3aTFSli9SzhWlRglI-RxgK__G6laJanqom_N7NBLd4ksH9HHLkPJFQccNNZHNkjcOgoa_aTFqCuCVleD6Qn9TvNFrLnkw
 https://lh3.googleusercontent.com/proxy/c3yapQuAseleF9d4DqM6XyS0r0iY7_Ghp8tx8cCAbOtzvOkzdQSSWR5PYfsU7BqBYFAa1yT3xuJiQ2ugfV8kwIBuOG8F1VSbKa1Y56KvNGzg6pr8QWtxKMZUkddKlBIjFLAwUjwaaqBZQTs
