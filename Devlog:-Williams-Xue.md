@@ -40,7 +40,7 @@ Watching: Architecture in Level Design
 
 #### 1. Are there any techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work? 
 
-
+The Bruder Klaus Chapel has a boring appearance from the outside but a very distinct interior design, which is very cool and fascinates me a lot. From the outside, it looks like a barn rather than a chapel. The contrast between outer and inner feels very cool. In my own work, there could be a very ordinary building (like a tower from the outside) whose interior is an outstanding hidden ancient palace. 
 
 #### 2. Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
 
