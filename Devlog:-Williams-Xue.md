@@ -3,11 +3,11 @@
 Watching: Naginsky - Column and Wall Video
 
 ### Questions:
-#### After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in how Wittkover abstracted everything in Alberti's projects?
+#### 1. After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in how Wittkover abstracted everything in Alberti's projects?
 
 I'm a pragmatist and I prefer Wittkower's abstraction of Alberti's architecture. Though the elements for cultures, religions, and history are significant parts of the architecture, they are, to some extent, peripheral. They are plus for a well-designed building with good space proportion and usefulness, but cannot turn a bad-designed building into a historical heritage. Wittkower's principles are similar to science. Science in different eras has different "decorations" (some are religious depictions, and some are superstition). Even though, the core formula of principle remains the same no matter which century it is. In other words, the elements for cultures/religions/history are only for a temporary era, while the utility and functions are the persistent essentials of architecture. That's why Wittkower's theory can affect generations of architects.
 
-#### Can you think of a building where you live near or visited where its appearance is at odds with its purpose? Where the architectural form clashes with its use? Feel free to riff a bit here. A picture would be nice but optional.
+#### 2. Can you think of a building where you live near or visited where its appearance is at odds with its purpose? Where the architectural form clashes with its use? Feel free to riff a bit here. A picture would be nice but optional.
 
 The library building of Tongji University (in Shanghai, China) is absolutely odds with its purpose. Most of students of Tongji University don't like the appearance of this building. They call it "two giant carots". Due to some historical issues, the two towers are separated from their podiums. When it was under construction, its podiums are required to serve students as usual, so it was supported by two giant iron core tubes. Therefore, it's very inconvenient to walk from the podium buildings to the towers (you have to go down to the ground floor and then take the elevator to the tower). What's more, the actual area-in-use is very small in each story of the towers. As you can see from the plan of the tower, the traffics is "8" shape. Students often get missed or confused about which tower they are.
 
@@ -24,11 +24,11 @@ https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC1u_KC1WNDtS5bG5Zz1Jdy1O6
 Watching: Level Design Workshop: Blockmesh and Lighting Tips
 
 ### Questions:
-#### Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
+#### 1. Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
 
 The pinch and leading lines. These two tips lead the player in intuitive ways. They make use of human eye attention to create visual guidance. Without providing extra information for players to digest, these implicit guidances work well and efficiently. Compared with POI (point of interest) which forces the camera to focus on a certain point, the pinch and leading lines are more moderate and natural because they are parts of the environment. The player won't feel to be forced or guided in a certain direction.
 
-#### Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
+#### 2. Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
 
 The light and god rays. Though I understand that lights can draw players' attention, light and god rays are expensive and kind of uncontrollable. Firstly, light effects could vary in different hardware (e.g. some old computer or low-end mobile phone). It's risky if the designer relies on the lighting for level design. Secondly, players might be unaware of the intention. It's hard to place the light/rays precisely to ensure that players can notice and understand the intention of the light. The player might treat it as a coincidence rather than a intentional design detail.
 
@@ -42,7 +42,7 @@ Watching: Architecture in Level Design
 
 
 
-#### Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
+#### 2. Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
 
 Architecture name: Fujian Tulou
 Gameplays:
