@@ -1,8 +1,11 @@
 # Devlog 3
 
-**Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?**
-**Find a picture on the internet of the space, structure, and interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. **
-**In your devlog, post a picture of the room/structure. **
+**Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?** 
+
+**Find a picture on the internet of the space, structure, and interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space.**
+
+**In your devlog, post a picture of the room/structure.**
+
 **Describe three gameplay sequences a player could do in the space and see if you can weave them together to form a coherent gameplay experience.**
 
 # Devlog 2
