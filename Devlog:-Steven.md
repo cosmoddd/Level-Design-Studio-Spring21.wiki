@@ -5,9 +5,10 @@
 The way how Hadid organizes the structure in London Aquatic Center inspires me a lot. The organization creates a coherent sequence and emphasizes the light qualities of materials, which creates a sense of smoothness of the whole space. For my own project, in order to strongly convey the atmosphere in the scene, I could utilize the structure layout to emphasize the attribute of the materials. For example, I could use angular walls as borders in an ice world to illustrate the cold temperture and slipperiness.
 
 ****#2:Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. ****
-1. Player can only grab on the black shelf to survive.
-2. Enemies are invisibly floating in the air. You can only see them through the reflection on the water.
-3. You have a gun with limited bullets. Hit an enemey would gain a bullet. You can also shoot the leaves on the water to get a clearer view.
+1. Player can only grab on the black shelf to survive. - limitation of movement
+2. Enemies are invisibly floating in the air. You can only see them through the reflection on the water. - perception and prediction
+3. You have a gun with limited bullets. Hit an enemey would gain a bullet. You can also shoot the leaves on the water to get a clearer view. - resource management and bonus
+
 http://www.whirlwindsteel.com/hubfs/Blog_Images/04%202017/4-28%20metal%20building%20interiors.jpeg
 
 ****Devlog 2:****
