@@ -6,7 +6,7 @@ I really love lighting a lot and its something I want to improve on more in this
 
 **Part 2**:
 
--First Person Puzzle Game: Interact with the ceiling murals, arrange them at a certain order/code to open a hidden compartment in the central pillar.
+-First Person Puzzle Game: Interact with the detachable circular ceiling murals, arrange them at a certain order/code to open a hidden compartment in the central pillar.
 
 -Clues can also be found through interacting with books, notes and the figurines found throughout the room. Some of which can be interacted with physics (Drop and break a vase/figurine = reveal hidden clue. Books / notes have clues in text or through illustrations)
 
