@@ -3,7 +3,7 @@ Hello, this is my devlog.
 **Devlog - 03:**
 1. I really love lighting a lot and its something I want to improve on more in this class, which is why I'd like to consider the stylistic choice of lighting from the Bruder Klaus Chapel. From the tiny "stars" created by concrete tie holes creating a sense of a vast universe to the large hole above that lets natural light in, it uses lighting as a way to reinforce its holy and highly meditative space. But also the lighting adds emphasis to the texture of the materials within the chapel's interior, allowing people to appreciate its form rather than focusing on decoration. Lighting and form are things that I really value a lot in my illustration work, so being able to focus on the same things through level design would be interesting to apply.
 
-2.
+2. ![](https://artzycafe.com/wp-content/uploads/2020/05/Vocations-in-Cooking.jpg)
 
 **Devlog - 02:**
 One main tip/principle that I found useful from David Shaver's talk was using shape language to suggest areas and paths to players. Though it was discussed as its own separate node. I think it encompasses things like, lighting, leading lines and pinching. Because of the usefulness of the tip, I tried to apply this for my level blockout assignment seeing how much I can push shape language throughout the level like, using trees to suggest paths and even subtle rock placement to nudge players at a particular path. It's a skill I want to practice more, because the subtleties shapes created by objects, light & shadow can influence how well a player can "read" a level.
