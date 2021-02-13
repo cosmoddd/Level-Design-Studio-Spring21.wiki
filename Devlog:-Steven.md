@@ -5,7 +5,10 @@
 The way how Hadid organizes the structure in London Aquatic Center inspires me a lot. The organization creates a coherent sequence and emphasizes the light qualities of materials, which creates a sense of smoothness of the whole space. For my own project, in order to strongly convey the atmosphere in the scene, I could utilize the structure layout to emphasize the attribute of the materials. For example, I could use angular walls as borders in an ice world to illustrate the cold temperture and slipperiness.
 
 ****#2:Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. ****
-
+1.
+2.
+3.
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.whirlwindsteel.com%2Fblog%2Fbid%2F217213%2Fa-guide-to-metal-building-interior-options&psig=AOvVaw39td9iPD4d_9KZMS5zN1im&ust=1613289104053000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIDttbaw5u4CFQAAAAAdAAAAABAS
 
 ****Devlog 2:****
 
