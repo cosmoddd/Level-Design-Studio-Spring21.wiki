@@ -10,7 +10,7 @@ I really love lighting a lot and its something I want to improve on more in this
 
 -Clues can also be found through interacting with books, notes and the figurines found throughout the room. Some of which can be interacted with physics (Drop and break a vase/figurine = reveal hidden clue. Books / notes have clues in text or through illustrations)
 
--Tables, chairs and shelves can be moved to reach one of the mural circles on the ceiling.
+-Tables, chairs and shelves can be moved to reach one of the mural circles on the ceiling or to have a different view of the room which could give more clues to solve the puzzle.
 
 ![](https://bilder.bild.de/fotos-skaliert/spektakulaer-die-wieder-hergerichtete-bibliothek-des-koenigs-201388917-69521014/5,w=1280,c=0.bild.jpg)
 
