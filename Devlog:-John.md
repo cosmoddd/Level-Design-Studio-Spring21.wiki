@@ -1,6 +1,6 @@
 Hello, this is my devlog.
 
-**Devlog - 02:**
+**Devlog - 03:**
 1. I really love lighting a lot and its something I want to improve on more in this class, which is why I'd like to consider the stylistic choice of lighting from the Bruder Klaus Chapel. From the tiny "stars" created by concrete tie holes creating a sense of a vast universe to the large hole above that lets natural light in, it uses lighting as a way to reinforce its holy and highly meditative space. But also the lighting adds emphasis to the texture of the materials within the chapel's interior, allowing people to appreciate its form rather than focusing on decoration. Lighting and form are things that I really value a lot in my illustration work, so being able to focus on the same things through level design would be interesting to apply.
 
 2.
