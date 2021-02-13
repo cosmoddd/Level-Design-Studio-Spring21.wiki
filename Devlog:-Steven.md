@@ -8,7 +8,7 @@ The way how Hadid organizes the structure in London Aquatic Center inspires me a
 1.
 2.
 3.
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.whirlwindsteel.com%2Fblog%2Fbid%2F217213%2Fa-guide-to-metal-building-interior-options&psig=AOvVaw39td9iPD4d_9KZMS5zN1im&ust=1613289104053000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIDttbaw5u4CFQAAAAAdAAAAABAS
+http://www.whirlwindsteel.com/hubfs/Blog_Images/04%202017/4-28%20metal%20building%20interiors.jpeg
 
 ****Devlog 2:****
 
