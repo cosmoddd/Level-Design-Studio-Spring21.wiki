@@ -1,3 +1,12 @@
+****Devlog 3:****
+
+**#1: Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?**
+
+The way how Hadid organizes the structure in London Aquatic Center inspires me a lot. The organization creates a coherent sequence and emphasizes the light qualities of materials, which creates a sense of smoothness of the whole space. For my own project, in order to strongly convey the atmosphere in the scene, I could utilize the structure layout to emphasize the attribute of the materials. For example, I could use angular walls as borders in an ice world to illustrate the cold temperture and slipperiness.
+
+****#2:Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. ****
+
+
 ****Devlog 2:****
 
 **#1: Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?**
