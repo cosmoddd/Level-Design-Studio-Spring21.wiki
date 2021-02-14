@@ -1,3 +1,28 @@
+**Devlog 3 : Architecture in Level Design**
+
+
+_Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?_
+
+From the Bruder Klaus Chapel, I really like Hosking’s point about it being a place player’s want to go to, rather than a place they have to go. I think about how the interior of the structure is harsh, unnaturally molded steel, and were that what was visible from the outside, it might really dissuade people from entering. Instead its warm, sparse wood with nothing tying it to time. It invites people to understand it with its alien nature, and its further alien interior confounds a purely exterior interpretation without betraying it. The interior and exterior being so at odds in this way also confounds an easy mapping of the space but in doing so forces people to ponder it. As I’m making a fixed camera game again, I have to consider how to string multiple space together that the player will never be allowed to see a full view of, and the idea of having intentionally contradictory elements to encourage people to remember it is one I will certainly hold on to. Perhaps my favorite element was the door pointing up to the cross at the front. People and players know to walk through a door, and so while one can ask how to make that door and what’s behind it inviting, we can also ask what else the door can do for the rest of the space it is in. 
+
+From the London Aquatic Center, I really enjoyed the idea that the player be forced to experience each place as part of a whole. It certainly increases the tension of going to the top diving platform to have to individually experience to the height and experience of each prior diving board along the way, even if but for a moment. The lack of other detailing and the uniformity of the entire space also means there isn’t much to focus on but that journey from to the other. The best part of it is absolutely that each diving platform looks itself both like a giant diving board, but also like a curved arc up to it, letting the diver complete the tension by finishing that arc down to the pool. The architecture of the boards isn’t designed just to be functional, but to itself be apart of the function. As with the player wanting to go to a place, rather than just knowing they have to go there, I like the idea of a space inviting the acts that must take place in it rather than just holding the space for the act. 
+
+_Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. _
+
+![](https://media.timeout.com/images/105438498/630/472/image.jpg)
+![](https://i0.wp.com/mytheatremates.com/wp-content/uploads/2019/05/CoronetTheatre_interior-by-David-Jensen-142.jpg?fit=793%2C529&ssl=1)
+Semi-Important note: The entire room is at a solid 8 – 12 degree slant from the bookcases to the other side of the room.
+
+_Describe three gameplay sequences a player could do in the space and see if you can weave them together to form a coherent gameplay experience._
+  
+1.	Investigative Gameplay – Interview an eccentric cast of NPCs spread across the room to figure out who they are and what nefarious intentions they might have. (Paradise Killer cross referencing dialogue)
+
+2.	Stealth Gameplay – Using various blankets / pieces of cloth and props, arrive at the opposite side room by blending in as part of the eccentric furniture and décor (Metal Gear Solid 3 camouflage system / Posing as a statue)
+
+3.	Bar fight – Beat up a gang of enemies by either smashing furniture onto them or smashing them into furniture. Extra points for the more destruction caused. (Yakuza series combat)
+
+
+
 **Devlog 2 : Blockmesh Tips / Finn having too many thoughts on Naughty Dog Level Design**
 
 _Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?_
