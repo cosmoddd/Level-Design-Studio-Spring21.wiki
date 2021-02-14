@@ -1,3 +1,5 @@
+## Devlog 2
+
 1) Which tips did you find most useful in the video, and how would you see yourself using these tips in your own practice?
 
 Overall, the tips are very useful, but I think the most interesting ones concern pinching, framing, and composition. I studied graphic design and motion design as an undergraduate I realized that graphic design and motion design are very similar to level design. They use the same design techniques to make them work. Mostly, in graphic design, we make systems and use various styles of artwork to make the viewers less confused and to understand the game entirely. In the level design aspect, level designers use a multitude of elements to make viewers understand and focus on the direction where they need to go. Level design has a less artistic but more mechanical approach. I realized that designers’ techniques have points of intersection. After watching this video, it made me think about how I can further apply my design skills to game design.
