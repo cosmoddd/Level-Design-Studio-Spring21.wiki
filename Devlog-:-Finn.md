@@ -7,7 +7,7 @@ From the Bruder Klaus Chapel, I really like Hosking’s point about it being a p
 
 From the London Aquatic Center, I really enjoyed the idea that the player be forced to experience each place as part of a whole. It certainly increases the tension of going to the top diving platform to have to individually experience to the height and experience of each prior diving board along the way, even if but for a moment. The lack of other detailing and the uniformity of the entire space also means there isn’t much to focus on but that journey from to the other. The best part of it is absolutely that each diving platform looks itself both like a giant diving board, but also like a curved arc up to it, letting the diver complete the tension by finishing that arc down to the pool. The architecture of the boards isn’t designed just to be functional, but to itself be apart of the function. As with the player wanting to go to a place, rather than just knowing they have to go there, I like the idea of a space inviting the acts that must take place in it rather than just holding the space for the act. 
 
-_Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. _
+_Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space_
 
 ![](https://media.timeout.com/images/105438498/630/472/image.jpg)
 ![](https://i0.wp.com/mytheatremates.com/wp-content/uploads/2019/05/CoronetTheatre_interior-by-David-Jensen-142.jpg?fit=793%2C529&ssl=1)
