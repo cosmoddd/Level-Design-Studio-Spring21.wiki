@@ -1,5 +1,6 @@
 Week1 
 I accidentally deleted Week1 stuff.
+
 Week 2
 **Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?**
 The one tip that most impresses me is the orienting effect of landmarks. I’ve learnt the visual leading techniques like color contrast, pinching, and openings attract, even as a player experiencing the games. However, despite that the idea of ‘Regional landmarks work as guidances and should be easily found almost anytime, not only in games but also in real-life’ is subconsciously obvious to me, I haven’t really take it into consideration when designing a game, especially for the concept of ‘the regional level design should make the landmark pop out, for all positions on the regional map.’.
