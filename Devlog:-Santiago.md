@@ -22,4 +22,4 @@ One technique that didn't quite resonate with me is the extent to which they say
 I really enjoy Hosking's idea of space creating atmosphere and not symbolism. This is very clear in Bruder's Chapel, the space disrupts the landscape yet feels like it belongs. Inside the chapel, Bruder uses his materials masterfully and creates a space that aims to connect you with the universe and the ethereal. In my work taking into consideration what materials more to guide a certain design idea is very appealing to me. Hosking also talked about thinking about space in terms of negative and positive space. Thinking about spaces in this way is a fantastic way of framing our relationship to space and allows us as designers to conceptualize more human spaces.
 
 
-Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
+**Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space.**
