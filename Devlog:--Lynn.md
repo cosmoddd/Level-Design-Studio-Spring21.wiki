@@ -6,7 +6,7 @@ I like how the London Quatic Centre encourage interactions with all levels of th
 
 **Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. **
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Ftwitter.com%2Fhashtag%2F%25E6%25B7%25B1%25E5%259C%25B3%25E6%25B5%25B7%25E5%25B2%25B8%25E5%259F%258E%3Flang%3Dde&psig=AOvVaw0YXAN1n-JVVVUVZ9jlBavb&ust=1613578692334000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIiar5vn7u4CFQAAAAAdAAAAABAJ
+https://pbs.twimg.com/media/DxqCGLJVYAAfDqN?format=jpg&name=medium
 
 I like this design in Costal City, Shenzhen, China. It has a wide open space with buildings that surrounds it, and in that open space there is a long and wired hallway that is very inviting. Placing it in the middle of the space kind of tells people this is the right way to go.
 Describe three gameplay sequences a player could do in the space and see if you can weave them together to form a coherent gameplay experien
