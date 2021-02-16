@@ -30,7 +30,7 @@ The Aquatic Center I feel has a little less that I took away, however I do think
 
 ### Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
 
-![MET](https://www.metmuseum.org/-/media/images/about-the-met/curatorial-departments/medieval-art/medieval_teaser.jpg?la=en)
+![](https://www.metmuseum.org/-/media/images/about-the-met/curatorial-departments/medieval-art/medieval_teaser.jpg?la=en)
 
 1. Statue puzzle: reading plaques / using clues among the statues to find a secret button of some kind to open the large gate.
 2. Stealth: Hiding behind pillars and art pieces to prevent detection by patrolling guards (line of sight).
