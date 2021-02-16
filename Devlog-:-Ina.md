@@ -1,3 +1,26 @@
+## Devlog 3
+
+Last week, I listened to another student's opinions, and found them to be very interesting.
+One of the most interesting aspects was that some students felt bad when the game directions were too obvious. They said this makes them feel the game is forcing them to go in a specific direction, making them feel that they are losing their freedom within the game. Personally, I prefer to have clear directions when I play a game because when I have too much freedom, I feel too tired to play the game. These different ideas make me think more about different perspectives.
+
+**1) Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?**
+
+The Bruder Klaus Chapel has a feeling of loneliness and mystery. Also, the external appearance of the building looks rectangular. However, when inside the building, it uses triangular shapes. Normally, using an A shape makes visitors feel tension, but I feel holiness in this building. As the speaker mentioned, the weight, the cavernousness, and the hole at the top of the ceiling are elements that make the building holy. I’m not sure how I can use these techniques in my own work, but maybe if I need to make a mystical building, I can apply them to that building. 
+
+
+Hadid’s London Aquatic Center uses layers to emphasize the diving tower. When I see the wall on the right side, I notice that the designer also added the window, pointing to the jumping tower. The window narrowed in the direction of the jumping tower. I might use this to emphasize specific locations or materials. I really like the emptiness of this room. When the player goes inside the swimming pool, they immediately focus on the diving tower. This leads the player naturally to the diving tower and allows them to try to climb over the tower. I think this is a great way to get attention from the players. I might use these techniques to put clues on the diving platform.
+
+**2) Find a picture on the Internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. **
+
+![](https://drive.google.com/file/d/1-xonp8GW6McKkIcpVeW8aiDKtsYvmrOn/view?usp=sharing)
+
+
+1) Hide gameplay - You are trapped in a weird dimension with a monster. The monster’s sight is not good, but it can hear very well. You need to hide from it.
+2) Your only weapons are particles that you picked from the floor. You can throw them to make a sound, so the monster goes in another direction.
+3) Try to escape from the weird dimension’s maze. You know there is one door for escape.
+
+_________________________________________________________________________________________________________________________________________________________
+
 ## Devlog 2
 
 1) Which tips did you find most useful in the video, and how would you see yourself using these tips in your own practice?
