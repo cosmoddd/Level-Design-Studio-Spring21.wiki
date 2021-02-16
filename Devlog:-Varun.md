@@ -2,11 +2,21 @@
 
 **Q1.** Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?
 
-**Ans.** 
+**Ans.** I really loved how the Bruder Klaus Chapel looked imposing and uninteresting from outside but is very mesmerizing and peaceful from the inside. I think that a lot of people might even mistake it for being some kind of silo or a container of some sort and the fact that it's target demographic is Shephards (due to its location and other factors) which is interesting to me, because in level design too, there is a target demographic for each level, which ties into the genre of the game. The most excellent levels are actually designed in such a way that they appeal to multiple demographics and is yet still very seamless in itself. I fell like that is something which I would love to incorporate in my own work.
 
 **Q2.** Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
 
 **Ans.** 
+
+![Burj Al Arab, Dubai](https://upload.wikimedia.org/wikipedia/commons/2/21/Burj_al_Arab_lobby_March_2008panod.jpg)
+
+I think a Die-Hard style action game where players keep ascending through the floors of this hotel will be very awesome
+
+Gameplay mechanics involved-
+
+* Cover-based shooting
+* Using Vents for stealth movement
+* Climbing exterior glass walls for certain set-piece like sections of the game
 
 **DEVLOG 02** 
 
