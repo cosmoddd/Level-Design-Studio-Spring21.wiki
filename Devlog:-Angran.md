@@ -9,7 +9,10 @@ As the highest hotel in North Korea, it sure draws attention to whoever visits t
 #2: Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
 In your devlog, post a picture of the room/structure. 
 Describe three gameplay sequences a player could do in the space and see if you can weave them together to form a coherent gameplay experience.
-
+![](https://images.fastcompany.net/image/upload/w_596,c_limit,q_auto:best,f_auto/fc/3037618-inline-i-1-terror-cell-block-02.jpg)
+-The horror part of a puzzle game, the player will have to avoid the monster by listening to its breathing noise.
+-The light would suddenly turn off and player will have to look for light switches-no flashlight!
+-The monster would hold its breath and try to sneak up on player, if everything suddenly goes too quiet, run!
 
 # Week 2
 #1: Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
