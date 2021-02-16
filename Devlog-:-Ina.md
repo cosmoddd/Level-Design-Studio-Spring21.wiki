@@ -10,7 +10,7 @@ The Bruder Klaus Chapel has a feeling of loneliness and mystery. Also, the exter
 
 Hadid’s London Aquatic Center uses layers to emphasize the diving tower. When I see the wall on the right side, I notice that the designer also added the window, pointing to the jumping tower. The window narrowed in the direction of the jumping tower. I might use this to emphasize specific locations or materials. I really like the emptiness of this room. When the player goes inside the swimming pool, they immediately focus on the diving tower. This leads the player naturally to the diving tower and allows them to try to climb over the tower. I think this is a great way to get attention from the players. I might use these techniques to put clues on the diving platform.
 
-**2) Find a picture on the Internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. **
+**2) Find a picture on the Internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space.**
 
 ![](https://drive.google.com/file/d/1-xonp8GW6McKkIcpVeW8aiDKtsYvmrOn/view?usp=sharing)
 
