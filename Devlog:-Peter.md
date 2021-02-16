@@ -6,8 +6,7 @@ Heyo this my devlog yo
 
 I think personally I am more interested in Wittkover's abstraction in Alberti's project. Wittkover's approach simplifies and optimizes the functionality of how buildings are structured. In exchange for a loss of culture, religion, and extravagance Wittkover creates a universally easy understanding for various architects. I believe this ultimately allows for mass manufacturing of these said designs due to their simplistic nature. Through this, I can appreciate the structure's "intent in design" rather than the smaller details which distract from the original purpose of the building. 
 
-2. 
-![]https://images.adsttc.com/media/images/5dfa/924f/3312/fd63/9600/001f/slideshow/Daniela_Mac_Adden_4.jpg?1576702536
+2. ![]https://images.adsttc.com/media/images/5dfa/924f/3312/fd63/9600/001f/slideshow/Daniela_Mac_Adden_4.jpg?1576702536
 
 
 
