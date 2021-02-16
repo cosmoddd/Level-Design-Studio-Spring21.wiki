@@ -33,7 +33,7 @@ I would say Hadid's stylistic approach to a traditional diving board was quite i
 2. Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
 
 ![](https://interioresminimalistas.com/wp-content/uploads/2019/12/casa-en-los-arboles-de-luciano-kruk-foto-daniela-mac-adden-0.jpg)
-This game scenario is based on a home robbery. You play from the perspective of the robber and your ultimate goal is to obtain valuables through looting and stealth. Avoid leaving any traces which maybe used to trace back to you. 
+This game scenario is based on a home robbery. You play from the perspective of the robber and your ultimate goal is to obtain valuables through looting and stealth. Avoid leaving any traces which may be used against you as evidence.  
 
 1.  Stealth Gameplay - Utilize space and little cubbies to get around the house without getting caught. Avoid areas that have light to not expose your shadow. 
 
