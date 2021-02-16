@@ -24,6 +24,8 @@ Not really, no. Maybe I'm just a sucker for Naughty Dog and their level design, 
 
 ### Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?
 
+I think the main way I would use something like the Bruder Klaus Chapel's approach would be mainly within the earlier phases of level design. Again, it seems that the usefulness of many of these architectural techniques depend on how far in the design process you are. For the BKC, it would be a good thing to think about when greyboxing, as you are trying to evoke meaning and pathing through simple shapes. 
+
 ### Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
 
 
