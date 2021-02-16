@@ -18,3 +18,15 @@ Honestly, I have to say that most of the tips seem extremely useful. I am curren
 ### Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
 
 Not really, no. Maybe I'm just a sucker for Naughty Dog and their level design, but I found everything to be quite helpful even if I won't necessarily use some of those techniques in the same way just due to smaller teams / budget / tools etc.
+
+
+# Week 3 - Architecture in Level Design
+
+### Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?
+
+### Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
+
+
+1. 
+2. 
+3. 
