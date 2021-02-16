@@ -6,10 +6,6 @@ Heyo this my devlog yo
 
 I think personally I am more interested in Wittkover's abstraction in Alberti's project. Wittkover's approach simplifies and optimizes the functionality of how buildings are structured. In exchange for a loss of culture, religion, and extravagance Wittkover creates a universally easy understanding for various architects. I believe this ultimately allows for mass manufacturing of these said designs due to their simplistic nature. Through this, I can appreciate the structure's "intent in design" rather than the smaller details which distract from the original purpose of the building. 
 
-2. ![]https://images.adsttc.com/media/images/5dfa/924f/3312/fd63/9600/001f/slideshow/Daniela_Mac_Adden_4.jpg?1576702536
-
-
-
 2. Can you think of a building where you live near or visited where its appearance is at odds with its purpose? Where the architectural form clashes with its use? Feel free to riff a bit here. Picture would be nice but optional.
 
 During my family's annual trip to South Korea, we were visiting Geoungju and we came across this [Starbucks](https://imgur.com/fgu3Jnd) which felt strangely out of place. Compared to the likes of cliche Starbucks locations such as ones found in [Florida](https://imgur.com/xQjKUwL) there is distinct uniqueness about the location found in Geoungju. This Starbucks imbues traditional Korean architecture patterns found in houses during the Goryeo period in Korean history. Lacking any sense of modern architectural development this Starbucks's layout is similar to that of a home with a counter. It even bends further into the gimmick and has a traditional Korean seating [arrangement](https://imgur.com/a5f7Ix8), found mainly in [Korean Barbeque](https://imgur.com/G256T9O) locations or Homes. 
@@ -34,4 +30,4 @@ In my opinion, Naughty Dog's definition of textures really didn't resonate with 
 
 I would say Hadid's stylistic approach to a traditional diving board was quite inspiring. Unlike the traditional formating of a diving board, Hadid's rendition takes the core functionality and adds a narrative. By disconnecting the different elevations of boards from its central staircase, the distinction for drastic elevation change is emphasized. Through this, Hadid evokes an emotional feeling of progression and accomplishment. By giving different levels their own room to shine the experience for the user is enhanced which further supports a narrative of the diver's intention to better themself. I look towards the minute elements within my level, so even for staircases, each stair will be blooming with personality. 
 
-2. 
+2. ![]https://interioresminimalistas.com/wp-content/uploads/2019/12/casa-en-los-arboles-de-luciano-kruk-foto-daniela-mac-adden-0.jpg
