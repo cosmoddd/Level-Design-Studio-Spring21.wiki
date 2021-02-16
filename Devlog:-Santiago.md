@@ -16,10 +16,17 @@ The most useful tip I found in the presentation was the use of denying affordanc
 **Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?**
 One technique that didn't quite resonate with me is the extent to which they say visual language influences the player. Yes, we do have subconscious associations for shapes and colors but I think this is pushing it to the extreme and we can use many of the other techniques such as pinching or framing to more directly influence the players expereince of a level. I think the overall composition of the level should be the central focus of blockmesh.
 
-
+Devlog 3:
 **Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?**
 
 I really enjoy Hosking's idea of space creating atmosphere and not symbolism. This is very clear in Bruder's Chapel, the space disrupts the landscape yet feels like it belongs. Inside the chapel, Bruder uses his materials masterfully and creates a space that aims to connect you with the universe and the ethereal. In my work taking into consideration what materials more to guide a certain design idea is very appealing to me. Hosking also talked about thinking about space in terms of negative and positive space. Thinking about spaces in this way is a fantastic way of framing our relationship to space and allows us as designers to conceptualize more human spaces.
 
 
 **Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space.**
+
+La Sagrada Familia in Barcelona, Spain presents an architecturally distinct space that offers great variety in how we can choose to engage with it.
+1) explore the winding staircases, back corridors, and overhangs.
+2) climb up the pillars and traverse through the ornate rafters by swinging or walking.
+3) stealthily investigate the ongoings of the priests in the church.
+![](https://res.cloudinary.com/fleetnation/image/private/c_fit,w_1120/g_south,l_text:style_gothic2:%C2%A9%20robertharding,o_20,y_10/g_center,l_watermark4,o_25,y_50/v1504094136/br9kmmphlai8t35yskd3.jpg)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcoKBUodvSd_-Q8p1Gd06VAJvcS7bqrsTqzQ&usqp=CAU)
