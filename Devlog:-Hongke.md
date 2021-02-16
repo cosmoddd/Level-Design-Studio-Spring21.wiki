@@ -5,7 +5,7 @@ The picture of that Chapel in the video just reminds me of a level design techni
 Three mechanics:
 1. Boss Fight. You can only get through this path by beating a boss that guards this place. (Sekiro)
 2. Stealth/Tail/Eavesdrop. Your target is walking in this path, and you climb onto the roofs to tail him. (Assassin's Creed)
-3. By turning the sky dark and lighting the lamps, it could be an oriental horror game. Being chased by a ghost could be great here: choose your path, left,right, or straight forward? (Devotion)
+3. By turning the sky dark, lighting the lanterns, and adding some creepy music, it could be an oriental style horror game. Being chased by a ghost could be great here: choose your path, left,right, or straight forward? (Devotion)
 
 Devlog 2:
 When the slides goes to the Openings Attract part, I almost said "WOW" by mouth when David Shaver showed a picture of an archway in Bloodborne. I was trying to imitate Hidetaka Miyazaki's level design in my this week's assignment, and I also put an archway in front of a boss room in my design. It was quite unintentional because I was just thinking about how to make the basic "map loop" that players move forward a certain amount of distance and find a shortcut that goes back to the checkpoint, which makes the overall exploration easier. After the map was almost done, I thought: "I should practice some Realtime CSG techniques." So I used the subtraction and intersection method of CSG to make an archway and placed it at the entrance of the boss room. It was such a mind blowup when I realized how I unintentionally matched Miyazaki's design style and also proved the effectiveness of placing an archway, or in other words, how effective the Opening Attract is.
