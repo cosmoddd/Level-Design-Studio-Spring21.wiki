@@ -13,7 +13,8 @@ Hadid’s London Aquatic Center uses layers to emphasize the diving tower. When 
 
 **2) Find a picture on the Internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space.**
 
-
+[https://www.pinterest.com/pin/175921929184695638/](https://www.pinterest.com/pin/175921929184695638/)
+(Picture here. I tried but I couldn't figure out how to upload the image)
 
 1) Hide gameplay - You are trapped in a weird dimension with a monster. The monster’s sight is not good, but it can hear very well. You need to hide from it.
 2) Your only weapons are particles that you picked from the floor. You can throw them to make a sound, so the monster goes in another direction.
