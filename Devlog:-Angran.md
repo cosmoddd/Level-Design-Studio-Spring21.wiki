@@ -1,7 +1,7 @@
 # Week 3
 #1: Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?
 
-Bruder Klaus Chapel is definitely an example from which I can learn the style. I'm very interested in using simple shape and color on the exterior design, and figuring out how to draw attention by creating contrast and putting my structure into the field of focus of my potential audiences. Also, comparing to other chapels, Bruder Klaus Chapel is certainly unconventional, and that's also something I'm aimming for-how to create the atmosphere that is unique from myself, such as holy, disturbing, sad, etc. However, as for Hadid's London Aquatic Center, while I did appreciate how the structure considered for its functionality and aesthetic, but I currently just couldn't draw much idea from it.
+Bruder Klaus Chapel is definitely an example from which I can learn the style. I'm very interested in using simple shape and color on the exterior design, and figuring out how to draw attention by creating contrast and putting my structure into the field of focus of my potential audiences. Also, comparing to other chapels, Bruder Klaus Chapel is certainly unconventional, and that's also something I'm aiming for-how to create the atmosphere that is unique from myself, such as holy, disturbing, sad, etc. However, as for Hadid's London Aquatic Center, while I did appreciate how the structure considered for its functionality and aesthetic, but I currently just couldn't draw much idea from it.
 Upon the topic of being inspired by other works, I want to refer to North Korea's Ryugyong Hotel:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Ryugyong_Hotel_-_August_27%2C_2011_%28Cropped%29.jpg/1200px-Ryugyong_Hotel_-_August_27%2C_2011_%28Cropped%29.jpg)
 As the highest hotel in North Korea, it sure draws attention to whoever visits the country, and to many people, the tower-ish structure sure created a lot of disturbance when considering the nature of the country itself. Therefore, there are many conspiracy theories surrounding this hotel, such the mind control tower or the secret weapon. This shows just how powerful a structure can be in influencing emotions (while in this case it might not be the designer's original attention-or maybe is it?).
@@ -10,9 +10,9 @@ As the highest hotel in North Korea, it sure draws attention to whoever visits t
 In your devlog, post a picture of the room/structure. 
 Describe three gameplay sequences a player could do in the space and see if you can weave them together to form a coherent gameplay experience.
 ![](https://images.fastcompany.net/image/upload/w_596,c_limit,q_auto:best,f_auto/fc/3037618-inline-i-1-terror-cell-block-02.jpg)
--The horror part of a puzzle game, the player will have to avoid the monster by listening to its breathing noise.
--The light would suddenly turn off and player will have to look for light switches-no flashlight!
--The monster would hold its breath and try to sneak up on player, if everything suddenly goes too quiet, run!
+1.The horror part of a puzzle game, the player will have to avoid the monster by listening to its breathing noise, and the monster would quickly move from one room from another-by crawling or teleportation.
+2.The light would suddenly turn off and player will have to look for light switches-no flashlight!
+3.During the second half of the level, The monster would sometimes hold its breath and try to sneak up on player, and everything will suddenly become too quiet. The player will have to run and use darkness to conceal.
 
 # Week 2
 #1: Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
