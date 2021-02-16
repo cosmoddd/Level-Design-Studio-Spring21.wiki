@@ -1,3 +1,32 @@
+### 02.16
+# Level Design Workshop: Architecture in Level Design
+
+_Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?_
+
+Yeah for sure. I love the simplicity and elegance of the Chapel, there's a real economy to it. The 'effect' is this really stirring, spiritual space but the tools used to get there are just form, light, and material. Definitely a reference point for what I'd like to achieve with my work. It's also notable that the power of the chapel comes as much from the surrounding environment as it does from the form of the building itself. The open sky above, the surrounding wheat field. It 'belongs' to the site while also standing out within it. It feels both ancient and new at the same time.
+
+_Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space._
+
+_In your devlog, post a picture of the room/structure._
+_Describe three gameplay sequences a player could do in the space and see if you can weave them together to form a coherent gameplay experience._
+
+
+This is the Glenstone Museum, outside D.C.:
+
+![](https://www.glenstone.org/wp-content/uploads/prod/2018/06/AV_Architecture-Hero-2433-1722x1080.jpg)
+
+It's characterized by big, open spaces as you approach the exterior of the main complex: 
+
+![](https://www.glenstone.org/wp-content/uploads/prod/2018/11/Patio_HERO850-1.jpg)
+
+And a "water court" with seasonal plant life and a large deck on the interior, surrounded by the museum's pavilions, which are connected by a glass-enclosed walkway that looks out onto the water court from every angle. 
+
+![](https://www.glenstone.org/wp-content/uploads/prod/2018/06/Glenstone-Water-Court-2171-1609x1080.jpg)
+
+I think it'd be a natural space to feature a series of encounters in the various pavilions that eventually lead to a final event on the deck, overlooking the water court. It's a similar effect to the Half Life level we looked at the other day - the player skirts around a primary focal point during the course of the level, possibly passing through it as they complete a series of tasks that eventually leads them to the center for some kind of resolution. The specifics of the gameplay mechanics are almost incidental - it could work as a structure for a series of narrative events just as easily as a series of combat encounters. Either way, the space lends itself to a specific kind of narrative arc, drawing the player in to the center of something.
+
+
+
 ### 02.08
 # Level Design Workshop: Blockmesh and Lighting Tips
 
