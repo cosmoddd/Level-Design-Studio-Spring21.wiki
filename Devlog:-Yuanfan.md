@@ -1,4 +1,18 @@
 ***
+## Week 3 Devlog
+### Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?
+11
+
+
+### Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
+11
+
+
+
+
+
+
+***
 ## Week 2 Devlog
 ### Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
 I think it is very important for level design to make players forget that they are walking in a "designed" world during the game.
