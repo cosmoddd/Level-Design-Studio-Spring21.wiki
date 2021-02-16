@@ -1,3 +1,23 @@
+# Week 3 Devlog
+
+**1. Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?**
+
+In the London Aquatic center, the architectural piece that I can see myself using in my own work are the individual podiums that were pointed out. Having individual vistas for the player to look out from feels like it would be a great place to have as observational points (for a weenie), but also just to provide the player with different vantage points to see both their journey, pathway, and out into the larger world that they would likely be venturing into. Something I need to consider further however is the materiality, which was brought up here. It comes more intuitively to consider what is inside the space, rather than what it is made of, but there are lots of different ways a space can be affected by how it's made. Walls can be defined as walls, no matter their material, but they would give off a different atmospheric quality if it were made of brick, versus if it were made of sheet metal.  
+
+Of the chapel space, the fact that it stands out in the middle of a field is what is the most striking bit to me. You can see trees lining the edge of the photograph, but the chapel is alone, standing tall like a monolith. It has its own space to breath, rather than be shrouded in the environment around it. The idea of having breathable space for some important structures makes them more powerful in the space, but also makes the journey there more focused. It isn't something to stumble across (and thus wouldn't likely suit a secret hideout, in the current context, as it feels much more open), but as something to deliberately head towards. I am personally a bit uncomfortable with the narrow holes that allow in slivers of light - while Hosking describes this as being an inviting, seemingly infinite space with an air of mystery, I see it as feeling much more claustrophobic. They're narrow enough to give just the smallest glimpse, which feels very restrictive (both inside and outside of the chapel). I think this highlights that different spaces have different emotional resonance for people who view it, just as other forms of artwork may affect their viewer. I did, however, see the mystery and ambiguity, and the notion of 'less is more' is something I would consider using in spaces to entice the player to come see more of. 
+
+One additional inspiration for me in design is (generally) architecture that transitions seamlessly from 'indoor' to outdoor space. It isn't as feasible in Canada (with the weather), but I recall on a visit to Italy the lovely visual juxtaposition between arches and green space. ![](https://lh3.googleusercontent.com/pw/ACtC-3d2A5Yb8z4NLe-op_l643GFdVrWL2HnTvVtMN_EgvQ9SG0iCmXSJ9x33UAD8QAuY1UxZHBg4nqEJAtHm4nqUxVdrDh-HlGR2kfLId8I4vIuH_lLS0O1i_lpVJbdBEeOKsKz6pvbrHrwz95i1nkjztH1aQ=w962-h542-no)
+It feels very inviting to have this simple transition into walkways, and then that further transition into truly indoor spaces that felt like a gradient of space more than two distinctly separate spaces (a building and the outdoors). 
+
+**2. Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space.**
+
+![](https://images.unsplash.com/photo-1556718537-5bbbe0ca0b67?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=967&q=80)
+
+1. Creeping around on the rafters to avoid detection from anyone below - stealth gameplay that encourages the player to drop down at the right moment to take out unsuspecting enemies, and to eavesdrop. _Line of sight and noise based stealth_
+
+2. The player can collect and compare papers from the table (and elsewhere) to unravel a mystery. _Logic and cryptic style puzzles._
+
+3. The player can climb up and down from the windows and from furniture. _Platforming and climbing using footholds._
 # Week 2 Devlog
 
 **1. Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?**
