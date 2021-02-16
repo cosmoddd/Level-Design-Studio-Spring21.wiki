@@ -16,3 +16,11 @@ Having watched the GDC Level Design workshop, I think all of the listed techniqu
 But I also feel that these techniques shouldn't be overly used because then it feels like we're trying to hold the player's hand.  Sometimes making things "too guided" remove some of the wonder and mystery in the environment, so it takes a bit of balance I think.  When I think about environments that you accidentally stumble upon, I think of the game Ghost of Tsushima.  There are many props and features that the game uses to help guide the player, but I think one of the aspects that make Ghost of Tsushima such a successful game is the way it rewards players for discovering things.  Removing a mini-map, using the wind and animals to guide players to areas without it being so obvious and in your face is refreshing and more rewarding I think.
 
 ![](https://images.pushsquare.com/bf0244fa466fb/ghost-of-tsushima-20200626213713.original.jpg)
+
+Devlog Entry 3:
+
+1.  The player is a Ninja and can use a harpoon/grappling hook to reach higher areas for assassinations or have better vantage points.  _Game mechanic that allows the player to use the level's verticality._
+2.  Grab objects on tables and throw them to alert enemies to sounds or as a form of distraction.  _Baiting A.I. with sound._
+3.  Take cover behind corridors, furnishings, or use elevation to get out of sight. _Enemy patrols with line of sight and hearing.  _ 
+
+![](https://cdn.discordapp.com/attachments/715671382356262954/811076860884025364/a878d63bb5e9e68b547c74194c2e24a0.png)
