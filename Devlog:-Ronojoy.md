@@ -12,7 +12,9 @@ Devlog #2
 Devlog #3 
 One of the things I found most intriguing about Bruder Klaus Chapel is its use of form. It stands out in the middle of the field almost like a weenie in the field without any other structures. The familiar but slightly altered form beckons people towards it. To be able to achieve something like this in my own work would be the goal. Using form to entice intrigue and curiosity from players and that being the primary motivation for exploration is in my opinion the most natural and fun form of exploration in games. Having a familiar facade that is oddly unfamiliar at the same time is the balance that the chapel strikes that I would like to reflect in my own work. 
 
-The Versailles Palace![](http://blog.ricksteves.com/wp-content/uploads/2013/08/p14-hall-mirrors-crowd.jpg)
+The Versailles Palace!
+
+[](http://blog.ricksteves.com/wp-content/uploads/2013/08/p14-hall-mirrors-crowd.jpg)
  
 Puzzle: Find the right paintings using hints scattered around the palace
 Stealth: A hitman style stealth system where you need to steal the paintings from the palace using the crowd as cover
