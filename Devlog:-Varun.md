@@ -10,7 +10,7 @@
 
 ![Burj Al Arab, Dubai](https://upload.wikimedia.org/wikipedia/commons/2/21/Burj_al_Arab_lobby_March_2008panod.jpg)
 
-I think a Die-Hard style action game where players keep ascending through the floors of this hotel will be very awesome
+I think a Die-Hard style action game where players keep ascending through the floors of the Burj Al Arab hotel in Dubai will be very awesome
 
 Gameplay mechanics involved-
 
