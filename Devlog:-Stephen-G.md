@@ -19,6 +19,10 @@ But I also feel that these techniques shouldn't be overly used because then it f
 
 Devlog Entry 3:
 
+_Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?_
+
+I found the building to be really interesting since it looked so simple from the outside, but so glorious on the inside.  I think there are fun and interesting ways to guide a player through architecture by designing environments that guide the eye in interesting ways.  One way I would apply this to one of my levels could be by way of an ancient place/temple overgrown by forest, vines, and massive roots.  And in this sense nature and architecure merge into a single space that allows a player to scale and traverse old ruins using the plants and roots that now reside within.  Massive roots can form bridges, walls can give way to vines and plants,  and the enivornment would make clever use of the buildings archticture and overgrown plants to make fun and interesting ways to explore.  In much the same Bruder Klaus's Chapel creates a space that guides and creates an atmosphere that encourages our behavior.
+
 1.  The player is a Ninja and can use a harpoon/grappling hook to reach higher areas for assassinations or have better vantage points.  _Game mechanic that allows the player to use the level's verticality._
 2.  Grab objects on tables and throw them to alert enemies to sounds or as a form of distraction.  _Baiting A.I. with sound._
 3.  Take cover behind corridors, furnishings, or use elevation to get out of sight. _Enemy patrols with line of sight and hearing._
