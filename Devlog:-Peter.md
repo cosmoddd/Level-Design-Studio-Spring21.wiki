@@ -22,3 +22,13 @@ Personally, I was really attracted to the practice of color. Utilizing color all
 2. Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
 
 In my opinion, Naughty Dog's definition of textures really didn't resonate with me. I felt that the use of textures can often lead a game to fall flat due to a dependency on explicit directions. If every single goal has signs leading the player, the player has no room for exploration and experimentation. The visual cues, attention to shapes and composition, all can be ignored with the addition of textures. Additionally, having such obvious textures makes it difficult to fully immerse yourself in the game. Though I love the versatility in its use, textures are bandaids that cover imperfections in level design. When you become too reliant on it, the level loses its character. 
+
+
+
+## Devlog 3 - 2/15/2021
+
+1. Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?
+
+I would say Hadid's stylistic approach to a traditional diving board was quite inspiring. Unlike the traditional formating of a diving board, Hadid's rendition takes the core functionality and adds a narrative. By disconnecting the different elevations of boards from its central staircase, the distinction for drastic elevation change is emphasized. Through this, Hadid evokes an emotional feeling of progression and accomplishment. By giving different levels their own room to shine the experience for the user is enhanced which further supports a narrative of the diver's intention to better themself. I look towards the minute elements within my level, so even for staircases, each stair will be blooming with personality. 
+
+2. 
