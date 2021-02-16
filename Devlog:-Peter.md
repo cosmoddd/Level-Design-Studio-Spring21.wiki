@@ -31,3 +31,11 @@ In my opinion, Naughty Dog's definition of textures really didn't resonate with 
 I would say Hadid's stylistic approach to a traditional diving board was quite inspiring. Unlike the traditional formating of a diving board, Hadid's rendition takes the core functionality and adds a narrative. By disconnecting the different elevations of boards from its central staircase, the distinction for drastic elevation change is emphasized. Through this, Hadid evokes an emotional feeling of progression and accomplishment. By giving different levels their own room to shine the experience for the user is enhanced which further supports a narrative of the diver's intention to better themself. I look towards the minute elements within my level, so even for staircases, each stair will be blooming with personality. 
 
 2. ![](https://interioresminimalistas.com/wp-content/uploads/2019/12/casa-en-los-arboles-de-luciano-kruk-foto-daniela-mac-adden-0.jpg)
+This game scenario is based on a home robbery. You play from the perspective of the robber. 
+
+1.  Stealth Gameplay - Utilize space and little cubbies to get around the house without getting caught. Avoid areas that have light to not expose your shadow. 
+
+2.  Looting - move objects while avoiding making sounds and leaving traces. Watch your stamina bar as you bring down items on the staircase. 
+
+3.  Combat - in the case of an encounter you must knock the owner unconsicous. But be sure to clean up the blood on the floor and carpets if any were to splatter.   
+
