@@ -21,6 +21,9 @@ Hadid’s London Aquatic Center uses layers to emphasize the diving tower. When 
 
 
 
+***
+
+
 
 ## Devlog 2
 
@@ -31,3 +34,5 @@ Overall, the tips are very useful, but I think the most interesting ones concern
 2) Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try aspects differently from how Naughty Dog used them?
 
 To be honest, I really like the way Naughty Dog works. Everything seemed self-explanatory and how they use elements is reasonable. Maybe, as I have a design background, clear and straightforward directions make me comfortable. Sometimes, I feel too much pressure to put all the elements in the right place, and this makes me so stressed. Thus, after I saw the presentation of Naughty Dog, I really enjoyed the video. My brain was not working architecturally, so I thought that level design would be one of my weakest points. After watching the video, I felt a greater understanding of level design and started to think about many paths how I can approach level design.
+
+***
