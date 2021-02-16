@@ -2,11 +2,25 @@
 
 **Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?** 
 
+One thing I like about the talk is how architecture structure can help set up the tone for the game using pure atmosphere. Similar to Bruder Klaus Chapel creates a sacred feeling, the last of us used a clear simple layout to set up a cozy tone for the beginning part of the game and a more melded level to set up the chaotic tone for the latter part of the game. 
+Another thing I like is the idea of weight and the shape of a level. How the weight and shape can be used to help establish the mood of levels. I feel like both techniques are very useful for my practice. I imagine it would be easy to start applying this to my level design, however it would be harder to have the level’s weight atmosphere and shape consistent throughout the game. And it would be much harder to have these aspects accurately reflect the tones and mood of the game while keeping the level narratively fitting and enjoyable to play. 
+
+
 **Find a picture on the internet of the space, structure, and interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space.**
 
 **In your devlog, post a picture of the room/structure.**
 
+![Outside view](http://cdn.home-designing.com/wp-content/uploads/2016/03/amazing-cantilever-architecture-inspiration.jpg)
+![Interior](http://cdn.home-designing.com/wp-content/uploads/2016/03/red-leather-living-room-furniture.jpg)
+
 **Describe three gameplay sequences a player could do in the space and see if you can weave them together to form a coherent gameplay experience.**
+
+I always want to make a home-alone type of game within a modern high tech luxury mansion. Players play as the owner/resident of the luxury mansion, they can access the camera, light, smart furniture, their small arsenal, the electronic door inside the mansion, etc. The goal of the game is to defeat waves of AI-controlled intruders. 
+1. Setup and familiarize with the mansion. Before the intruders arrive, players will have time to set booby traps around the mansion, familiarize with the mansion layout and camera position, and choose their weapons for the next round of intruders. 
+2. Stealth gameplay. Since players will be outnumbered, they have to use stealth to take out individual enemies one at a time. 
+3. Control the mansion. Players have to control the mansion to gain advantages over the intruders. For example, locate an enemy with the camera then remotely shut the door around the enemy to separate him from his team, so you can take out the enemy next to the trapped enemy.
+
+
 
 # Devlog 2
 
