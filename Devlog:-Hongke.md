@@ -2,6 +2,7 @@ Devlog 3:
 The picture of that Chapel in the video just reminds me of a level design technique from the video we watched last week, which is to set a landmark. If there's a duplication of this Chapel in a video game, I believe players definitely consider it as the next destination for them to move forward. Putting a negative space inside a huge positive space is just so suitable for guiding the direction. Also it is quite aesthetically approachable. Its bright color and non-sharp shape demonstrate a safe signal that is friendly for players to approach, especially when it's after a drastic gaming experience like being chased by a monster or traveling through a dangerous place.
 
 ![](https://ss0.bdstatic.com/70cFuHSh_Q1YnxGkpoWK1HF6hhy/it/u=1009957709,1489290827&fm=26&gp=0.jpg)
+
 Three mechanics:
 1. Boss Fight. You can only get through this path by beating a boss that guards this place. (Sekiro)
 2. Stealth/Tail/Eavesdrop. Your target is walking in this path, and you climb onto the roofs to tail him. (Assassin's Creed)
