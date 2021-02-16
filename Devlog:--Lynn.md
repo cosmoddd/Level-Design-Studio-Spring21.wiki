@@ -1,3 +1,24 @@
+Devlog 3 - 2/15: Claire Hosking GDC - Architecture in Level Design https://www.youtube.com/watch?v=XW7KvppTspc
+
+**Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?**
+
+I like how the London Quatic Centre encourage interactions with all levels of the diving boards. Users can actually step on each board and feel the space and the difference. Comparing to a traditional diving facility, this the smoothness of enables sense of security and lightweight. Inspired by this, I would consider more about the user psychology and user route in my later designs.
+
+**Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. **
+
+https://www.google.com/url?sa=i&url=https%3A%2F%2Ftwitter.com%2Fhashtag%2F%25E6%25B7%25B1%25E5%259C%25B3%25E6%25B5%25B7%25E5%25B2%25B8%25E5%259F%258E%3Flang%3Dde&psig=AOvVaw0YXAN1n-JVVVUVZ9jlBavb&ust=1613578692334000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIiar5vn7u4CFQAAAAAdAAAAABAJ
+
+I like this design in Costal City, Shenzhen, China. It has a wide open space with buildings that surrounds it, and in that open space there is a long and wired hallway that is very inviting. Placing it in the middle of the space kind of tells people this is the right way to go.
+Describe three gameplay sequences a player could do in the space and see if you can weave them together to form a coherent gameplay experien
+ce. I'll post an example here: https://github.com/cosmoddd/Level-Design-Studio-Spring21/wiki/Devlog:--Greg 
+A stealth gameplay experience:
+~ Player need to wall through the hallway and avoid being found.
+~ The light that pass through from the hole of the ceiling will catch the player.
+~ There will be enemies with flashlights that are randomly generated from the surrounded buildings. Their flashlight will randomly scan the existence of player through the side holes of the hallway.
+
+
+
+
 Devlog 2 - 2/9: GDC talk Level Design Workshop: Blockmesh
 
 1. Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
