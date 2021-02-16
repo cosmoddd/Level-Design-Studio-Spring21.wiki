@@ -2,7 +2,13 @@
 
 ### Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?
 
+I'm really interested in some of the ideas Claire Hosking presents about the Chapel. Leading what would be the player in this analogy to somewhere they want to go, the techniques used to generate curiosity as a means to direct the experience of the observer. Instead of focusing on how to make the player go somewhere, focusing on how to make the player _want_ to go somewhere. In practice, these two considerations lead to the same outcome, but one seems more gratifying. I also appreciate the elegant efficiency of how the space was used, the door (a place you would obviously be led to if your interest was piqued about a structure) also gives clue to the purpose, and the concrete interior being left with holes in it to mimic the idea of a foreign and contrasting space within the confines of an already strangely shaped structure on the outside. mainly though, the framing of considering what would attract a player rather than what would guide a player is far more interesting to me.
+
 ### Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
+![](https://i0.wp.com/lacriaturacreativa.com/wp-content/uploads/2017/02/onu-mujeres-egipto3.jpg)
+### 1. Sabotage Sabotage certain elements of the process in order to get what you need from the space 
+### 2. Perform a range of specialized tasks in order to blend in and avoid like you don't know what you are doing
+### 3. Stay out of the sightline of the foreman, who knows who should be there and who shouldn't
 
 # Devlog 2:
 
