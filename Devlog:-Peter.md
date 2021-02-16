@@ -30,4 +30,4 @@ In my opinion, Naughty Dog's definition of textures really didn't resonate with 
 
 I would say Hadid's stylistic approach to a traditional diving board was quite inspiring. Unlike the traditional formating of a diving board, Hadid's rendition takes the core functionality and adds a narrative. By disconnecting the different elevations of boards from its central staircase, the distinction for drastic elevation change is emphasized. Through this, Hadid evokes an emotional feeling of progression and accomplishment. By giving different levels their own room to shine the experience for the user is enhanced which further supports a narrative of the diver's intention to better themself. I look towards the minute elements within my level, so even for staircases, each stair will be blooming with personality. 
 
-2. ![]https://interioresminimalistas.com/wp-content/uploads/2019/12/casa-en-los-arboles-de-luciano-kruk-foto-daniela-mac-adden-0.jpg
+2. ![](https://interioresminimalistas.com/wp-content/uploads/2019/12/casa-en-los-arboles-de-luciano-kruk-foto-daniela-mac-adden-0.jpg)
