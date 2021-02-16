@@ -6,6 +6,10 @@ Heyo this my devlog yo
 
 I think personally I am more interested in Wittkover's abstraction in Alberti's project. Wittkover's approach simplifies and optimizes the functionality of how buildings are structured. In exchange for a loss of culture, religion, and extravagance Wittkover creates a universally easy understanding for various architects. I believe this ultimately allows for mass manufacturing of these said designs due to their simplistic nature. Through this, I can appreciate the structure's "intent in design" rather than the smaller details which distract from the original purpose of the building. 
 
+2. 
+![]https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.archdaily.com%2F931250%2Fconcrete-countertops-brutalism-in-the-kitchen&psig=AOvVaw32Axov1HYEQdwmjD_AN0Hh&ust=1613526190871000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKjc0PKj7e4CFQAAAAAdAAAAABBh
+
+
 
 2. Can you think of a building where you live near or visited where its appearance is at odds with its purpose? Where the architectural form clashes with its use? Feel free to riff a bit here. Picture would be nice but optional.
 
