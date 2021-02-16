@@ -21,6 +21,6 @@ Devlog Entry 3:
 
 1.  The player is a Ninja and can use a harpoon/grappling hook to reach higher areas for assassinations or have better vantage points.  _Game mechanic that allows the player to use the level's verticality._
 2.  Grab objects on tables and throw them to alert enemies to sounds or as a form of distraction.  _Baiting A.I. with sound._
-3.  Take cover behind corridors, furnishings, or use elevation to get out of sight. _Enemy patrols with line of sight and hearing.  _ 
+3.  Take cover behind corridors, furnishings, or use elevation to get out of sight. _Enemy patrols with line of sight and hearing._
 
 ![](https://cdn.discordapp.com/attachments/715671382356262954/811076860884025364/a878d63bb5e9e68b547c74194c2e24a0.png)
