@@ -10,6 +10,7 @@ As the highest hotel in North Korea, it sure draws attention to whoever visits t
 In your devlog, post a picture of the room/structure. 
 Describe three gameplay sequences a player could do in the space and see if you can weave them together to form a coherent gameplay experience.
 
+
 # Week 2
 #1: Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
 To be honest, all of these are, as he said, the guidance principles for a level design. Shapes and colors are what most of us are at right now, but it's only a matter of time before we move to lighting, texturing, adding bread crums, etc. Although with all that said, I do argue that not all those principles would apply to a level at the same time. For example, gates and valves and openings seem more like a "nice-to-have" but not a must, and when it comes to different levels, I fear that too much focus on such principles might cause me to derail from the artistic and aesthetic intentions I had for my levels.
