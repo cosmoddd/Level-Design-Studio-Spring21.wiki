@@ -17,5 +17,7 @@ The Versailles Palace:
 ![](http://blog.ricksteves.com/wp-content/uploads/2013/08/p14-hall-mirrors-crowd.jpg)
  
 Puzzle: Find the right paintings using hints scattered around the palace
+
 Stealth: A hitman style stealth system where you need to steal the paintings from the palace using the crowd as cover
+
 Swinging: Unrelated to ^ but I wanted to swing on the chandeliers in the hall and I think that would be a fun mechanic
