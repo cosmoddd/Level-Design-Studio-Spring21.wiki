@@ -25,8 +25,8 @@ I really enjoy Hosking's idea of space creating atmosphere and not symbolism. Th
 **Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space.**
 
 La Sagrada Familia in Barcelona, Spain presents an architecturally distinct space that offers great variety in how we can choose to engage with it.
-1) explore the winding staircases, back corridors, and overhangs.
-2) climb up the pillars and traverse through the ornate rafters by swinging or walking.
-3) stealthily investigate the ongoings of the priests in the church.
+1) explore the winding staircases, back corridors, and overhangs to find lore interactable. (Interactable items that fill out the world)
+2) climb up the pillars and traverse through the ornate rafters by swinging or walking. (interesting traversal options with a very open vertical space/ Assasins Creed-esque)
+3) stealthily investigate the ongoings of the priests in the church. (listen to NPCs dialogue from a distance to unlock a quest option/hitman)
 ![](https://res.cloudinary.com/fleetnation/image/private/c_fit,w_1120/g_south,l_text:style_gothic2:%C2%A9%20robertharding,o_20,y_10/g_center,l_watermark4,o_25,y_50/v1504094136/br9kmmphlai8t35yskd3.jpg)
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcoKBUodvSd_-Q8p1Gd06VAJvcS7bqrsTqzQ&usqp=CAU)
