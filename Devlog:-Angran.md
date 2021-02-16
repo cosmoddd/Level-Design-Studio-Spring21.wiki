@@ -10,6 +10,7 @@ As the highest hotel in North Korea, it sure draws attention to whoever visits t
 In your devlog, post a picture of the room/structure. 
 Describe three gameplay sequences a player could do in the space and see if you can weave them together to form a coherent gameplay experience.
 ![](https://images.fastcompany.net/image/upload/w_596,c_limit,q_auto:best,f_auto/fc/3037618-inline-i-1-terror-cell-block-02.jpg)
+
 1.The horror part of a puzzle game, the player will have to avoid the monster by listening to its breathing noise, and the monster would quickly move from one room from another-by crawling or teleportation.
 
 2.The light would suddenly turn off and player will have to look for light switches-no flashlight!
