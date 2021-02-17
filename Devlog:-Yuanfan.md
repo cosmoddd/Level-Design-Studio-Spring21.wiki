@@ -13,7 +13,9 @@ This great idea was realized by Bruder Klaus Chapel.
 ![皮拉内西](https://user-images.githubusercontent.com/56196639/108184961-bb5cc280-7146-11eb-8e93-1aad14da6833.jpg)
 
 Change the structure of the building and find a way to escape the maze.
+
 Escape from the monster's tracking.
+
 Looking for treasures.
 
 
