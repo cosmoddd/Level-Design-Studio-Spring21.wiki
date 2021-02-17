@@ -4,16 +4,17 @@
 ![doorofperception com-Étienne-Louis_Boullée-4](https://user-images.githubusercontent.com/56196639/108184487-3d98b700-7146-11eb-8a66-904b82e00932.jpg)
 
 I like Bruder Klaus Chapel very much because this building reminds me of many architectural designs that have not been realized in history.
-
 For example, the Newton Memorial (Cénotaphe de Newton) project designed by the great architect Étienne-Louis Boullée in 1784 has a similar concept of a dome with stars.
-
 The plan is a huge spherical dome, and there are many small holes in the dome. During the day, the lights are not turned on in the dome, and sunlight enters the room through the small holes. Like the stars in the dark night sky.
-
 This great idea was realized by Bruder Klaus Chapel.
 
 
 ### Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. 
-11
+![皮拉内西](https://user-images.githubusercontent.com/56196639/108184961-bb5cc280-7146-11eb-8e93-1aad14da6833.jpg)
+
+Change the structure of the building and find a way to escape the maze.
+Escape from the monster's tracking.
+Looking for treasures.
 
 
 
