@@ -1,0 +1,1 @@
+## [MIDTERM](https://github.com/cosmoddd/Level-Design-Studio-Spring21/wiki/Midterm-Rubric)
