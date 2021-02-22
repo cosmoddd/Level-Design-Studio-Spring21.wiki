@@ -1,3 +1,45 @@
+**Devlog 4 : Midterm 1**
+
+_Which space are you going to be the subject for your midterm? _
+
+Westfield London
+
+_What draws you to that space? _
+
+It’s a dense mall I have a lot of experience with, with large open areas both interior and exterior with many small corridors between, especially if you include the shops. It’s both very easy to navigate given these large paths, while also a struggle to find just the right staircase or shop you’re looking for. I also love some its architectural flair, like tree shaped struts used to hold up the waved roof. Equally, the mechanics I want to use revolve around pushing boxes around to carry key objects. By setting my level in an abandoned, maybe even overgrown mall, I could justify these boxes (part of a abandoned closing up operation), along with the key system. This also allows me to still make larger spaces, but shutter all the stores I don’t want interacted with to avoid unneeded dev time. The idea of combining the architectural pure white steel trees with actual foliage sounds like a wonderful detail to play into, as does having to crisscross between multiple stores through back rooms or light fixtures. It allows for a lot of visual and architectural differentiation while still having a pretty solid design layout and style to unite everything. Like white being neutral spaces letting me having important objects hold colour, or different stores having different interior styles, but their placement and functions all being united (items at front, cash register at back, 2nd floor windows being used to overlook other stores). While the location itself is far too large to recreate, I can imagine my version focusing on the more vertical center rather, as my concepts for puzzles certainly lean more vertical at the moment.
+
+_What mechanics will you use?_
+
+I plan on using 3, though possibly just 2 with some further experimentation. The first is the Teleport gun, which will act as the main navigational mechanic and one I will presume players know how to use when they enter. It’s relatively simple in concept and allows for an almost uncontrollable amount of movement, so I think it will let players have a lot of fun in the space without itself being important for solving different puzzles. The second mechanic is the objects you can pick up and throw. I choose this for two reasons, one being that you can use these objects as keys for doors, and two because the object takes up the same physical space and button prompts as the teleport gun. With only a little code, I was able to make it so you can’t teleport while holding an object. This sets up a lot of fun puzzles where you can physically access a location with the teleport gun, but need to scout out how to bring the object with you to open the door to the next location. As part of this, my final mechanic is the pushable boxes. As mentioned, I imagine these are cardboard boxes from abandoned stores. You could push these around to make pathways for yourself holding the key object, letting you gain height to throw it to locations you can then teleport too. This is also because I had some issues pushing the boxes with the player character, but when holding an object with more mass it became much easier. It feels like this could be a fun dynamic to play with, using objects to push other objects to let you carry object up higher, or throwing an object to knock another one down cause you don’t have the mass to push it. What I need to experiment with is the ability to pick these larger boxes up, as I worry they might clip through the camera or trivialize some of the puzzles. However, in testing I was also having issues where a box would fall the wrong way without massive design restrictions, and the player would have no way to right it. So picking and throwing boxes might be the best solution, even if I do still keep the box package. 
+
+_This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?_
+
+Oblique Approach - Mechanics dictate the level will be a first pass of how do I get there, then more thoroughly how do I bring this there. Oblique approaches will emphasize both, highlighting a location along with making clear that the path will be unclear. 
+
+Entrance: Making the opening lower, wider or narrower than anticipated, deep or circuitous. - Also like this as I’ll be working in a space where entrances should be easily found but will be made more difficult for gameplay. Thus an obvious entrance made odd or strange really highlights this, and gives me opportunity to make it strange in a way that also prevents easy access. For example a wide entrance up some stairs, but the stairs are covered in rubble / trash. 
+
+Entrance to the Administration Building, Johnson Wax Co - Definitely seems like a good piece to hone in on for an opening. Could set up further objectives through layer of walls that way. Might make the concept as a whole easier to visualize. 
+
+Steps and Ramps add a temporal quality: The Westfield mall has a great opening if you come in from the tube station, involving rounding past a corner with a big screen, before going up a big ramp to the main entrance, with further ramps and escalators branching off of it acting as entrances. Great at building tension before you get inside, and I definitely want to use it as an opening act.  
+
+Linear and Radial pathways will likely be my focus, given that I want this to feel like a naturalistic space with stores to explore, but also because I want the player to move through the environment in a relatively straightforward way (i.e getting to the top of the mall), so while there might be smaller hubs, you’ll move through them in a linear fashion.
+
+House of Old Westbury, New York – Another good reference for how I could make paths or entrances that only need a hint of destruction to make a puzzle.
+
+Bookstaver House, Westminister – Same as above
+
+Pass by spaces – Given my mall setting, there will be a lot of passing by spaces, especially when scouting out where to go. 
+
+Pass through spaces – Sometimes the solution will be find in specific stores and require you to navigate through them. 
+
+Terminate in a space – I’m thinking through my design as I’m writing, but at the top of the Westfield Mall is a movie theater. I like the idea of that as an ending point you might spot from the start. Seeing a big screen through a window, with the logo out front and in doors. Ending in the movie theater, lowering the blinds. Maybe you start with a film canister and have to carry it all the way through? (Note: Now going forward with this idea)
+
+Open on One Side – The main kind of circulation space for me, again given the store nature. While you will move inside the mall, the ceilings are so high and abstract as to be its own exterior. Might be fun to contrast a more dense walking in experience with a grander more open interior. 
+
+
+
+
+
 **Devlog 3 : Architecture in Level Design**
 
 
