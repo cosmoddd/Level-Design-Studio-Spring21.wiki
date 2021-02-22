@@ -1,6 +1,6 @@
 Hello, this is my devlog.
 ### **Devlog - 04:**
-For my midterm project, my level will take place in a shopping mall, particularly with design conventions from the '80s and the'90s. A few elements that struck out to me while gathering references are the use of glass ceilings and the layering of geometric elements of the stairs, mezzanine and floor balconies. Also another element that draws me to the space is the use of plants throughout a mall's interior, which is strange but creates a dense atmosphere to its space.
+For my midterm project, my level will take place in a shopping mall, particularly with design conventions from the '80s and the'90s like the Riverchase Galleria or South Bay Galleria in California. A few elements that struck out to me while gathering references are the use of glass ceilings and the layering of geometric elements of the stairs, mezzanine and floor balconies. Also another element that draws me to the space is the use of plants throughout a mall's interior, which is strange but creates a dense atmosphere to its space.
 
 For the blockout, the mechanics I will use will be the throwing item mechanic, enemy detection and the lock and key. The mechanics will be framed around stealth gameplay with the narrative of escaping the shopping mall, perhaps from a group of enemies or from a single enemy. I think it will be interesting playing around with the different elevations and obstacles a shopping mall can have in a stealth gameplay.
 
