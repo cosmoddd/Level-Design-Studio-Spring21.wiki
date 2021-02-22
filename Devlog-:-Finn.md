@@ -1,10 +1,10 @@
 **Devlog 4 : Midterm 1**
 
-___Which space are you going to be the subject for your midterm? ___
+_Which space are you going to be the subject for your midterm_?
 
 Westfield London
 
-___What draws you to that space? ___
+_What draws you to that space_?
 
 It’s a dense mall I have a lot of experience with, with large open areas both interior and exterior with many small corridors between, especially if you include the shops. It’s both very easy to navigate given these large paths, while also a struggle to find just the right staircase or shop you’re looking for. I also love some its architectural flair, like tree shaped struts used to hold up the waved roof. Equally, the mechanics I want to use revolve around pushing boxes around to carry key objects. By setting my level in an abandoned, maybe even overgrown mall, I could justify these boxes (part of a abandoned closing up operation), along with the key system. This also allows me to still make larger spaces, but shutter all the stores I don’t want interacted with to avoid unneeded dev time. The idea of combining the architectural pure white steel trees with actual foliage sounds like a wonderful detail to play into, as does having to crisscross between multiple stores through back rooms or light fixtures. It allows for a lot of visual and architectural differentiation while still having a pretty solid design layout and style to unite everything. Like white being neutral spaces letting me having important objects hold colour, or different stores having different interior styles, but their placement and functions all being united (items at front, cash register at back, 2nd floor windows being used to overlook other stores). While the location itself is far too large to recreate, I can imagine my version focusing on the more vertical center rather, as my concepts for puzzles certainly lean more vertical at the moment.
 
