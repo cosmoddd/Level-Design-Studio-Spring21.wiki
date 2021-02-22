@@ -33,4 +33,4 @@ Devlog Entry 4:
 
 One of the places depicted in Form, Space, and Order Chapter 5 that caught my eye was _The Acropolis_ in Athen's Greece.  The drawn schematic here really inspired me to use the area because it already looks like a place a player might have fun running around in.  My imagination just started flaring up when I started thinking of how a player would navigate and explore the area.  For the mechanics, I felt that Block pushing, Wall Climbing, and Lock & Key made sense given the aesthetic and feel area.  Along with creating some collectibles which I've dubbed artifacts that must be combined to open a gateway to Greek Gods!  Or so I would like to think.  I'll be using a combination of techniques that Chapter 5 mentioned, such as frontal and oblique approaches, projected and flush entrances, as well as linear and radial paths.  Below is the intended map design I'll be using to pursue the development of this project.
 
-![](https://imgur.com/a/2OXxhGF)
+![](https://i.imgur.com/rq11f1X.png)
