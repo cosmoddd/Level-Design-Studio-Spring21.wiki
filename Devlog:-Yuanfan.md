@@ -1,4 +1,24 @@
 ***
+## Week 4 Devlog
+### Which space are you going to be the subject for your midterm?
+A religious building in the middle of the ocean, not very functional.
+
+### What draws you to that space? 
+Religious buildings do not need to consider too much practicality, it is very suitable for spatial experiments.
+
+### What mechanics will you use?
+Walking simulator, changing terrain, opening locked doors.
+
+### This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?
+Grid Configurations.
+And I hope to experiment as many staircase forms as possible in the project.
+
+
+
+
+
+
+***
 ## Week 3 Devlog
 ### Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?
 ![doorofperception com-Étienne-Louis_Boullée-4](https://user-images.githubusercontent.com/56196639/108184487-3d98b700-7146-11eb-8a66-904b82e00932.jpg)
