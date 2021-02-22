@@ -1,5 +1,6 @@
 
 ****Devlog 4:****
+
 My level of the midterm project would take place in a subway station, which would include both the railway and the interior structure. The station building would be set on the ground. The classic map in CS1.6 called Train inspires me to select this space. Two aspects draw me to select this space. The first is that the classic map in CS1.6 called Train impressed me a lot when I was playing it during my childhood. The scene in this kind of public transportation space would give players a strong immersive feeling. layout of the cabins has lots of potentials to make fun experience. Another element is the contrast between the inside structure and the overall train layout. I think it is very fun to design a space mixed with narrow cabins and large spaces.   
 
 I would choose Grabbing hook and lock&key. which I think has a strong puzzle and action feeling. These two mechanics would work well with the feature of the station and cabins.The reading this week also gave me lots of inspiration for my midterm project. The pass-by spaces and pass-through spaces are two typical structures in a railway station. Also, I think entrances is another interesting structure. The entrance (door) on the train and entrance of a public building would vary a lot.
