@@ -10,7 +10,7 @@ Whitney Museum is one of my favorite places in New York. I’ve been there numer
 I am thinking of using a moving platform, a locked door and key system (+ or maybe throwing stuff).
 I actually want to make a game that is like a treasure hunt. The players will get the clues as a prize for progressing through each stage (room?), and after they get all the clues, they can discover where the treasure is located. Maybe I can use item slots. 
  
-**This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space. Which examples and techniques presented in the book might you consider using for your midterm project? **
+**This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space. Which examples and techniques presented in the book might you consider using for your midterm project?**
 
 _Spiral pathing _
  The Whitney Museum has a beautiful appearance, so I might use this technique to make a player interested in the building.
