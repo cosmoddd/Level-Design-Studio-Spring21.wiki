@@ -44,7 +44,7 @@ This game scenario is based on a home robbery. You play from the perspective of 
 
 ## Devlog 4 - 2/22/2021
 
-Which space are you going to be the subject for your midterm?
+"Which space are you going to be the subject for your midterm?"
 
 What draws you to that space?
 
