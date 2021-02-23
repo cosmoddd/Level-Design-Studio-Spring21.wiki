@@ -44,10 +44,13 @@ This game scenario is based on a home robbery. You play from the perspective of 
 
 ## Devlog 4 - 2/22/2021
 
-"Which space are you going to be the subject for your midterm?"
+Which space are you going to be the subject for your midterm?
 
 What draws you to that space?
 
+
 What mechanics will you use?
+
+The mechanics I will be utilizing are enemy detection, locks and keys, and being able to push blocks. Players will traverse the museum grounds past opening hours and attempt to steal an item hidden deep in the showcase room. Avoid security and escape with the item without getting caught.
 
 This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space. Which examples and techniques presented in the book might you consider using for your midterm project?
