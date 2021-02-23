@@ -1,4 +1,4 @@
-Dev Log 1:
+# Dev Log 1:
 **After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in how Wittkover abstracted everything in Alberti's projects?**
 
 I see value in both views. I was initially drawn towards the traditional approach of engaging with architecture and saw the intrinsic value of learning the context and space in which the work exists. Seeing the context allows for a more complete engagement with the work and the people that made it. It brings to light the reasoning behind the aesthetic decisions. As I continued to watch the video I started to understand what Wittkover was attempting to convey with his dramatic simplification of Alberti’s works. By removing the context he managed to extract the formal structures that Alberti was working with and could then utilize these concepts in wider contexts without being bogged down by the history of the work.
@@ -9,14 +9,14 @@ Costa Rica’s Center of Culture and Children’s Museum is located in the old c
 
 ![](https://images.visitarcostarica.com/museo-de-los-ninos-costa-rica.jpg)
 
-Dev Log 2:
+# Dev Log 2:
 **Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?**
 The most useful tip I found in the presentation was the use of denying affordances it seems obvious but I feel like it needs to be said. If players are only told this is where you should go but not you can't go anywhere else they might spend time attempting many wrong routes just because there was no indication that it is simply not possible to go that way. The incorporation of these so early in the design process also surprised me since I would have thought that even primitive art like we see in the example might come at a later stage. 
 
 **Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?**
-One technique that didn't quite resonate with me is the extent to which they say visual language influences the player. Yes, we do have subconscious associations for shapes and colors but I think this is pushing it to the extreme and we can use many of the other techniques such as pinching or framing to more directly influence the players expereince of a level. I think the overall composition of the level should be the central focus of blockmesh.
+One technique that didn't quite resonate with me is the extent to which they say visual language influences the player. Yes, we do have subconscious associations for shapes and colors but I think this is pushing it to the extreme and we can use many of the other techniques such as pinching or framing to more directly influence the player's experience of a level. I think the overall composition of the level should be the central focus of blockmesh.
 
-Devlog 3:
+# Devlog 3:
 **Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?**
 
 I really enjoy Hosking's idea of space creating atmosphere and not symbolism. This is very clear in Bruder's Chapel, the space disrupts the landscape yet feels like it belongs. Inside the chapel, Bruder uses his materials masterfully and creates a space that aims to connect you with the universe and the ethereal. In my work taking into consideration what materials more to guide a certain design idea is very appealing to me. Hosking also talked about thinking about space in terms of negative and positive space. Thinking about spaces in this way is a fantastic way of framing our relationship to space and allows us as designers to conceptualize more human spaces.
@@ -30,3 +30,17 @@ La Sagrada Familia in Barcelona, Spain presents an architecturally distinct spac
 3) stealthily investigate the ongoings of the priests in the church. (listen to NPCs dialogue from a distance to unlock a quest option/hitman)
 ![](https://res.cloudinary.com/fleetnation/image/private/c_fit,w_1120/g_south,l_text:style_gothic2:%C2%A9%20robertharding,o_20,y_10/g_center,l_watermark4,o_25,y_50/v1504094136/br9kmmphlai8t35yskd3.jpg)
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcoKBUodvSd_-Q8p1Gd06VAJvcS7bqrsTqzQ&usqp=CAU)
+
+# Devlog 4
+**Which space are you going to be the subject for your midterm?**
+The Daisho-In Buddhist temple in Miyajima Japan
+
+What draws you to that space?
+The temple is nestled on top of a hill hidden between the trees. While backpacking with my sister through japan I remember seeing the green roofs peeking between the trees and wanting to explore that space. We walked towards the rooftops and finally, we encountered a massive staircase that led up to them. The space felt magical, there were lots of branching paths that went in and out of the woods connecting different buildings in the complex. The main courtyard felt spacious and let you breathe as you moved between the different buildings.
+
+**What mechanics will you use?**
+I am planning on using wall climbing, moving platforms, and destructible terrain. 
+
+**This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?**
+I'm considering using the frontal and oblique approaches for different buildings as you enter the space to guide the player's attention to specific areas. I also plan on using pass by spaces and pass-through spaces as well as terminating the path in a space that I feel gives importance to space since it concludes your journey on the path.
+
