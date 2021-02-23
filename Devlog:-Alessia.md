@@ -1,3 +1,18 @@
+# Week 4 Devlog
+
+**1. Which space are you going to be the subject for your midterm? What draws you to that space?**
+
+For my midterm project, I am inspired by two spaces. The first space, which is an inspiration for the approach and exit, is the area surrounding [the Sanctuary of Santa Maria Dell'isola](http://www.santuariosantamariadellisolatropea.it/it/) in Tropea, Calabria (in Southern Italy). 
+
+View towards the town      |  View Towards the Ocean
+:-------------------------:|:-------------------------:
+![](https://i.pinimg.com/originals/60/31/99/6031998ecf8e7a480f76c510fce01c9f.jpg)   |  ![](https://www.italianways.com/wp-content/uploads/2017/01/santa-maria-isola-4.jpg)
+
+I am drawn to the vastly varying elevations within this space, and the way that this outcropping of rock sits separate from the main town, a stark contrast against the flat waterline of the ocean before it. There is also an interesting, semi-secluded rock formation behind the cliff face, looking out onto the ocean that makes for an interesting loop around scenic view, should the player enter or exit this area. It is interesting from every angle, and approaching the building itself requires the player to descend to this flatter, less tense space, and then ascend back upwards into an area with more edges and energy. 
+
+Since I cannot find an interior view of this space, my second inspiration is for the building itself:  
+
+
 # Week 3 Devlog
 
 **1. Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?**
