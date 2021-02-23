@@ -2,19 +2,23 @@
 
 **Q1.** Which space are you going to be the subject for your midterm? 
 
-**Ans.** My space for my midterm is based on a mixture of Art galleries and convention centers. 
+**Ans.** My space for my midterm is based on a mixture of art galleries and convention centers. 
 
 **Q2.** What draws you to that space?
 
-**Ans.** I like art galleries as a space because of their sleek, modern architectural designs. They have enough curves and corners to confuse the visitors which is why they also have signs and direction boards.
+**Ans.** I like art galleries as a space because of their sleek, modern architectural designs. They have enough curves and corners to confuse the visitors which is why they also have signs and direction boards. And the exhibits at display can often create physical barriers that break the circulation of the path. In fact, the placement of each exhibit is often done in such a manner that it tends to break the symmetry and balance, so as to attract the viewers eyes towards it.
 
 **Q3.** What mechanics will you use?
 
-**Ans.**
+**Ans.** I will use mechanics of walking and crouching in the game, so as to make the players explore this environment through stealth
 
 **Q4.** This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?
 
-**Ans.**
+**Ans.** Some techniques from the reading which I am using in my design: 
+
+ - Oblique approach to the building facade, to give a sense of the size of the whole layout / complex.
+ - Circular structures to point out places of interest
+ - Wavy paths that converge or diverge, leading to various sections based on the wide-ness or narrow-ness of the path.
 
 **DEVLOG 03**
 
