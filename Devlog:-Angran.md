@@ -1,3 +1,18 @@
+# Week 4
+#1: Which space are you going to be the subject for your midterm? 
+A combination of surface cemetery and underground catacombs based on Greenwood cemetery.
+
+#2: What draws you to that space? 
+Cemetery is an iconic spiritual place. Based on the design, the cemetery can be both sacred and wicked. It's also a combination of organic planning and systematic structure which can bring a lot of playablity.
+
+#3: What mechanics will you use?
+Based on the time span, this level currently will be a simple mystery horror game with three basic mechanics: Destroyable terrain, lock & key and push blocks. These are almost the bread and butter for a mystery game. However, provided that I have more time on this project, I intend to make it into a XCOM-like turn-based strategy game, yet still having some of these mechanics.
+
+#4: This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?
+The stairways in the Hallway of Okusu Residence is a great example from which I want to borrow its design. It shows just how the space and verticality of the stairs can influence players psychology.
+
+I also consider the five patterns can definitely be of use when designing the layout of the catacombs. Temples, shrines, cathedral are all great examples that demonstrate a sense of forbidding and sacred. The nature of catacombs bring forth a lot of possiblities since it can be sacred, maze-like, both inviting and disturbing, etc.
+
 # Week 3
 #1: Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?
 
