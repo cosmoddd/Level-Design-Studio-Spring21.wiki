@@ -1,3 +1,27 @@
+# Devlog 4
+
+**Which space are you going to be the subject for your midterm?**
+
+I want to do a glimpse of Shanghai which is a level made for an 3D action platformer first person mirror’s edge type of game. So the player starts at the alley then moves on to the shopping mall then to the apartment rooftop. During the process, the player will move in and out the architecture and also move into a new type of architecture space all in a really fast pace. There will be no lock and key or puzzle for the level. The focus will be the action platform on the linear path to the end. 
+
+
+**What draws you to that space?**
+
+Since the midterm is going to be blockout only, I also want to make levels design for really fast traversing, the idea of having different kind of architecture space within one level with players traverse really fast across it so they can constantly breaking into new space and experience the interior and exterior of the same kind of architecture space. Having the space in Shanghai because Shanghai does have all kinds of architecture space packed together tightly in an urban setting. I am also more familiar with the architecture space style in Shanghai.
+
+
+**What mechanics will you use?**
+
+Mainly parkour mechanics related to movement, jumping, moving platforms, climbing, etc. I will decide the movement mechanic once the level blockout is more concrete. 
+
+
+**This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?**
+
+The stair example is very cool. I decided to put a lot of stairs into the levels after reading it. I have not yet decided what kind of stairs for which part of the levels yet. But I will combine the real references of the architecture as well as the example/techniques in the book to determine the kind of stairs necessary for the level. 
+Another thing I like is all the path types. Of course for the player of my level the path is going to be linear, but for the level itself, I will try to have the different architecture spaces to imply different kinds of path types to further differentiate them from each other. 
+
+
+
 # Devlog 3
 
 **Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?** 
