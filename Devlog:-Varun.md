@@ -1,3 +1,9 @@
+**DEVLOG 04**
+
+**Q1.** Which space are you going to be the subject for your midterm? 
+
+**Ans.** 
+
 **DEVLOG 03**
 
 **Q1.** Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?
