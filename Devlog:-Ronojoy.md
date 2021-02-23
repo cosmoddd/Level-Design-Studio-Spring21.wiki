@@ -1,4 +1,5 @@
 Devlog #1: 
+
 I’m a little torn, on one hand I resonate with the abstraction that Wittkover draws attention to in his diagrams but I strongly believe in studying the context behind art and that extends to, in this case buildings. I see the vast usefulness of abstraction especially when it comes to level design in the context of video games but there’s something about abstraction of historical structures that slightly doesn’t sit right with me. Purely in the context of video games however, and more closely in the context of level design, say for example in a game like CSGO Wittkover’s abstraction is by far the most effective way to approach designing and thinking about levels. 
 
 
@@ -23,6 +24,7 @@ Stealth: A hitman style stealth system where you need to steal the paintings fro
 Swinging: Unrelated to ^ but I wanted to swing on the chandeliers in the hall and I think that would be a fun mechanic
 
 Devlog #4 
+
 The space I want to use as inspiration for my midterm is the interior of an office space in the flatiron building. 
 
 I’ve been wanting to do an interior space for a while and I feel that the varying width of the building would make for an interesting interior space. I’d want to explore how the narrowing and widening of the space affects traversal and it would be cool to make some puzzles that have an emphasis on the varying widths of the space. 
