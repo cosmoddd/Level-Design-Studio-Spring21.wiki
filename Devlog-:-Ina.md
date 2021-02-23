@@ -1,31 +1,39 @@
 ## Devlog4
 
+
 **Which space are you going to use as the subject for your midterm? What draws you to that space?**
 
 _Whitney Museum_
 Whitney Museum is one of my favorite places in New York. I’ve been there numerous times, so I know this place quite well. When I initially saw the Whitney Museum, I felt like the building atmosphere was welcoming. The modern style made visitors curious about the building. I want to pick the Whitney Museum as my subject, and give a mysterious feeling to it. Whitney Museum is located near the Hudson River, and this makes the building feel open. Additionally, the building has a good balance between indoor and outdoor spaces. Therefore, I can let the players move inside and outside. Whitney is a museum. So, the building was designed with the flow of human traffic in mind. I thought this might also be an interesting part of the development of the game.  
 
+
 **What mechanics will you use?**
 
 I am thinking of using a moving platform, a locked door and key system (+ or maybe throwing stuff).
 I actually want to make a game that is like a treasure hunt. The players will get the clues as a prize for progressing through each stage (room?), and after they get all the clues, they can discover where the treasure is located. Maybe I can use item slots. 
+
  
 **This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space. Which examples and techniques presented in the book might you consider using for your midterm project?**
 
 _Spiral pathing _
- The Whitney Museum has a beautiful appearance, so I might use this technique to make a player interested in the building.
+
+The Whitney Museum has a beautiful appearance, so I might use this technique to make a player interested in the building.
 
 _The act of entering_
-	As I’m interested in spiral pathing, I might immediately enter the building to let players realize that the game has already started. Giving differences in the visual and spatial aspects will make the players recognize which path they need to follow. 
+	
+As I’m interested in spiral pathing, I might immediately enter the building to let players realize that the game has already started. Giving differences in the visual and spatial aspects will make the players recognize which path they need to follow. 
 
 _Configuration of the paths_
-	Radial and network paths
+
+Radial and network paths
 Radial paths and network paths might help the players explore  places more. One thing I want to avoid is leading the players on similar patterns, like a passage and room patterns (which I had problems with before.)
 
 _Path-Space Relationship (p.278)_
-	I think these are some of the greatest ways to give differences when exploring different rooms. 
+
+I think these are some of the greatest ways to give differences when exploring different rooms. 
 
 _Stairs_
+
 I also wanted to use many stairs so that I can allow vertical movement to the players.
 (I’m not sure what kinds of stairs I will use yet.)
 
