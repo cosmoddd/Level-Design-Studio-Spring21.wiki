@@ -1,3 +1,28 @@
+Devlog 4 - 2/23: Form, Space and Order, CH. 5 Circulation
+
+**Which space are you going to be the subject for your midterm?**
+I still think the space I found last week (Costal City Hallway) is a potential good game space. 
+
+**What draws you to that space? **
+~ It has an attraction for ppl to go into the hallway. Seems like it is the 'right place to go'.
+~ It is not a closed space. The holes in the ceiling and in the sides offers many potentials.
+
+**What mechanics will you use?**
+I would like to make it into a stealth game:
+~ Players need to walk through the hallway and avoid light exposure.
+~ Light will pass through the holes in the ceiling.
+~ Enemies carrying flashlights will patrol around the building. Their flashlights will randomly scan the presence of players through the side holes in the hallway. Likewise, players need to avoid being spotted by the flashlight.
+
+**This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?**
+~ Pass By Spaces:
+•The integrity of each space is maintained.
+•The configuration of the path is flexible.
+•Mediating spaces can be used to link the pathwith the spaces.
+~ Pass Through Space: 
+•The path may pass though a space axially, obliquely, or along its edge.
+•In cutting through a space, the path creates patterns of rest and movement within it.
+
+
 Devlog 3 - 2/15: Claire Hosking GDC - Architecture in Level Design https://www.youtube.com/watch?v=XW7KvppTspc
 
 **Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?**
