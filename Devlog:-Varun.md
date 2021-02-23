@@ -56,6 +56,9 @@ Gameplay mechanics involved-
 
 **Ans.** Tips like adding leading lines, gates & valves and pinching points are parts of AAA game design in general which I find overused and slightly annoying. I think having either one of them at times makes sense but having all of them together in the same level feels like way too much of spoon-feeding to the players. This has been my issue with recent Naughty Dog games too, where I felt that there were literal arrows ins the level indicating players where to go, which actually goes against the so-called "real-ness" and "grounded-ness" that they are striving for. I don't think real world is ever that good at giving directions and their otherwise realistic looking environments would feel more natural if they make it so that the players have to explore more and learn more to figure out way to cross the level.
 
+
+***
+
 **DEVLOG 01**
 
 **Q1.** After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in how Wittkover abstracted everything in Alberti's projects?
