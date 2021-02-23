@@ -19,9 +19,19 @@ Exterior     | Floorplan and Cross-section
 It is still Italian architecture, and I wanted to keep the geography similar enough between the coastal inspiration and the architectural inspiration. The tall spire atop a tall mountain, surrounded by flat sand seemed like the perfect weenie to view from the vista of the town. The interior feels large with the domed roof as well. It leaves plenty of verticality for the player to scale up and down, especially if the ceiling was changed for exposed rafters. Additionally, the interior space is quite open, and branches into a few side rooms for the player to explore on the ground level as well. 
 
 **2.What mechanics will you use?**
-I intend to use the destroyable terrain, grappling hook, and 
+
+I intend to use the destroyable terrain, grappling hook, and the lock and key mechanic! 
+The grappling hook is what is being taught to the player, and the other two mechanics are already known. 
 
 **3.This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?**
+
+The segment about the approach is what got me thinking about transitioning from an outdoor space, to an indoor one, and back to an outdoor one. The current level plan I have drawn was intended to guide the player to a vista, where they then will make a spiral approach to the weenie main building, getting a full view of it before entering inside. With the inspiration of the original building, it may make the most sense to consider a combination of the recessed and the projected entrance, in line with the original architecture. Internally however, most of the entrances will be flush, with the use of embellishment to draw attention to where they are (or, where they used to be). Experience wise, it is a goal to create this air of mystery - to have this lone building set upon it's natural pedestal, and to have the  player ponder it on their winding approach until they finally get to enter and explore the presented space. 
+
+As for the types of space the player is journeying through, I wanted to ensure it stayed fresh to the player as they progressed. My intention was to have them go from an open outdoor space, to an enclosed building, that transitions to being open on one side on the second floor so the player is able to partly scope out where they intend to go as they progress. 
+
+Additionally, there are small rewards intended for lingering, or exploring outside the designated line, though the first  true collectable is likely to be picked up if the player continues their direct entry into the building (which would be beneficial, as it would encourage the player to try and find the more easily missed collectable. 
+
+Most of all I am interested in using the transition between the proposed styles of space, more than focusing on just one for the entire level. 
 
 # Week 3 Devlog
 
