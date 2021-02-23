@@ -1,14 +1,17 @@
 # W4 Homework
 
-Reading: FormSpaceAndOrder Chapter5 Circulation
+Reading: Form Space And Order - Chapter5: Circulation
 
 ### Questions:
 
 #### 1. Which space are you going to be the subject for your midterm? 
+A secret monster lab facility.
 
 #### 2. What draws you to that space?
+The Blast level of Half-Life really fascinates me. I love the stories talking about secret evil biology experiments/labs. And I think the "hidden" characteristic of the lab is also interesting in level design because I can set many hidden triggers/doors.
 
 #### 3. What mechanics will you use? 
+Destroyable terrain, Lock & Key
 
 #### 4. Which examples and techniques presented in the book might you consider using for your midterm project?
 
