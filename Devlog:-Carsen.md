@@ -1,12 +1,16 @@
 # Week 4 - Midterm Planning
 
 ### Which space are you going to be the subject for your midterm? 
+I'm going to be planning on using the Burj Khalifa for my space, specifically the outside / balconies.
 
 ### What draws you to that space? 
+Everyone loves verticality, and as the tallest building in the world, the Burj Khalifa is *the* place to get a very vertical level. I enjoy the idea of having that sense of height and scale as you climb up the outside of the building like you're Tom Cruise in Mission Impossible. I also feel like the actual shape of the structure makes for an interesting design space. It isn't quite like any other normal skyscrapers that are mostly flat and blocky, but rather it is more like a spire that has these multiple tiers as it gets narrower to the top. I think these balconies and tiers make for natural "checkpoints", or at least safe spaces, that can provide space to break up the ascent a little.
 
 ### What mechanics will you use?
+For my first two mechanics that are implied, I'm doing Hazard Zones (falling off the building) and moving platforms. For the new mechanic, I will be attempting to introduce the grappling hook.
 
 ### This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?
+
 
 
 # Week 3 - Architecture in Level Design
