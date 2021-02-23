@@ -41,3 +41,13 @@ This game scenario is based on a home robbery. You play from the perspective of 
 
 3.  Combat - in the case of an encounter you must knock the owner unconscious. But be sure to clean up the blood on the floor and carpets if any were to splatter.   
 
+
+## Devlog 4 - 2/22/2021
+
+Which space are you going to be the subject for your midterm?
+
+What draws you to that space?
+
+What mechanics will you use?
+
+This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space. Which examples and techniques presented in the book might you consider using for your midterm project?
