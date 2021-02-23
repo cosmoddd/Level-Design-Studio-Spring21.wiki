@@ -46,7 +46,7 @@ This game scenario is based on a home robbery. You play from the perspective of 
 
 _Which space are you going to be the subject for your midterm?_
 
-The space I have decided to utilize is a museum with a victorian style of architecture similar to the Natural History Museum in London, England. 
+The space I have decided to utilize is a museum with a victorian style of architecture similar to the Natural History Museum in London, England. While the layout will resemble that of the MoMA where there is a lot of space with various art pieces acting as cover but also ornamental pieces.  
 
 _What draws you to that space?_
 
@@ -58,4 +58,5 @@ The mechanics I will be utilizing are enemy detection, locks and keys, and being
 
 _This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space. Which examples and techniques presented in the book might you consider using for your midterm project?_
 
+One specific architectural technique I found helpful is the variations in staircases. Specifically, the one which has a central staircase and two diverging stair paths which merge again near the top. This will look visually stunning for the central hall and will replicate the Grand staircase in the Paris Opera House. Another technique I will be utilizing is the pathing method of passing by spaces. Within my map, I have various rooms that exist but aren't necessary to complete the game, player movement is flexible while the integrity of each entry is maintained. 
 
