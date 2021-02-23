@@ -8,12 +8,13 @@ Reading: Form Space And Order - Chapter5: Circulation
 A secret monster lab facility.
 
 #### 2. What draws you to that space?
-The Blast level of Half-Life really fascinates me. I love the stories talking about secret evil biology experiments/labs. And I think the "hidden" characteristic of the lab is also interesting in level design because I can set many hidden triggers/doors.
+The Blast level of Half-Life really fascinates me. I love the stories talking about secret evil biology experiments/labs. And I think the "hidden" characteristic of the lab is also interesting in level design because I can set many hidden triggers/doors. What's more, the player's experience would be exciting and thrilling when they discover such a dark lab at the end of the level, which will add a lot of favor to my level.
 
 #### 3. What mechanics will you use? 
-Destroyable terrain, Lock & Key
+Destroyable terrain, Lock & Key. I'll use the destroyable terrain mechanics to make some hidden loots/doors.
 
 #### 4. Which examples and techniques presented in the book might you consider using for your midterm project?
+The "Path Space Relationship" section helps me organize the flow of my level. I choose the "Pass through spaces" as my framework.
 
 # W3 Homework
 
