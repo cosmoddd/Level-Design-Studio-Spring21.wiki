@@ -10,8 +10,18 @@ View towards the town      |  View Towards the Ocean
 
 I am drawn to the vastly varying elevations within this space, and the way that this outcropping of rock sits separate from the main town, a stark contrast against the flat waterline of the ocean before it. There is also an interesting, semi-secluded rock formation behind the cliff face, looking out onto the ocean that makes for an interesting loop around scenic view, should the player enter or exit this area. It is interesting from every angle, and approaching the building itself requires the player to descend to this flatter, less tense space, and then ascend back upwards into an area with more edges and energy. 
 
-Since I cannot find an interior view of this space, my second inspiration is for the building itself:  
+Since I cannot find an interior view of this space, and I am not familiar with the building interior as I am with the surrounding town, my second inspiration is the [San Simeone Piccolo](https://en.wikipedia.org/wiki/San_Simeone_Piccolo) in Venice, Italy.   
 
+Exterior     | Floorplan and Cross-section
+:-------------------------:|:-------------------------:
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/San_Simeone_Piccolo_%28Venice%29.jpg/800px-San_Simeone_Piccolo_%28Venice%29.jpg)   |  ![](https://www.wga.hu/support/plans/s/scalfaro/simeone.gif)
+ 
+It is still Italian architecture, and I wanted to keep the geography similar enough between the coastal inspiration and the architectural inspiration. The tall spire atop a tall mountain, surrounded by flat sand seemed like the perfect weenie to view from the vista of the town. The interior feels large with the domed roof as well. It leaves plenty of verticality for the player to scale up and down, especially if the ceiling was changed for exposed rafters. Additionally, the interior space is quite open, and branches into a few side rooms for the player to explore on the ground level as well. 
+
+**2.What mechanics will you use?**
+I intend to use the destroyable terrain, grappling hook, and 
+
+**3.This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?**
 
 # Week 3 Devlog
 
