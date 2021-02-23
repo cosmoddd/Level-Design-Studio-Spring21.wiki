@@ -44,18 +44,18 @@ This game scenario is based on a home robbery. You play from the perspective of 
 
 ## Devlog 4 - 2/22/2021
 
-Which space are you going to be the subject for your midterm?
+_Which space are you going to be the subject for your midterm?_
 
 The space I have decided to utilize is a museum with a victorian style of architecture similar to the Natural History Museum in London, England. 
 
-What draws you to that space?
+_What draws you to that space?_
 
 I think what really drew me to chose this location is the central hall of the Natural History Museum. The room itself is vast and emits a holy atmosphere. The hall's windows direct its light at the exhibit displayed in the center illuminating it for the player to witness. From the top of the stairs, those who enter the museum can visually see the grandness of the central hall as little details from exhibits in the halls draws you in. The central hall stunning and the contents it hides inside can have a certain level of ambiguity because I want the focus to be specifically on the center.     
 
-What mechanics will you use?
+_What mechanics will you use?_
 
 The mechanics I will be utilizing are enemy detection, locks and keys, and being able to push blocks. In the blockout, players will traverse the museum grounds past opening hours and attempt to steal an item hidden deep in the showcase room. Avoid security and escape with the item without getting caught.
 
-This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space. Which examples and techniques presented in the book might you consider using for your midterm project?
+_This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space. Which examples and techniques presented in the book might you consider using for your midterm project?_
 
 
