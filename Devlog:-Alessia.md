@@ -33,6 +33,10 @@ Additionally, there are small rewards intended for lingering, or exploring outsi
 
 Most of all I am interested in using the transition between the proposed styles of space, more than focusing on just one for the entire level. 
 
+
+***
+
+
 # Week 3 Devlog
 
 **1. Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?**
@@ -43,6 +47,10 @@ Of the chapel space, the fact that it stands out in the middle of a field is wha
 
 One additional inspiration for me in design is (generally) architecture that transitions seamlessly from 'indoor' to outdoor space. It isn't as feasible in Canada (with the weather), but I recall on a visit to Italy the lovely visual juxtaposition between arches and green space. ![](https://lh3.googleusercontent.com/pw/ACtC-3d2A5Yb8z4NLe-op_l643GFdVrWL2HnTvVtMN_EgvQ9SG0iCmXSJ9x33UAD8QAuY1UxZHBg4nqEJAtHm4nqUxVdrDh-HlGR2kfLId8I4vIuH_lLS0O1i_lpVJbdBEeOKsKz6pvbrHrwz95i1nkjztH1aQ=w962-h542-no)
 It feels very inviting to have this simple transition into walkways, and then that further transition into truly indoor spaces that felt like a gradient of space more than two distinctly separate spaces (a building and the outdoors). 
+
+
+***
+
 
 **2. Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space.**
 
@@ -66,6 +74,10 @@ One tip I found myself unintentionally using the entire time, even before watchi
 **2. Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?**
 
 The movement technique didn't personally resonate with me, but I am also not as well versed in animation. It seems less directly impactful in projects that may have fewer iterations on the testing level, and if I was to forgo any of the points mentioned, it would be this one. I would be more likely to consider repetitive motions, rather than  a one of motion that a player has the chance to miss. It felt like it had the least payoff out of all the tips, and it is something I personally  notice less when I'm playing as well. 
+
+
+***
+
 
 # Week One Devlog
 
