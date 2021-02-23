@@ -10,7 +10,7 @@ What originally drew me to the Biltmore is the secluded nature of the massive ho
  
 # What mechanics will you use?
 
-I am planning on using the grappling hook mechanic, as well as the key and door and area denial mechanics.
+I am planning on using the grappling hook mechanic, as well as the key and door and area denial hazard zone mechanics.
 
 # This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?
 
