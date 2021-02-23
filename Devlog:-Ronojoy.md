@@ -21,3 +21,15 @@ Puzzle: Find the right paintings using hints scattered around the palace
 Stealth: A hitman style stealth system where you need to steal the paintings from the palace using the crowd as cover
 
 Swinging: Unrelated to ^ but I wanted to swing on the chandeliers in the hall and I think that would be a fun mechanic
+
+Devlog #4 
+The space I want to use as inspiration for my midterm is the interior of an office space in the flatiron building. 
+
+I’ve been wanting to do an interior space for a while and I feel that the varying width of the building would make for an interesting interior space. I’d want to explore how the narrowing and widening of the space affects traversal and it would be cool to make some puzzles that have an emphasis on the varying widths of the space. 
+
+Lock and Key
+Breakable Objects
+Push Blocks? Or Throwing stuff?
+
+Path Configuration was especially fascinating to me when thinking about design for the midterm. The linear configuration with branches seems to be the most obvious when thinking about an office space but thinking about ways to mix a few of the approaches together to make something more interesting than a linear path. The path space relationship section also makes me think about how to communicate puzzles/objectives by placing them in specific locations in relation to the critical path. Also so many stair diagrams, this reading was fascinating!!
+
