@@ -29,8 +29,8 @@ The space I want to use as inspiration for my midterm is the interior of an offi
 
 I’ve been wanting to do an interior space for a while and I feel that the varying width of the building would make for an interesting interior space. I’d want to explore how the narrowing and widening of the space affects traversal and it would be cool to make some puzzles that have an emphasis on the varying widths of the space. 
 
-Lock and Key
-Breakable Objects
+Lock and Key,
+Breakable Objects,
 Push Blocks? Or Throwing stuff?
 
 Path Configuration was especially fascinating to me when thinking about design for the midterm. The linear configuration with branches seems to be the most obvious when thinking about an office space but thinking about ways to mix a few of the approaches together to make something more interesting than a linear path. The path space relationship section also makes me think about how to communicate puzzles/objectives by placing them in specific locations in relation to the critical path. Also so many stair diagrams, this reading was fascinating!!
