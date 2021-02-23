@@ -14,7 +14,7 @@ The Blast level of Half-Life really fascinates me. I love the stories talking ab
 Destroyable terrain, Lock & Key. I'll use the destroyable terrain mechanics to make some hidden loots/doors.
 
 #### 4. Which examples and techniques presented in the book might you consider using for your midterm project?
-The "Path Space Relationship" section helps me organize the flow of my level. I choose the "Pass through spaces" as my framework.
+The "Path Space Relationship" section helps me organize the flow of my level. I choose the "Pass through spaces" as my framework. And also I adopt the U-shaped stairs down to the secret lab.
 
 # W3 Homework
 
