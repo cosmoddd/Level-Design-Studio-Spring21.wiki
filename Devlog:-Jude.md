@@ -1,3 +1,23 @@
+# Devlog Week 4
+
+Church of Light by Tadao Ando has always been a space which has inspired me as the unsuspecting exterior offers a fascinating dramatic foil for what lies within. Since it is too minimalistic of a space to be explored on a larger scale, I thought it would serve better as a space shaped by the player's actions. I was also inspired by the interesting shapes and angles of Mesa Verde, which provide dynamic perspectives according to the viewer's distal relationship from the structure. These cliffside ruins lead the player upwards towards an orb of light directly above the structure, which will unlock the central building that invites them into the level from the beginning.
+
+![](https://www.interactiongreen.com/wp-content/uploads/2017/12/Church-of-the-light-tadao-ando-exterior-2.jpg)
+
+![](https://static.dezeen.com/uploads/2017/10/endeavors-by-tadao-ando-_dezeen_2364_hero1-852x479.jpg)
+
+
+![](https://cff2.earth.com/uploads/2018/11/15184412/The-ruins-of-Mesa-Verde-offer-a-rare-glimpse-and-a-cautionary-tale.jpg)
+
+The level revolves around the use of a grappling hook, which is thematically appropriate as a means of climbing upwards and towards light. The grappling hook will allow the player to situate themselves at different angles, revealing hidden keys and platform switches that they would not previously have been able to see.
+
+Approach:
+From the beginning of the game, the path ahead frontally frames the church within a mountain corridor to provide a dramatic an direct introduction. This opening moment will ultimately be undone throughout the course of the level, which encourages the player to reorient their point of view to move upwards.
+
+Path configuration:
+The path which the player follows is cyclical, slightly spiral shaped path, leading upwards with the use of varying platform heights.
+
+
 # Devlog Week 3
 
 
