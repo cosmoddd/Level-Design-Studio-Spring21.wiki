@@ -1,7 +1,7 @@
 # Week 4 - Midterm Planning
 
 ### Which space are you going to be the subject for your midterm? 
-I'm going to be planning on using the Burj Khalifa for my space, specifically the exterior / balconies.
+I'm going to be planning on using the Burj Khalifa for my space, specifically focusing on the exterior / balconies.
 
 ### What draws you to that space? 
 Everyone loves verticality, and as the tallest building in the world, the Burj Khalifa is *the* place to get a very vertical level. I enjoy the idea of having that sense of height and scale as you climb up the outside of the building like you're Tom Cruise in Mission Impossible. I also feel like the actual shape of the structure makes for an interesting design space. It isn't quite like any other normal skyscrapers that are mostly flat and blocky, but rather it is more like a spire that has these multiple tiers as it gets narrower to the top. I think these balconies and tiers make for natural "checkpoints", or at least safe spaces, that can provide space to break up the ascent a little.
@@ -10,6 +10,14 @@ Everyone loves verticality, and as the tallest building in the world, the Burj K
 For my first two mechanics that are implied, I'm doing Hazard Zones (falling off the building) and moving platforms. For the new mechanic, I will be attempting to introduce the grappling hook.
 
 ### This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?
+
+**Approach, frontal(?):** The start of the level will be an interesting one, since you will be able to see what you are in for right away. You immediately get the view of the tall building in front of you, you can see many of the different level elements on the way up, and you understand what and where your goal is.
+
+**Spiral path:** Due to the structure of the building, the ascent is going to be very spiral-like in nature. You will be winding your way around the outside of the building, with the possibility of a few cuts through the middle of the structure itself.
+
+**Pass through spaces:** The main path of the level is going to be focused around cutting through various different spaces on your way up. There's not much room for spaces off to the side when you are scaling the exterior of a building. All the larger spaces you cut through will also act as spaces of rest and stability in contrast to many of the precarious platforms.
+
+**Circulation space, open on one side:** You will always have some sense of progression as you go through the level, as everything is visually linked by the fact that you can always look down. The wide open space on one side provides a constant vantage point and point of reference as to where you are and how high you have gone. Although, while it may feel open, the path is actually quite narrow due to the natural barrier of a dangerous drop of doom to your right, which still facilitates some of the theory from a narrow, closed on both ends corridor.
 
 
 
