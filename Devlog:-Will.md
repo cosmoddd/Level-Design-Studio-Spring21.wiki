@@ -1,3 +1,23 @@
+### 02.23
+# Form, Space and Order, CH. 5 Circulation
+
+_Which space are you going to be the subject for your midterm? _
+
+_The Museum of Unlimited Growth_ was an architectural project of Le Corbusier's that he developed for a period of several decades, and would eventually implement in the 1950's in three buildings: The Museum of Western Art in Tokyo; The Government Museum and Art Gallery in Chandigarh; And Sanskar Kendra in Ahmedabad. I'll be looking at all three buildings as references, but my main source of inspiration will be the original speculative plans.
+
+_What draws you to that space? _
+
+I think it's an interesting opportunity to explore the affordances of the medium. Virtual architecture can be unbound by the physical laws that govern real-world architecture. It gives us an opportunity to realize and explore otherwise impossible spaces. Corbusier's original scheme was abstract, idealized - almost algorithmic in it's modular, logical construction. The idea of an ever-expanding building, slowly spiraling outward indefinitely is obviously not very practical to try to build in real life, but it's well suited for a virtual space, where the idea can be fully and freely explored.
+
+_What mechanics will you use?_
+
+Pushable Blocks, Destructible Terrain, Moving Platforms
+
+_This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?_
+
+Well I literally got my midterm from this weeks readings. I'd never heard of the Museum until I saw a plan view of it in the PDF, it's one of the examples of a spiral path in the 'Configuration of the Path' section. The spiral shape caught my eye and then when I read the name in the caption I got curious and started reading about it.
+
+
 ### 02.16
 # Level Design Workshop: Architecture in Level Design
 
