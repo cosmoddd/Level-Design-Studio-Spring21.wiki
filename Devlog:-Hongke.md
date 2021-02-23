@@ -1,6 +1,8 @@
 Devlog 4:
 Since the recent 3d games with good level designs that I've played, Half Life Alyx and Bloodborne, both have a lot of indoor levels, I decide to make an indoor level as well. The space that I want to demonstrate in my game will be a hospital since it has many possibilities to elaborate. For example, fighting against zombies would be a good idea. Also, the throwing mechanic that I've made would be great here: imagine you throw a scalpel to a zombie, what an experience.
+
 I will definitely use the throwing mechanic that I made, and also the enemy detection & movement one. If time allows, I'll probably implement the destroyable terrain since I'm thinking about a ruined hospital.
+
 The use of stairs in the last part of the reading seems really interesting to me. Since it'll be indoor, stairs will be one of the most important features in the game. There are a lot of clever uses of stairs in the reading that I'd like to borrow. I'll see how to effectively implement them when I'm actually doing the level.
 
 Devlog 3:
