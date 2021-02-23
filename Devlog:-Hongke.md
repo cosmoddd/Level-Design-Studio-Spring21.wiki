@@ -1,3 +1,8 @@
+Devlog 4:
+Since the recent 3d games with good level designs that I've played, Half Life Alyx and Bloodborne, both have a lot of indoor levels, I decide to make an indoor level as well. The space that I want to demonstrate in my game will be a hospital since it has many possibilities to elaborate. For example, fighting against zombies would be a good idea. Also, the throwing mechanic that I've made would be great here: imagine you throw a scalpel to a zombie, what an experience.
+I will definitely use the throwing mechanic that I made, and also the enemy detection & movement one. If time allows, I'll probably implement the destroyable terrain since I'm thinking about a ruined hospital.
+The use of stairs in the last part of the reading seems really interesting to me. Since it'll be indoor, stairs will be one of the most important features in the game. There are a lot of clever uses of stairs in the reading that I'd like to borrow. I'll see how to effectively implement them when I'm actually doing the level.
+
 Devlog 3:
 The picture of that Chapel in the video just reminds me of a level design technique from the video we watched last week, which is to set a landmark. If there's a duplication of this Chapel in a video game, I believe players definitely consider it as the next destination for them to move forward. Putting a negative space inside a huge positive space is just so suitable for guiding the direction. Also it is quite aesthetically approachable. Its bright color and non-sharp shape demonstrate a safe signal that is friendly for players to approach, especially when it's after a drastic gaming experience like being chased by a monster or traveling through a dangerous place.
 
