@@ -2,7 +2,19 @@
 
 **Q1.** Which space are you going to be the subject for your midterm? 
 
-**Ans.** 
+**Ans.** My space for my midterm is based on a mixture of Art galleries and convention centers. 
+
+**Q2.** What draws you to that space?
+
+**Ans.** I like art galleries as a space because of their sleek, modern architectural designs. They have enough curves and corners to confuse the visitors which is why they also have signs and direction boards.
+
+**Q3.** What mechanics will you use?
+
+**Ans.**
+
+**Q4.** This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?
+
+**Ans.**
 
 **DEVLOG 03**
 
