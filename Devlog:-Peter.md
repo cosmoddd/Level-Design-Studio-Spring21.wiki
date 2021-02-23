@@ -46,11 +46,15 @@ This game scenario is based on a home robbery. You play from the perspective of 
 
 Which space are you going to be the subject for your midterm?
 
+The space I have decided to utilize is a museum with a victorian style of architecture
+
 What draws you to that space?
 
 
 What mechanics will you use?
 
-The mechanics I will be utilizing are enemy detection, locks and keys, and being able to push blocks. Players will traverse the museum grounds past opening hours and attempt to steal an item hidden deep in the showcase room. Avoid security and escape with the item without getting caught.
+The mechanics I will be utilizing are enemy detection, locks and keys, and being able to push blocks. In the blockout, players will traverse the museum grounds past opening hours and attempt to steal an item hidden deep in the showcase room. Avoid security and escape with the item without getting caught.
 
 This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space. Which examples and techniques presented in the book might you consider using for your midterm project?
+
+
