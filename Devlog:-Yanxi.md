@@ -27,6 +27,7 @@ Pic URL:[Pic](https://www.archdaily.com/930162/cactus-fashion-store-boundary-spa
 **Week 4**
 
 1. Which space are you going to be the subject for your midterm? 
+
 The Reference I used for my layout sketch homework was the main floor plan of Prince Andrew High, which is a typical highschool classroom building level. Since we talked about the requirement of using named architectures as reference, I’m considering switching my reference to a university teaching building (I haven’t decided on which university & which building specifically), and changing my layout sketch accordingly.
 
 2. What draws you to that space? 
