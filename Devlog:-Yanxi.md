@@ -24,3 +24,19 @@ Pic URL:[Pic](https://www.archdaily.com/930162/cactus-fashion-store-boundary-spa
 
 3. Overhear the customers/visitors talking while hiding, to gather information - For example, you can hide behind the counter to overhear people who are sitting in front of the counter.
 
+**Week 4**
+
+1. Which space are you going to be the subject for your midterm? 
+The Reference I used for my layout sketch homework was the main floor plan of Prince Andrew High, which is a typical highschool classroom building level. Since we talked about the requirement of using named architectures as reference, I’m considering switching my reference to a university teaching building (I haven’t decided on which university & which building specifically), and changing my layout sketch accordingly.
+
+2. What draws you to that space? 
+
+My game idea is a horror-themed, turn-based hide-and-seek game with a time limitation element. I always find the scenes in horror games that create strong deja vu for players are the most terrifying kind. Thus, the universality of Prince Andrew HIgh building is ideal for this purpose. The floor structure is asymmetrical. If a person starts from the lobby, there are three paths he can choose from. The contents proportions of these three paths are also different. Considering that my gameplay is turn-based and has a time-limit element, this kind of various route options enhances the real-time strategy experience in the game. 
+
+3. What mechanics will you use?
+
+For now I’m thinking of using EnemyDetection and ThrowObject mechanism. Every turn of the game, there’s a countdown timer for players to search the space for monster-killing items & for real-hidden spots. When time’s up, hunting time starts and the monster teacher comes out of its office, searching for players randomly. In hunting time, players cannot move anymore, unless they have monster-killing items in hand. In that case, they need to find the monster and kill it within the time range of it coming out of its office. The EnemyDetection mechanism is needed for the monster teacher searching for players. The ThrowObject mechanism is needed for players to grab and throw monster-killing items to the monster teacher. 
+
+4. This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?
+
+In the book，the author mentions three ways to visually reinforce the entrances: 1. making the opening lower, wider, or narrower that anticipated; 2. making the entrance deep or circuitous; 3. articulating the opening with ornamentation or decorative embellishment; I’m thinking about using all these three techniques to emphasize the entrances of the large lab room, monster office, playground, and etc, to distinguish them from the doors of ordinary classrooms.
