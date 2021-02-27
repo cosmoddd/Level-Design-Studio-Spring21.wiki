@@ -1,6 +1,6 @@
 
 ****Devlog 5:****
-
+The biggest challenge for me now is the scope. My level contains the train's cabins and the structure of the train station. The first half of the route, especially the interior design of the cabin requires lots of details since it serves for the main route and puzzles. The complexity of the interior design could make the scope too large for me to finish the block-out before the deadline. The number of doors, the distance between two cabins, and even how to vary different cabins require lots of tests and considerations. Every subtle change would give the player a completely different experience. My first goal, for now, is to find a way to finish the cabin part of the level efficiently and quickly do the test to adjust the experience for players.
 
 ****Devlog 4:****
 
