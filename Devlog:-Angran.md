@@ -1,8 +1,10 @@
 # Week 5
 #1: How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
+
 It's always amazing to see how a level design lead you back to where you start or enable a player to rich every part of the map within almost same amount of time. I see most of these in Japanese games where they originally didn't have enough resource to create a new level, so they recycle the old ones. We see this in Nier, in Resident Evil, in countless JRPG, etc. However, not all games carried such practice perfectly: I've recently gone through the Batman Arkham trilogy and the gameplay definitely encourges players to revisit previous levels, but in what I want to address as the worst way possible. The hint is not clear. The puzzles are way too much, and the game would even give the right way to play after the players failure as if it's some sort of mockery, which of course led to massive negative opinions towards the game series. But to relate to a class-related game, I believe I can see such beautiful architecture from both Half Life and Witness. I still haven't played through the Witness but from what I've been through till now, the game elegantly executed a network structure of levels, where players can feel free to access different levels at all times. While Half Life, needless to say, has set up some of the industry standard "circular" levels and guidances.
 
 #2: What do you feel are the biggest challenges for you on this mid-term right now?
+
 Right now? I feel like I just need more time.
 
 # Week 4
