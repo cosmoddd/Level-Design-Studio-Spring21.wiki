@@ -1,3 +1,9 @@
+# Week 5
+#1: How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
+
+#2: What do you feel are the biggest challenges for you on this mid-term right now?
+
+
 # Week 4
 #1: Which space are you going to be the subject for your midterm? 
 A combination of surface cemetery and underground catacombs based on Greenwood cemetery.
