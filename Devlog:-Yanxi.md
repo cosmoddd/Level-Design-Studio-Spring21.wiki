@@ -43,3 +43,15 @@ For now I’m thinking of using EnemyDetection and ThrowObject mechanism. Every 
 4. This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?
 
 In the book，the author mentions three ways to visually reinforce the entrances: 1. making the opening lower, wider, or narrower that anticipated; 2. making the entrance deep or circuitous; 3. articulating the opening with ornamentation or decorative embellishment; I’m thinking about using all these three techniques to emphasize the entrances of the large lab room, monster office, playground, and etc, to distinguish them from the doors of ordinary classrooms.
+
+
+**Week 5**
+
+**How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)**
+ 
+I’m feeling that Ueda’s level designs are impressive in the sense that they are artificial, but not delivering a deliberate impression. The environment designs look independent from the game design. It seems like the whole experience of players in the scenes are  immersive and coherent even outside of the game world. When encountering a new vista when exploring the environment, players don’t feel like, “of course there is a castle/entrance/bridge/… here, it’s the right place/right time to have it.” There is an unexpected, and unintentional vibe in the designs that imitates the haphazard in real-life environments, thus creating a more natural and immersive fictional world. 
+ 
+**What do you feel are the biggest challenges for you on this mid-term right now?**
+ 
+For now I’m worried that my design is too ‘ordinary’ to put in the portfolio. I chose to design a common high-school indoor scene as the site for a horror hide-and-seek game. I’m having the question: For portfolio level design work, is it better to create a level design that is more visually impactful, like Ueda’s design, rather than an everyday scene?
+
