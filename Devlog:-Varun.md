@@ -1,10 +1,15 @@
 **DEVLOG 05**
 
 **Q1.** How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
-**Ans.**
+
+**Ans.** _Shadow of the Colossus_ (SOTC) is one of my most favorite games of all time! Now to tell what I feel about his architecture,  here is a picture of Kailash Temple in Ellora Caves in India.
+![](https://breathedreamgo.com/wp-content/uploads/2010/03/India-for-Beginners-custom-tours-5.jpg)
+
+It is a UNESCO certified historical monument in India and if you have played Naughty Dog's _Uncharted: The Lost Legacy_, chances are that you must have noticed levels and environment in that game, that are almost directly inspired from this structure. I had visited this place after playing both Uncharted and SOTC and what it actually reminded me the most of was SOTC and the main castle we see in the game. Both the structures aren't similar in any way, yet they are made and designed in such a way that someone can actually see and feel the history that the place exudes. Even though Uncharted uses hi-res textures and high poly models for it's environments, which makes it look more 'real' but it lacks the sense of grandeur that you can feel in SOTC's towering architecture which can also be felt in real life places like the above temple and that is what sets it apart from any other Naughty Dog or Half Life levels we have seen till now. 
 
 **Q2.** What do you feel are the biggest challenges for you on this mid-term right now?
-**Ans.**
+
+**Ans.** I think the biggest challenge for me currently is to make sure that the level blockout is navigable by players and later on, when I implement the mechanics, I am able to get the 'feel' of sneaking in a public place into it. 
 
 
 ***
