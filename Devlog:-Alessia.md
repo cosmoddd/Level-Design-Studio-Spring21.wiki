@@ -1,3 +1,21 @@
+# Week 5 Devlog
+
+**1.How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)**
+
+Ueda's approach I much prefer to hear about. There is a story behind the buildings that I find entrancing to hear about. Conceptually, however, I would find it much more difficult to integrate Ueda's approach into my level design toolkit. Conceptually it is easier to apply the Naughty Dog methodologies - they have certain techniques used to guide the player, and make an experience. Ueda is making a space first, and then adding the experience into that existing space. Personally it would be more difficult to not have a structured goal in mind first, and I would struggle making such a large, fully explorable space feel lived in, and avoid the mentioned fetch quests. 
+
+Architecturally, I think Ueda looks at the big picture as well. So much of his work has a strong contrast between the organic, and the manmade, with a heavy emphasis on how things become run down and crumble over time. This ancient, lost feeling is a distinct difference from things such as the aquatic center - which is modern and new - and the Klaus Chapel - which is intended to be ethereal, and a monolith of its own. Ueda's work has a feeling of reclamation by the land, and the landscape plays just as big a part as the buildings themselves. 
+
+As for the interior designs, I can appreciate the crisp, clean interiors of the Witness, and Ueda's slow crumble into decay as well. Both have captures a profound sense of longing and loneliness, with how expansive the space is and how few (to no) people are seen among them. It is an escape from the bustle of a city, or even a suburb, where people are escapable. But rather than be untouched, it is what is left behind in each area that hints at what might have been, leaving a yearning to see each space in its glory once more. 
+
+**2.What do you feel are the biggest challenges for you on this mid-term right now?**
+
+One big challenge on my midterm is making the mechanics working smoothly. The raycast is a little bit janky in the WebGL build, as compared to a desktop build, which makes playtesting and getting feedback a little more difficult. 
+
+My second biggest challenge is the scale: I don't want the level to feel like a slog to walk through, however, I feel having the main building be framed on the mountain is an important view in the approach. This unfortunately increases the walk time, and thus I think the walk will need to be more interesting in the future. 
+
+On the topic of scale, the building scale itself is a large challenge for me. Right now it looks fairly large on the exterior, but ends up feeling quite tight on the interior, which I am not certain supports a mysterious theme. 
+
 # Week 4 Devlog
 
 **1. Which space are you going to be the subject for your midterm? What draws you to that space?**
