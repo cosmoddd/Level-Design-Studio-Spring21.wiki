@@ -1,6 +1,12 @@
 # Devlog 5:
 
+### What do you feel are the biggest challenges for you on this mid-term right now?
 
+I've hit a bit of a snag this first week of blockout, My bandwidth was stretched kind of thin this weekend, and I'm going to need to make some cuts in order to turn in something I think is good. I think finding out what to preserve and managing my time is going to be the hardest challenge moving forward. 
+
+### How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far? (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
+
+I think what people resonate with the most about Ueda's designs are how grounded they seem. I'm not sure if grounded is the appropriate word (in a way it seems antithetical to what I mean), but specifically I feel like a lot of his work feels like it exists independently from any real place or even from the context of the game in a way. The spaces feel uniquely self-consistent while not quite like any real-world parallels. I think what helps evoke the feeling of cohesiveness is the interconnectedness of the level-design and the players movements, its seems like there's a constant back and forth in analyzing and traversing the space. Also, I'm not sure how generally applicable this is, but intentionally avoiding real world reference is such a cool concept. It's like trying to envision this platonic ideal of the mood you're going for, only using what you superficially know about a space. I think that this is what gives that internally-consistent feeling instead of an external one. He uses whatever forms he knows, in order to craft a personal world for the player, instead of mimicking other real-world structures. I think this gives him a renewed focus on the abstract qualities of the space, but again, I'm not sure if I could replicate this myself.   
 
 # Devlog 3:
 
