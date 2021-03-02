@@ -5,10 +5,12 @@ Watching: The Architecture of Fumito Ueda
 ### Questions:
 
 #### 1. How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
-A secret monster lab facility.
+
+The most impressive feature of Ueda's architecture in level design is that he uses a lot of giant towers, bridges, and arches to create a strong visual impact. No matter where the player stands, he can always see a part of these epic architectures. What's more, these huge buildings can also create interesting gameplay and experience. In the Blast level of Half-Life, the circular lab creates interesting paths and space organizations. 
 
 #### 2. What do you feel are the biggest challenges for you on this mid-term right now?
 
+That is, how to make every part of my level work together as a whole (logically, narratively, and visually), rather than just putting them together. Currently, some parts of my level feel detached from the other parts.
 
 # W4 Homework
 
