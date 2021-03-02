@@ -1,7 +1,14 @@
 # Devlog 5
 **How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)** 
 
+I played two of the Ueda’s game shadows of the Colossus and the last guardian. I also watched some gameplay for Ico. There is a strong theme of holding within all three games. In shadow of the colossus, you hold the r1 button to hold on to the fur of the colossus. In ico, you hold the r1 button to hold Yorda’s hand. In the last guardian, you hold the r1 button to summon and give commands to trico. In my opinion the reason for doing this is to further establish the relationship by physically making you keep holding a button for a very long time. So the effort you spend on holding a button is basically the same kind of action of the in game character. The ruin kind of architecture is an approach to help reinforce the feeling. So because the world is broken, you and your fellow character have to make your way out. The key method of going out is for the player holding down the r1 button and the in game character to give command, climb colossus and holding hands. 
+I believe his architecture style of level design exists because it has to serve the purpose of being broken. Compare it to the level we saw so far, it is very unique. Also, Fumito Ueda was way ahead of his time. Ico invented the guardian genre which inspired the making of the last of us. The shadow of the colossus is kind of inspired from the earlier Zelda game, and itself inspires Zelda breath of the wild. 
+
+
 **What do you feel are the biggest challenges for you on this mid-term right now?**
+
+After making the first part of the level, I am struggling with giving the level more variety and fun to traverse with the given mechanics and level theme. I am also designing the game while making the first part of the level, as I am having more ideas to change the game as I am making the blockout. So the first part of the level becomes very time consuming to make, I hope this problem will not be an issue moving forward. 
+
 
 # Devlog 4
 
