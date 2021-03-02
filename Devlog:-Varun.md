@@ -1,3 +1,15 @@
+**DEVLOG 05**
+
+**Q1.** How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
+**Ans.**
+
+**Q2.** What do you feel are the biggest challenges for you on this mid-term right now?
+**Ans.**
+
+
+***
+
+
 **DEVLOG 04**
 
 **Q1.** Which space are you going to be the subject for your midterm? 
