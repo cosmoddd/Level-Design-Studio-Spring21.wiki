@@ -7,7 +7,7 @@ Why I recognize that the video is more of a love letter to Ueda and his work, an
 
 ### What do you feel are the biggest challenges for you on this mid-term right now?
 
-My biggest challenges for the mid-term are 1. I want to figure out how to limit the range on the grappling hook asset that we created, and 2. I need to be able to design multiple interesting routes to the end goal instead of just one correct path. I want to think constructively in creating a multi-leveled puzzle while maintaining the integrity of the original path.
+My biggest challenges for the mid-term are 1. I want to figure out how to limit the range on the grappling hook asset that we created, and 2. I need to be able to design multiple interesting routes to the end goal instead of just one correct path. I want to think constructively in creating a multi-leveled puzzle while maintaining the integrity of the original path. I also need to work on the tutorial of the grappling gun and making it natural. Probably going to implement a canvas to cover most of the tutorial. This week I spent all the time shaping the base of the world "cake" so that I can layer on the exterior later.
 
 # Devlog Week 4
 
