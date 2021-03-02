@@ -42,13 +42,13 @@ The temple is nestled on top of a hill hidden between the trees. While backpacki
 I am planning on using wall climbing, moving platforms, and destructible terrain. 
 
 **This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?**
-I'm considering using the frontal and oblique approaches for different buildings as you enter the space to guide the player's attention to specific areas. I also plan on using pass by spaces and pass-through spaces as well as terminating the path in a space that I feel gives importance to space since it concludes your journey on the path.
+I'm considering using the frontal and oblique approaches for different buildings as you enter the space to guide the player's attention to specific areas. I also plan on using pass-by spaces and pass-through spaces as well as terminating the path in a space that I feel gives importance to space since it concludes your journey on the path.
 
 # Devlog 5:
 
-**How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)**
+**How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half-Life, Bruder Klaus Chapel, etc)**
 
-
+Ueda takes a very unique approach to the designing levels. His levels tend to be created to exist in the world even before the player gets to experience them. They mimic real space while maintaining a magical quality. Much like we saw in Pray, Ueda takes the player through a new space that overlooks or is somehow interconnected to a place where the player has passed before. This creates a space that feels grounded and real. 
 
 **What do you feel are the biggest challenges for you on this mid-term right now?**
-
+Right now creating the rooftops for all the temple buildings is my main challenge. I have a general block out but need to make the roofs to fully see how the player explores the level. In addition, I need to texture the world even if it's with just base colors to attract players to different areas.
