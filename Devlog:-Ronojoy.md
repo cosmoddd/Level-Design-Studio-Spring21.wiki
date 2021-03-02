@@ -6,11 +6,13 @@ I’m a little torn, on one hand I resonate with the abstraction that Wittkover 
 What initially comes to mind to me when I read this prompt is all the old colonial buildings I see around the city I grew up in. Most major Indian cities have these really old colonial stone buildings that have now been repurposed into everything from schools, to pubs to army barracks. The school I attended till 8th grade had a bunch of these old stone structures as part of its campus. Internally these buildings felt very forcefully repurposed, Where you could tell these buildings were designed for a different time and for different purposes but it’s here now so might as well use it. Here’s a picture of one those buildings that turned into Bangalore’s premier [Hard Rock Cafes](https://b.zmtcdn.com/data/pictures/2/50462/f9ec4ed9e51664c518149505179f54e1.jpg?fit=around|750:500&crop=750:500;*,*)
 
 **Devlog #2 **
+
 1. Pinching & Framing: The idea of pinching combined with framing really resonated with me. A lot of the reason I think is because of how great those shots looked when you turn a corner and a strong visual landmark is framed in the shot. It serves both as a strong visual for the player but also mechanically as a landmark. I’m big into cinematic shots and pinching with framing really captures that without any forced camera movements. 
 
 2. Visual Language-Shape: I would say I found all the tips to be helpful but if I had to pick one that resonated the least it would probably be the shapes. I wasn’t too convinced about the circles haha. I get the triangles and the squares being indicative of danger and stability respectively but the examples he showed for the circles and how they corresponded to the grass was something I wasn’t too convinced about. 
 
 **Devlog #3 **
+
 One of the things I found most intriguing about Bruder Klaus Chapel is its use of form. It stands out in the middle of the field almost like a weenie in the field without any other structures. The familiar but slightly altered form beckons people towards it. To be able to achieve something like this in my own work would be the goal. Using form to entice intrigue and curiosity from players and that being the primary motivation for exploration is in my opinion the most natural and fun form of exploration in games. Having a familiar facade that is oddly unfamiliar at the same time is the balance that the chapel strikes that I would like to reflect in my own work. 
 
 The Versailles Palace:
@@ -34,4 +36,10 @@ Breakable Objects,
 Push Blocks? Or Throwing stuff?
 
 Path Configuration was especially fascinating to me when thinking about design for the midterm. The linear configuration with branches seems to be the most obvious when thinking about an office space but thinking about ways to mix a few of the approaches together to make something more interesting than a linear path. The path space relationship section also makes me think about how to communicate puzzles/objectives by placing them in specific locations in relation to the critical path. Also so many stair diagrams, this reading was fascinating!!
+
+**Devlog #5 **
+
+	Ueda’s approach to level design is especially fascinating to think about, doubly so since the current assignment is to model a real world space into something that works with gameplay. His reluctance to visit real life castles as a way to keep his imagination of castle-like spaces untainted by reality is fascinating. It speaks to a creative process where he creates these spaces almost in a vacuum of themselves, which is probably why they feel like they belong and that they ‘exist without the player’.
+	With the midterm I feel like 2 of my biggest challenges is making the traversal of what is at its core a generic office space interesting with the addition of locks/keys. Avoiding overly drawn out backtracking and trying to create interesting puzzles would be my biggest challenges
+
 
