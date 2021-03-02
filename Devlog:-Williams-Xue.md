@@ -1,3 +1,15 @@
+# W5 Homework
+
+Watching: The Architecture of Fumito Ueda
+
+### Questions:
+
+#### 1. How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
+A secret monster lab facility.
+
+#### 2. What do you feel are the biggest challenges for you on this mid-term right now?
+
+
 # W4 Homework
 
 Reading: Form Space And Order - Chapter5: Circulation
