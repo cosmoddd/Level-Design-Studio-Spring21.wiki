@@ -1,3 +1,9 @@
+# Devlog Week 5
+Ueda's approach to architecture is both compelling and fascinating in its infinite possibilities. Particularly in the way he refuses to visit certain real-life locations so as to not limit his creativity. Some may argue that this could be a approach, and yet, so many artists dream of accessing the untethered creativity of their youth. As a result, his work is immensely human-oriented emotionally and functionally. Rusted handles, crumbling walls, and towering structures evoke an empathetic and uniquely kinesthetic experience for players, primarily because Ueda is less concerned with memories of spatial experience and more invested in his present emotions. 
+
+My biggest obstacle with my midterm assignment definitely revolves around the obstacles of creating a space that resonates with players in an empathetic manner. Learning about Ueda's approach was immensely inspiring, and I feel compelled to lean further into my own feelings as opposed to my reference materials.
+
+
 # Devlog Week 4
 
 Church of Light by Tadao Ando has always been a space which has inspired me as the unsuspecting exterior offers a fascinating dramatic foil for what lies within. Since it is too minimalistic of a space to be explored on a larger scale, I thought it would serve better as a space shaped by the player's actions. I was also inspired by the interesting shapes and angles of Mesa Verde, which provide dynamic perspectives according to the viewer's distal relationship from the structure. These cliffside ruins lead the player upwards towards an orb of light directly above the structure, which will unlock the central building that invites them into the level from the beginning.
