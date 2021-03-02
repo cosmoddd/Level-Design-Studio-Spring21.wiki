@@ -1,5 +1,7 @@
 
 ****Devlog 5:****
+The most interesting feature of Ueda's architecture in level design is that the protagonist can reach almost any part of the world, which makes it possible for players to preview or review the space he/she has reached or hasn't explored. This design enhances the coherence of the whole gameplay. It also creates a stronger sense of immersion since players would have an anticipation for the incoming levels. In the sound monster level of Half-Life, the designer used the same strategies that it allows players to preview the puzzles he would meet in the next few minutes.
+
 The biggest challenge for me now is the scope. My level contains the train's cabins and the structure of the train station. The first half of the route, especially the interior design of the cabin requires lots of details since it serves for the main route and puzzles. The complexity of the interior design could make the scope too large for me to finish the block-out before the deadline. The number of doors, the distance between two cabins, and even how to vary different cabins require lots of tests and considerations. Every subtle change would give the player a completely different experience. My first goal, for now, is to find a way to finish the cabin part of the level efficiently and quickly do the test to adjust the experience for players.
 
 ****Devlog 4:****
