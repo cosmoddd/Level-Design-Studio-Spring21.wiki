@@ -1,3 +1,13 @@
+### Devlog Week 5
+
+#  How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
+
+I feel as is Ueda has an ideal mind for level design. This, much like the film maker Miyazaki mentioned in the video, create true talent for the creation of physical world building. I believe that all the tools Naughty Dog gave us, as well as the differing styles that each other game implements, are all attempts to recreate what Ueda is doing naturally. I feel as if his world creations are the "golden standard" for storytelling through level design. I also think he naturally uses a lot of the techniques seen in the other videos (ie. the scope of the bride coupled with the circular shape guiding the player forward in Shadows of the Colossus) I would love to implement some of Ueda's ideas into my levels, but attempting to say that I am able to fully realize a world without meticulous thought and it coming out like Ueda seems daunting. The main takeaway I had from this video was to make a world and then bring the level to life in the world rather than bring the world alive in the level. This is also something I am doing in the midterm.
+
+# What do you feel are the biggest challenges for you on this mid-term right now?
+
+My biggest challenges for the mid-term are 1. I want to figure out how to limit the range on the grappling hook asset that we created, and 2. I need to be able to design multiple interesting routes to the end goal instead of just one correct path. I want to think constructively in creating a multi-leveled puzzle while maintaining the integrity of the original path.
+
 ### Devlog Week 4
 
 # Which space are you going to be the subject for your midterm? 
