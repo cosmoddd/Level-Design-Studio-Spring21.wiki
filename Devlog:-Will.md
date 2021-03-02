@@ -1,3 +1,6 @@
+### 03.02
+# The Architecture of Fumito Ueda
+
 _How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)_
 
 I love the enigmatic quality of his architecture, the post-modern mashup of different motifs that seem drawn from a variety of sources (Geller's revelation that Ueda had never seen a real castle before actually makes a lot of sense). And then of course the melodrama of it all, the dramatic lighting and monumental forms and epic, sweeping vistas - It's difficult not to like that stuff. Also I'm very much behind the idea of building the world and then carving out the 'level' within that. Like the notion that the environment "already" exists and that, by setting it in a ruin, he can map out these complex traversal puzzles and level layouts from there, destroying stairs or walls as needed, and grafting new structures on top of old ones. It's like the level designer simulates the building's history, the layering of construction and reconstruction, of ruin and re-appropriation, where old spaces take on new lives and change over time.
