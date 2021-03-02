@@ -65,6 +65,7 @@ One specific architectural technique I found helpful is the variations in stairc
 
 _How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half-Life, Bruder Klaus Chapel, etc)_
 
+I love Ueda's approach in creating an environment that is continuously repeating and overlapping. Geller mentions being able to see parts he explored previously far below him in the world. Geller says, "Everything is really there." Which truly embodies the level design style I can appreciate. Similar to the level design style found in Prey, where players see the space they were in previously but from the perspective of the people that were observing the protagonist. With my levels, I want to give that same feeling of progression when traversing the space. Similar to a checkmark, in my levels, players can look back with the realization those completed levels are in the past. Each moment in-game should play a vital role in creating consistency in the atmosphere but also support the game feeling alive.   
 
 
 _What do you feel are the biggest challenges for you on this mid-term right now?_
