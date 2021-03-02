@@ -44,3 +44,11 @@ I am planning on using wall climbing, moving platforms, and destructible terrain
 **This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?**
 I'm considering using the frontal and oblique approaches for different buildings as you enter the space to guide the player's attention to specific areas. I also plan on using pass by spaces and pass-through spaces as well as terminating the path in a space that I feel gives importance to space since it concludes your journey on the path.
 
+# Devlog 5:
+
+**How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)**
+
+
+
+**What do you feel are the biggest challenges for you on this mid-term right now?**
+
