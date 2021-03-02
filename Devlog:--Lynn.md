@@ -1,8 +1,11 @@
 Devlog 5 - 3/2: Midterm!
 **How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)**
+
 The interconnection and explorability of the entire world is very important in a level. Providing landmarks and spaces to review the places you have been or where you want to go is important for this feeling, because when you see or even return to the old location, it can give the player a sense of process and a sense of the past. The aftertaste of the road. It is very important to continuously provide information about the player's position in the world, which makes the player think that he is exploring the entire space.
 This skill is fully reflected in the witness. The whole process of the game lies in the player's continuous exploration and review, and find clues to pass the level. In this game, the puzzle is closely related to the environment. Therefore, the relationship between the player and the environment has been significantly highlighted and the designer's key consideration.
+
 **What do you feel are the biggest challenges for you on this mid-term right now?**
+
 I think I care too much about how the mechanics of the game would possibly interest the player. I pay close attention on how do I make the level procedural in the sense of difficulty, and I have ignored how would the overall environment might shaped players' experience in the first place. Also, I am struggling utilizing the vertical space and movement. 
 
 
