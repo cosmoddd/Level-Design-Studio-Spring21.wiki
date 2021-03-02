@@ -39,7 +39,8 @@ Path Configuration was especially fascinating to me when thinking about design f
 
 **Devlog #5 **
 
-	Ueda’s approach to level design is especially fascinating to think about, doubly so since the current assignment is to model a real world space into something that works with gameplay. His reluctance to visit real life castles as a way to keep his imagination of castle-like spaces untainted by reality is fascinating. It speaks to a creative process where he creates these spaces almost in a vacuum of themselves, which is probably why they feel like they belong and that they ‘exist without the player’.
-	With the midterm I feel like 2 of my biggest challenges is making the traversal of what is at its core a generic office space interesting with the addition of locks/keys. Avoiding overly drawn out backtracking and trying to create interesting puzzles would be my biggest challenges
+Ueda’s approach to level design is especially fascinating to think about, doubly so since the current assignment is to model a real world space into something that works with gameplay. His reluctance to visit real life castles as a way to keep his imagination of castle-like spaces untainted by reality is fascinating. It speaks to a creative process where he creates these spaces almost in a vacuum of themselves, which is probably why they feel like they belong and that they ‘exist without the player’.
+
+With the midterm I feel like 2 of my biggest challenges is making the traversal of what is at its core a generic office space interesting with the addition of locks/keys. Avoiding overly drawn out backtracking and trying to create interesting puzzles would be my biggest challenges.
 
 
