@@ -1,3 +1,29 @@
+# Devlog 5: Midterm II
+## How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
+
+I think Udea's approach to architecture; that spaces should to be designed to feel like spaces that could exist, blends well with most of the principles we've covered so face, with the exception of The Witness. I believe every form should have a function (though not necessarily that they should be capable of existing in the "real world" we inhabit), that every space and piece of it should enable a person (in this case a player) to exist in it.
+
+## What do you feel are the biggest challenges for you on this mid-term right now?
+Wrangling my modelling tools and create the spaces that I imagine as I have no 3D modelling or artistic experience.
+
+
+# Devlog 4: Midterm
+## Which space are you going to be the subject for your midterm? 
+The Freer Museum in Washington DC
+
+## What draws you to that space?
+The curves in the hallways and the almost monolithic aesthetic of the architecture, but most importantly, the almost Labrinth of rooms that could solve as a part of the puzzle in the player's quest to navigate space unseen.
+
+## What mechanics will you use?
+Teleport gun
+Enemy detection
+Grappling hook
+
+
+## This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?
+Path-space relations: To channel players into different feelings (and consequentially actions) as navigate from a closed hidden room (allowing players to be slow down, hide and contemplate action, moving to) long exposed hallways that require quick navigation to avoid detection.
+
+
 # Devlog 3: Architecture in Level Design
 
 Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?
