@@ -1,3 +1,14 @@
+# Week 5 - Architecture of Fumito Ueda
+
+### How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
+
+One of the main points that I took from the video and Ueda's level design techniques, which I think contribute a lot to why the levels feel so natural and integrated with the world, had to do with the example of the Ringed City in Dark Souls 3 vs. Ico. The big difference that was presented seemed to be how interconnected and explorable the world felt as a whole. Providing landmarks and spaces to look back on where you've been or where you're going are important to this feeling since it gives that sense of progression and familiarity with the world when you see or even return to an old location. Constantly providing context as to where the player is in the world seems integral to this, as it lets them feel like they are exploring an entire space instead of just a small path through one. 
+
+I will say it was an interesting thing to note that the creator of the video chose that specific Dark Souls location as a more negative example, since Dark Souls as a franchise has often been highly praised for its very interconnected level design. Many of the worlds throughout the franchise tend to make you feel like you're exploring them in great detail, actually, contrary to the example provided. I will once again bring up Irithyll (also from DS3, no less) as a good example of what I assume that the Ico example does. It treats you with a gorgeous vista at the start, where you can essentially see your main goal of the large cathedral at the top. It then takes you on a journey winding up and down the streets, in and out of buildings, even down to the depths of the dungeons. It felt natural when I played through it, and I definitely felt like I was exploring every nook and cranny.
+
+### What do you feel are the biggest challenges for you on this mid-term right now?
+I think one of the bigger challenges is going to be providing some interesting avenues for the player to explore that try to reward using the mechanics in interesting ways or just by being observant. Seeing as my level is just one big ascent, there is only really one goal, the top, and one main path to the goal, going up. I think trying to find ways to make an alternate route or shortcut if the player looks for it will improve the level a lot, but I think it'll be a challenge to come up with interesting ways to do so in the space available.
+
 # Week 4 - Midterm Planning
 
 ### Which space are you going to be the subject for your midterm? 
