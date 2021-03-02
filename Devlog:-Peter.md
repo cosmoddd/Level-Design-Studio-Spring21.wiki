@@ -60,3 +60,14 @@ _This week's reading offers a treasure trove of inspiring architectural techniqu
 
 One specific architectural technique I found helpful is the variations in staircases. Specifically, the one which has a central staircase and two diverging stair paths which merge again near the top. This will look visually stunning for the central hall and will replicate the Grand staircase in the Paris Opera House. Another technique I will be utilizing is the pathing method of passing by spaces. Within my map, I have various rooms that exist but aren't necessary to complete the game, player movement is flexible while the integrity of each entry is maintained. 
 
+
+## Devlog 5 - 3/01/2021
+
+_How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half-Life, Bruder Klaus Chapel, etc)_
+
+
+
+_What do you feel are the biggest challenges for you on this mid-term right now?_
+
+My current biggest challenge for my mid-term would have to be a lack of experience. Since it's still a relatively early phase of this midterm project, I spent countless hours figuring out different ways to manipulate the tools and space. For example, I found out just yesterday that to unlock shapes from the grid I can hold ctrl. Learning this allowed that perpetual anger from being limited by snapping resided and the rest of the time was spent experimenting with this new knowledge. Also, it's difficult trying to implement mechanics into space. 
+
