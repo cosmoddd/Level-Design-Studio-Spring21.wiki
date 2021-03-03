@@ -1,4 +1,25 @@
 ***
+## Week 5 Devlog Midterm
+### How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
+sssss
+
+### What do you feel are the biggest challenges for you on this mid-term right now? 
+My background is architecture, so I have a lot of experience and knowledge about space perception and design, but my experience and skills in solving technical problems are not enough. Although I am also learning programming skills, I can only implement simple functions so far.
+Therefore, for me, the biggest challenge for midterm projects is technology-related content. How to make rich and complex level mechanisms to make the entire level process more substantial and interesting is what I need to work hard to achieve.
+
+
+
+
+
+
+
+
+
+
+
+
+
+***
 ## Week 4 Devlog
 ### Which space are you going to be the subject for your midterm?
 A religious building in the middle of the ocean, not very functional.
