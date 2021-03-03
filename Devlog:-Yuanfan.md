@@ -1,7 +1,9 @@
 ***
 ## Week 5 Devlog Midterm
 ### How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
-sssss
+I really like two features of Ueda games.
+First of all, ueda has created a very complete and self-consistent world, making the process of playing like an adventure in a real but imaginative historical site. This adds another dimension of realism to the levels of the game.
+In addition, Ueda really likes large-scale architectural construction, so that while real and fantasy, the scene also has a sense of inhumanity and sublime. People are easily infected in front of the magnificent scale, so the combination of the huge-scale architectural appearance and the detailed level design makes the whole game have a kind of overall continuity and rhythm.
 
 ### What do you feel are the biggest challenges for you on this mid-term right now? 
 My background is architecture, so I have a lot of experience and knowledge about space perception and design, but my experience and skills in solving technical problems are not enough. Although I am also learning programming skills, I can only implement simple functions so far.
