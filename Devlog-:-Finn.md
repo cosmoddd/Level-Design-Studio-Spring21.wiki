@@ -1,3 +1,24 @@
+**Devlog 6 : Midterm 3**
+
+_Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?_
+
+My level for the moment is more of a space for puzzles to happen in, and I hope to get to actualizing the space more soon, to make it feel more real. The phrase about Columns and Beams articulating space, giving it scale and structure appeals to me on this note. Currently my space feels like a lot like floor upon floor without much reason or rationale. I think by giving it columns and places to rest on it, I will also implicitly give it weight, while also drawing the eye upwards to what the pillars are holding. By doing this I will also get a better sense of just what is feasible from an architectural standpoint, so I think it will have me adjust the space to feel more real as well.
+
+What’s more is the note that perception of proportion is inherently imprecise yet is still important to unite spaces and create continuity. Showing my level off last week, playtesters noted interesting things about the space. They noted that they expected a car pack leading up the mall, and without it the space felt off and claustrophobic. Meanwhile, they also noted that the store interiors felt the wrong shape and size, too wide and shallow. Even one levels floor was pointed out for being far too wide. While that last point was just definitely right, the size of the stores was interesting as while it was certainly something I struggled with, I also felt I was closer to the answer than others thought. The car pack was especially notable, because the mall I’m referencing has an underground car pack, its in the center of London, and the stretch up to it is just more stores leading from a subway. Here are some of the culutual biases that go into proportion, that malls require a large emptiness leading up to them, or that stores have a set shape and form that should not be contradicted. My playtesters are right with their feelings, and I am figuring out how to accommodate them, but it will be both a work of incorporating their proportions, while also justifying the proportions I am used too. 
+On this note, I am just recording the formulas for roof height here for posterity, as I want to try them out to see how they fit into my space.
+
+Arithmetic: c – b / b – a = c / c 
+Geometric: c – b / b – a = c / b
+Harmonic: c – b / b – a = c / a
+In each case, the height of a room is equal to the mean (b) between the two extremes of the width (a) and length (c) of the room.
+
+Finally, making a mall I’ve definitely struggled with the place being very large and impersonal currently. I like the moment at the end of the chapter where the difference between monumental largeness of scale conflicts with intimacy of space, and how a large hotel lobby can still be made intimate with small seating areas. I realize that the issue with my space isn’t that its too large, but rather that I need to find spaces within it that feel small as a contrast. I think this also something I must work on with my intro too. Contrasting the small of the tube station with the brief window into a larger outdoors, a smaller lead up to the final gargantuan mall. 
+
+_Now that you have at least one playtest under your belt, what's your next goal for this mid-term?_
+
+My next goal is to refine the space and some of the puzzles. I want to work on the opening and the ending more to have them be fully fleshed out. I also just want to add in some more personable spaces, whether it a fountain or some blocked out fencing, just to articulate the space a wee bit more. I also hope to add in a few more unnecessary locations, which like the above, can draw the player in to a more intimate place, without necessary being the puzzle solution. 
+
+
 **Devlog 5 : Midterm 2**
 
 _How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)_
