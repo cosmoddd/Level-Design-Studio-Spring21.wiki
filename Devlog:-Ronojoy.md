@@ -43,4 +43,11 @@ Ueda’s approach to level design is especially fascinating to think about, doub
 
 With the midterm I feel like 2 of my biggest challenges is making the traversal of what is at its core a generic office space interesting with the addition of locks/keys. Avoiding overly drawn out backtracking and trying to create interesting puzzles would be my biggest challenges.
 
+**Devlog #6**
+
+One point in the chapter that particularly stood out to me was the notion of the visual scale. Thinking about the information in the architecture that in this case is being shown to the player and how that can affect the players perception of the scale and proportions of the structure can be particularly useful when making levels for video games. Seeing how a lot of game levels are a form of Potemkin Villages, knowing how sizes and characteristics of familiar objects play into the players perception of a space is useful knowledge. 
+
+The next goal for my midterm is giving the player more to do in the space. Currently the space feels directionless for the player and I need to add something to direct the players movements through the level.
+
+
 
