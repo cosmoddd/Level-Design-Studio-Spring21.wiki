@@ -1,3 +1,27 @@
+## Devlog 6
+
+**Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?**
+
+
+I’m thinking of using the theories of proportion for my midterm work. I already finished all my building in Unity, but I’m thinking of adjusting it. I love how the proportions are used in architecture, how the grid systems and the ratios are used to bring a mathematical beauty to architecture. In graphic design, designers also use the grid system to make comfortable and beautiful works. They begin works by making a grid system. Designers often consider the golden ratio as they make a grid system. When I see the architects using ratios and grids, I feel like I’m back at home as a graphic designer. However, I have never tried scaling or applying the ratio to the 3D objects, so I need to try it out first. Hopefully, this will work for me.  
+
+**Now that you have at least one playtest under your belt, what's your next goal for this mid-term?**
+	
+		After a playtest with my classmates, I realized many problems with my game. First of all, the mechanics were not clear. I have two mechanics- lock & key and jumping. I decided to focus on the jumping, but I’m still thinking of keeping the lock & key system. Second, the game storyline is not settled. I wasn’t sure how I could apply the story to the museum with my mechanics. I talked with the professor and decided to have a storyline of a squirrel that is entering the museum. It is a stealth game, but the player doesn't need to hide. However, they should not come down to the ground. I’m also thinking about starting the intro with the squirrel seeing a small statue of a golden acorn. So, the player can immediately know that the squirrel’s goal is getting the golden acorn. Third, I wanted to make a game that is fun, bright, and challenging. However, I was not sure this could fit with the museum atmosphere. I thought museums are too serious to convey a fun atmosphere. After I saw cool and fun museums like Exploratorium, I finally started to get it. I rebuilt the museum and made a first floor that is full of statues and artwork. I made the players jump around the room without walking on the floor. I also fixed the previous problems of the basement floor design. (Some of the players find speed run difficult as well as having difficulty finding the way). My next goal is to add a third and fourth floor to the museum.
+
+## Devlog 5
+
+**How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)**
+
+I felt  Ueda's architecture is more emotional than other examples that we have seen in class. The architecture is not based on real life, and the architects have more dreamy and fantastical feelings. I only played the beginning parts of Ico a few years ago. The game itself is not really challenging, but the game's atmosphere and the fabulous architecture make the players feel like they are exploring unknown secret worlds. The game makes the players look forward to the next scene by treating the players, such as showing wonderful architecture. I did not enjoy the game mechanics (maybe because this is an old game), but I could not stop because I wanted to see the other cool scenes presented in the game. 
+
+
+**What do you feel are the biggest challenges for you on this mid-term right now?**
+
+I am greatly struggling with ideas and building architecture in 3D. 
+I think it is going better, but I am still having trouble with Realtime CSG. (I am not sure why, but sometimes the subtraction is not working)
+
+
 ## Devlog4
 
 
