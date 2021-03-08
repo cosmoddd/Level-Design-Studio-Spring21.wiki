@@ -1,4 +1,10 @@
 Hello, this is my devlog.
+
+### **Devlog - 06:**
+One example I found was really useful for my midterm was the anthropometric approach to scale and proportion. Since I'm designing a mall, a place full of human interaction, I need to keep in mind that malls have a lot of human-centric approach to design. One interesting diagram from that topic was the proximity scale/radius of the "social zone" and the "public zone", where a radius suggests where close/intimate human interactions occur compared to general public use. It made me think of how I can apply this to the flow of my level design. My level is not multiplayer, nor does it have enemy/neutral AI, but I think it's valuable for me to think how the fictional designers of my mall would approach its layout to balance these public and social zones. It really helps in reframing my thoughts/approach to the level from "how do I fit the mechanics?" to something more thoughtful to the space and not just blindly adding rooms and passageways throughout the layout.
+
+After some playtesting inside & outside of class, my next goal is to really approach player flow and layout with a lot more contextualization. The playtests have made think about level design differently in the sense that a lot of what makes a space interesting (its quirks, awkward angles, room layout, etc.) is designed with thought. With that, I will iterate on my level, narrowing down on a few rooms that are focused in design compared to my initial layout of just 20-30 rooms of no focus. Another goal is to expand on the puzzle solving aspect of finding the keys to leave. From the feedback I've gotten, the puzzle felt quite satisfying to complete which is a good sign, however it falls under the problem of being linear once the first key is discovered. With the revised layout, I should be able to expand on ways to get to the different keys.
+
 ### **Devlog - 05:**
 _How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)_
 
