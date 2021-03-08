@@ -1,3 +1,8 @@
+# Devlog 6
+**Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?**
+
+**Now that you have at least one playtest under your belt, what's your next goal for this mid-term?**
+
 # Devlog 5
 **How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)** 
 
