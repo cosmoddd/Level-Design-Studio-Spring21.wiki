@@ -1,7 +1,18 @@
 # Devlog 6
 **Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?**
 
+My level’s proportion is heavily based on the reference picture. I may already have applied some theories of proportion to my level with no intention. I think I am going to stick with using a reference picture, as completely designing the space with proportion theory is not going to fit the scale of my level. 
+I am going to use a lot of visual scale to convey context of the level and the speed of the player. Since I am making an action parkour type of game, I feel like having a consistent element like a window throughout the game can help convey the scale of different environments. It also helps to create the sense of speed as the player is running past multiple windows and the building in front of them is getting larger.
+
+
 **Now that you have at least one playtest under your belt, what's your next goal for this mid-term?**
+
+Finishing up the blockout for the entire level 
+Add more details to the blockout. For example, windows, doors etc.
+Implement the mechanics(dead zone, collect objects)
+Most importantly, the player needs more guidance in the game, figure out a way to give the player more guidance. 
+
+
 
 # Devlog 5
 **How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)** 
