@@ -1,4 +1,4 @@
-# Devlog Week 5
+# Devlog Week 6
 
 ### Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
 
