@@ -52,3 +52,12 @@ Ueda takes a very unique approach to the designing levels. His levels tend to be
 
 **What do you feel are the biggest challenges for you on this mid-term right now?**
 Right now creating the rooftops for all the temple buildings is my main challenge. I have a general block out but need to make the roofs to fully see how the player explores the level. In addition, I need to texture the world even if it's with just base colors to attract players to different areas.
+
+# Devlog 6:
+
+**Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?**
+
+In terms of proportion and scale, the reading made me reconsider the general construction of each of the buildings in the temple complex. These buildings are wooden structures with ornate roofs and traditional Japanese construction methods. I looked back to my blockout and made several changes, I decided to make modifications to the buildings to add some of the physical properties of the materials into their designs. In addition, the section on a scalar comparison was very useful to think about the totality of the space I am building and how each piece relates to space as a whole.
+
+**Now that you have at least one playtest under your belt, what's your next goal for this mid-term?**
+My next goal for the midterm is to refine all the buildings and scale them more appropriately so they fit in the space and feel more organic. I'm also thinking of roughly texturing some of the buildings as well as adding some simple lighting to make the space have the intended feeling/draw. 
