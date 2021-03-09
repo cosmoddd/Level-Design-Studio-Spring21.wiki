@@ -7,10 +7,10 @@ I am going to use a lot of visual scale to convey context of the level and the s
 
 **Now that you have at least one playtest under your belt, what's your next goal for this mid-term?**
 
-Finishing up the blockout for the entire level 
-Add more details to the blockout. For example, windows, doors etc.
-Implement the mechanics(dead zone, collect objects)
-Most importantly, the player needs more guidance in the game, figure out a way to give the player more guidance. 
+1. Finishing up the blockout for the entire level
+2. Add more details to the blockout. For example, windows, doors etc.
+3. Implement the mechanics(dead zone, collect objects)
+4. Most importantly, the player needs more guidance in the game, figure out a way to give the player more guidance. 
 
 
 
