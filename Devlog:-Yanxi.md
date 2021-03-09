@@ -1,21 +1,35 @@
 **TIP FROM GREG:  YOU CAN REVISIT OLD VERSIONS OF YOUR DEVLOG BY CLICKING ON "REVISIONS" ABOVE THIS TEXT AREA**
 
-Week1 
-I accidentally deleted Week1 stuff.
+**Week1 **
 
-Week 2
-**Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?**
+After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkower? Or are you more interested in how Wittkover abstracted everything in Alberti's projects?
+
+For me, the way that Wittkower concentratedly places logic on the structural graphic pattern on an architecture, abandoning its position as cultural expression form, contributes to expanding brand-new designing styles and threads that are more closely relevant to architects themselves as designers. However, I’m not a great fan of Wittkower analyzing the aesthetic value of Alberti’s projects in a purely abstract way. Take Alberti’s Santa Maria Novella project in Florence as an example. For this project, Wittkover uses the idea of ‘simple ratio’ to analyze the configuration of the façade. However, in his diagrammatic demonstration of the façade, Wittkower only reducibly sketches out the main structural lines, ignoring all the decorative lines, which also contributes to the visual graphic ratio for a largely two-dimensional construction like Santa Maria Novella façade. This way of analysis, from my perspective, might result in only theoretically perfect ‘simple ratio’, but not aesthetically comfortable structural ratio in reality.
+
+Can you think of a building where you live near or visited where its appearance is at odds with its purpose? Where the architectural form clashes with its use? Feel free to riff a bit here. Picture would be nice but optional.
+
+UCSD Visual Art Facility. The architectural style is pure functionalism, almost non-aesthetic at all. There’s basically no processing on the building material, and the level design is only based on the functions needed. However, I believe physical space relates closely with thinking space. It’s more human-centered than pure functionalism, especially for majors like Visual Arts, which is strongly prone to humanity than to logic. Thus the design of UCSD Visual Art Facility looks at odds with its supposed purpose.
+
+![](http://m.ucsd.edu/assets/min/img.php?img=http%3A%2F%2Fact.ucsd.edu%2Fmaps%2FimgProxy%3FimgFile%3D8501349436073593.jpg&browser_width_percent=80&browser_height_percent=60&max_width=480)
+
+
+**Week 2**
+
+Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
+
 The one tip that most impresses me is the orienting effect of landmarks. I’ve learnt the visual leading techniques like color contrast, pinching, and openings attract, even as a player experiencing the games. However, despite that the idea of ‘Regional landmarks work as guidances and should be easily found almost anytime, not only in games but also in real-life’ is subconsciously obvious to me, I haven’t really take it into consideration when designing a game, especially for the concept of ‘the regional level design should make the landmark pop out, for all positions on the regional map.’.
 
-**Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?**
+Were there any tips or techniques that personally didn't resonate with you, or you felt yourself wanting to try differently from how Naughty Dog used them?
+
 If I have to choose one tip that I found not that practical, I’d choose using shapes to physically guide players in environment design. From my perspective, this can be a practical method to use in the blockmesh phase. However, when it gets to the environment design phase, the shapes that the environment artist would use are more decided by the narrative themes and aesthetic coordination in a scene.
 
 **Week 3**
-**1. Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?**
+
+1. Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?
  
 Peter Zumthor utilizes the mysterious look of Bruder Klaus Chapel to attract people to approach. The look of the chapel is irregular, standing alone in the middle of a field. This irregular vista generates a sense of strangeness for the viewers and further stirs curiosity.  I’m thinking in games, in order to lead players to a certain spot, we might also create a visually bizarre scene or a bizarre landmark to lead the players. 
  
-**2. Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space. **
+2. Find a picture on the internet of a space, structure, an interior of a real-world room. It needs to be architecturally distinct, that you feel has potential as a gameplay space.
 
 Pic URL:[Pic](https://www.archdaily.com/930162/cactus-fashion-store-boundary-space-design/5df2541a3312fd36360002d0-cactus-fashion-store-boundary-space-design-photo?next_project=no)
 
@@ -47,11 +61,11 @@ In the book，the author mentions three ways to visually reinforce the entrances
 
 **Week 5**
 
-**How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)**
+How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
  
 I’m feeling that Ueda’s level designs are impressive in the sense that they are artificial, but not delivering a deliberate impression. The environment designs look independent from the game design. It seems like the whole experience of players in the scenes are  immersive and coherent even outside of the game world. When encountering a new vista when exploring the environment, players don’t feel like, “of course there is a castle/entrance/bridge/… here, it’s the right place/right time to have it.” There is an unexpected, and unintentional vibe in the designs that imitates the haphazard in real-life environments, thus creating a more natural and immersive fictional world. 
  
-**What do you feel are the biggest challenges for you on this mid-term right now?**
+What do you feel are the biggest challenges for you on this mid-term right now?
  
 For now I’m worried that my design is too ‘ordinary’ to put in the portfolio. I chose to design a common high-school indoor scene as the site for a horror hide-and-seek game. I’m having the question: For portfolio level design work, is it better to create a level design that is more visually impactful, like Ueda’s design, rather than an everyday scene?
 
