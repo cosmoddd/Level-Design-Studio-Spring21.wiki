@@ -55,3 +55,14 @@ I’m feeling that Ueda’s level designs are impressive in the sense that they 
  
 For now I’m worried that my design is too ‘ordinary’ to put in the portfolio. I chose to design a common high-school indoor scene as the site for a horror hide-and-seek game. I’m having the question: For portfolio level design work, is it better to create a level design that is more visually impactful, like Ueda’s design, rather than an everyday scene?
 
+
+**Week 6 Devlog**
+
+Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
+
+The book mentions that “ The proportions of other structural elements, such as bearing walls, floor and roof slabs, vaults, and domes, also give us visual clues to their role in a structural system as well as the nature of their material.” A masonry wall would be thicker than a concrete wall when they are functioning the same. This example doesn’t exactly inspire me in the ‘proportion and scale’ motif, but it does provide the inspiration to solve the trickiness of hidden spaces in my game. Last playtest reflects that the secret spaces in my game are too hard to discover. Players need more hints to suggest the entrances of these spaces. It might be a good thought to differentiate the materials & thickness of the secret entrances and the normal walls. For instance, extra-thin white blocks can be used as secret entrances to simulate white fabric material, as contrast to the white-painted concrete normal walls adjacent to them. And I can show this difference of materials & thickness in the game by placing the secret & normal walls parallel and next to each other horizontally, but unparalleled in depth. 
+ 
+Now that you have at least one playtest under your belt, what's your next goal for this mid-term?
+
+I’ve got feedback that for now the inside of rooms look too identical. The project looks more like an encounter design instead of a level design? So I’m considering complicating the interior structures of each room, instead of just squares/polygons as they are now. Basically try harder on the visuals of the space rather than put too much effort on game pacing. 
+
