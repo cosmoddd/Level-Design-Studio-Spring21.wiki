@@ -77,7 +77,7 @@ My current biggest challenge for my mid-term would have to be a lack of experien
 
 _Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?_
 
-
+Although a small section, I think this introduction of girders and support beams will assist me in adding depth to my space. Giving space hierarchical balance is crucial when creating a believable and structured space. Especially for a cathedral with intricate builds and roofs, I feel that adding supporting structures can emphasize the elegance in the building. 
 
 _Now that you have at least one playtest under your belt, what's your next goal for this mid-term?_
 
