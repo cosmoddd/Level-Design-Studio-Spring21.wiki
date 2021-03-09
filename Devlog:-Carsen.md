@@ -2,6 +2,8 @@
 
 ### Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
 
+I suppose one big thing that I'm relying on with my level is human scale in relation to the building. Conveying the sense of vertical scale is a big focus when starting (seeing up to the top) and as you climb (seeing how far up you now are). Even just the fact that the player assumes they are human sized helps put the level geometry into scale. One big plus of using an existing building as reference, too, is that many of the proportion considerations are done for me!
+
 ### Now that you have at least one playtest under your belt, what's your next goal for this mid-term?
 My next goal is going to be continuing on the level path and making sure there are a couple alternate routes to the goal. A big priority will also be to get all my mechanics implemented. In order to put in the hazard zones for falling down, I will need to make my own checkpoint system that moves the hazard zone and respawn point upwards as they player climbs.
 
