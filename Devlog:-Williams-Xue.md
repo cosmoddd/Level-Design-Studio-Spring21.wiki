@@ -1,3 +1,18 @@
+# W6 Homework
+
+Reading: Architecture Form, Space, and Order CH.6
+
+### Questions:
+
+#### 1. Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
+
+I think the Anthropometry from the book reminds me of the scale of my midterm builds is a little bit incorrect. Some of my buildings are too low for a human to stand (the head almost reaches the ceiling). And also some door is too narrow. I'll try to fix this. 
+
+#### 2. Now that you have at least one playtest under your belt, what's your next goal for this mid-term?
+
+The playtesters are curious about what'll happen inside the basement. So, my next goal is to design the cages in the basement (in which the monsters live). This week I am too busy to put everything inside.
+
+
 # W5 Homework
 
 Watching: The Architecture of Fumito Ueda
