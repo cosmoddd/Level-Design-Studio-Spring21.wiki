@@ -1,3 +1,14 @@
+### 03.09
+# Form, Space, and Order, Ch. 6 Proportion and Scale
+
+_Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?_
+
+I'm fairly locked in on the big proportions of my level - Corbusier's plan calls for square modules, and it'd be difficult to achieve the same effect if I were to experiment with different proportions for them. However, at the detail level, there's definitely more leeway and it would definitely be interesting to try to apply the Modulor system here just to see where it gets me. However, I am already a bit familiar with Corbusier's 'Modulor Man,' as well as the numerous criticisms leveled against the system from contemporary readers. Firstly, his Man was 6 feet tall - by no means the "average" height for men at the time. It also didn't account for any other body types, most notably women or children. It was a classic Modernist system - an attempt at some kind of universal, utopian scheme that inevitably ended up full of holes and failed to account for the reality of daily life. But his drawings are really charming, I love the wiggly little man. 
+
+_Now that you have at least one playtest under your belt, what's your next goal for this mid-term?_
+
+I want to get all the mechanical stuff in, so I can have a sense of how that's going to affect the facade. I think it's going to be important to maintain the visual clarity of Corbusier's original plan here, so I'm a little worried that adding in the mechanics (the moving platforms and walls) is going to muddy the waters visually and I'll lose the 'punch' of the original parti. So I think it's just a matter of getting all the mechanical stuff in now and then doing a visual pass afterwards to try and clean it up and maintain the visual integrity of the space.
+
 ### 03.02
 # The Architecture of Fumito Ueda
 
