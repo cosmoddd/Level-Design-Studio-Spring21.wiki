@@ -9,6 +9,8 @@ The second, relational portion to the scale of the player is "in addition to the
 
 Additionally, where my main structure was lacking, was in the relational scale. The scale of the environment was about equal to the size of the building... which made it feel small just in comparison. I didn't consider until reading this chapter the difference between visual and mechanical scale. The mechanical scale - described as "the size or proportion of something relative to an accepted standard of measurement" is impossible to discern on the approach to the building, both in the spiral around the cliffside, and the direct approach from the city. This means my building relies entirely on visual scale before the player has reached it. The size of the cliffs, but also the size of the inclines leading up to it, had reduced the visual scale of the building due to not providing a strong contrast. Scaling down the size of the cliff, while also increasing the size of the building, will improve the visual scale during the approach, so the player still is presented with a sense of grandeur before reaching the building. 
 
+Unrelated to the discussion of scale and proportion, I do intend to continue to make my current level feel more tactile by increasing the juice on a few of the mechanics, and making sure they provide appropriate player feedback. 
+
 # Week 5 Devlog
 
 **1.How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)**
