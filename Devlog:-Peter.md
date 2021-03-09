@@ -72,3 +72,13 @@ _What do you feel are the biggest challenges for you on this mid-term right now?
 
 My current biggest challenge for my mid-term would have to be a lack of experience. Since it's still a relatively early phase of this midterm project, I spent countless hours figuring out different ways to manipulate the tools and space. For example, I found out just yesterday that to unlock shapes from the grid I can hold ctrl. Learning this allowed that perpetual anger from being limited by snapping resided and the rest of the time was spent experimenting with this new knowledge. Also, it's difficult trying to implement mechanics into space. 
 
+
+## Devlog 6 - 3/09/2021
+
+_Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?_
+
+
+
+_Now that you have at least one playtest under your belt, what's your next goal for this mid-term?_
+
+Following the playtest, I began to realize issues regarding the direction and intent in my design. I realized that throughout the playtest, the scale and building were incentivizing the players to explore, but were exploring to only view the scenic architecture. Noticing this has made me realize certain barriers and restrictions are a necessity in guiding the player to their objectives. Although the intention of the level may be exploration, leaving the level open-ended can be very tricky when it comes to noticing a designer's intention. 
