@@ -1,3 +1,10 @@
+# Week 6 - Form, Space, and Order
+
+### Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
+
+### Now that you have at least one playtest under your belt, what's your next goal for this mid-term?
+My next goal is going to be continuing on the level path and making sure there are a couple alternate routes to the goal. A big priority will also be to get all my mechanics implemented. In order to put in the hazard zones for falling down, I will need to make my own checkpoint system that moves the hazard zone and respawn point upwards as they player climbs.
+
 # Week 5 - Architecture of Fumito Ueda
 
 ### How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
