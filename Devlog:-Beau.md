@@ -1,5 +1,15 @@
 # Devlog Week 5
 
+### Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
+
+Plenty of things caught my eye from the reading this week. Namely the Parthenon and the World museum. The idea of proportion and ratios being used on the interior of a building was a new one for me and that was incredibly interesting. Although I myself am not designing an interior layout to the extent of needing a ratio, I will consider it in the future as a way of exploring the layout of an interior level. I myself am going to look at diagonal cross-sections of my façade to see what, if anything, is off and how I could potentially alter the layout to fit a more ratio based layout. My entire game is playing with scale and that in itself made the reading interesting to me. And how breaking the norm of what someone would expect from a ratio could create a sensation that I am hoping to bring to the level.
+
+### Now that you have at least one playtest under your belt, what's your next goal for this mid-term?
+
+My next goal for my midterm is to add different paths and secrets to my level. Knowing that the level itself is in a playable state as well as already implementing changes from Chris's playtest gives me confidence that I at least have a playable game. The next step is adding layers and different hidden passages of sorts to give the player different routes up through the level. Finding unique ways to traverse the façade.
+
+# Devlog Week 5
+
 ###  How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
 
 
