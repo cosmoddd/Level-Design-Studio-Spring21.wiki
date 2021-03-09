@@ -1,3 +1,15 @@
+**DEVLOG 06**
+
+**Q1.** Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
+
+**Ans.** The part about proportion and anthropometry is important for me because the space that I am making is supposed to feel airy and spacious, but also a bit labyrinthine and so getting the correct proportion for that is important. It is also a space which is meant to be crowded with a lot of humans, yet still leave enough space for artworks and exhibit to fit in and give adequate space to be viewable. This is something that I am still working on since getting that proper ratio of ceiling height to average Human height is what will make my space feel more better to move around.
+
+**Q2.** Now that you have at least one playtest under your belt, what's your next goal for this mid-term?
+
+**Ans.** My current goal is to make the space feel better to move around. From my playtesting, one of the main response that I got was that people liked the glass materials I had put on multiple walls since that gave it the feeling of an actual art gallery like MoMA and made the place feel the right amount of confusing to navigate. I will also be focusing on adding the Enemies at strategic locations.
+***
+
+
 **DEVLOG 05**
 
 **Q1.** How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
