@@ -1,3 +1,13 @@
+# Devlog 6: Midterm III
+## Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
+
+The examples on determining the height of a room based on propotions did initially pique my interest but ultimately the mathemical inteprepitation of if fell a little dense for me to quickly disgest for implementation in my mid term. 
+
+## Now that you have at least one playtest under your belt, what's your next goal for this mid-term?
+
+To re order some of the arrangements of rooms in my level to give them more distinction from one other. This means deviating from the original blueprint of the museum, but will ultimately lead to a better play experience.
+
+
 # Devlog 5: Midterm II
 ## How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
 
