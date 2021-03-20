@@ -1,5 +1,7 @@
 **CHECK YOUR NYU GMAIL ACCOUNT FOR A COLLABORATION INVITE.**
 
+## FINAL INFO (coming)
+
 ## [MIDTERM INFO](https://github.com/cosmoddd/Level-Design-Studio-Spring21/wiki/Midterm-Rubric)
 
 Welcome to the Level-Design-Studio-Spring21 wiki.  Here we will provide a variety of useful tools for you to use in your level design practice.  This is also the space for you to keep up your devlog work.  
