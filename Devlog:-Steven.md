@@ -1,3 +1,6 @@
+****Devlog 7:****
+The technique that stands out for me is the layer insert. While he is talking about the kits used in level design, it is a brand new strategy that I think is efficient and useful. However, I would concern that the level would generate a sense of duplication for players which is unavoidable when using a bunch of modules. The technique of layer inserts perfectly dismissed my worries. 
+
 ****Devlog 6:****
 Anthropometry actually gives me lots of instructions. The level of mine consists of lots of cabins and doors. Also, one of the mechanics is the double jump. In the latest version, players would always hit the upper of the cabin, which doesn't affect the gameplay but subtly break the game experience. I would reconsider the height and the width of the cabin. Since my level is based on narrow spaces, every detail of the walls and doors would make big difference.
 
