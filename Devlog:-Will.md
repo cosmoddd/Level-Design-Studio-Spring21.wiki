@@ -1,3 +1,17 @@
+### 03.22
+# Fallout 4's Modular Level Design: GDC Talk
+
+_What specific techniques mentioned in the video stood out for you as particularly impressive?_
+
+The localized grid for rotated kit pieces was pretty cool. It makes a lot of sense and it seems like a great way to get curves or odd angles in your game without losing the grid snapping that's integral to this modular approach. Also I like the idea of using 'taxonomies' to define your kits, rather than locations or building types. It's something I've been trying to do on my thesis (although it's less apparent there as I only have one type of building right now anyway) but never bothered to formalize the idea in this way. Also I liked the notion of breaking down modules into even smaller component parts. 
+
+_Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?_
+
+Not for my thesis. Or at least, not the "breaking down modules into smaller components" thing. I've been trying this approach with mixed results for most of the year, and it just doesn't work well in a top down 2D game that relies on tilemaps. The sprite sorting is a mess and you end up with this huge pile of tilemaps that you have to constantly switch between in order to construct something, making it really difficult to then delete or reposition that thing later on when you're iterating, as it's made up of a number of discrete tiles, rather than being a single object. And it probably also doesn't make sense for this final. Although my project is using a "modular" layout, it's too small scale to warrant building up all these workflows and tools around it. I certainly like the modular approach overall though, and the video gave me a lot of clarity about what I was doing wrong with my thesis and how to move forward with the level design there.
+
+_Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process?_
+
+
 ### 03.09
 # Form, Space, and Order, Ch. 6 Proportion and Scale
 
