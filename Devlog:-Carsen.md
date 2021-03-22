@@ -1,3 +1,11 @@
+# Week 7 - Fallout 4 Modular Level Design
+
+### What specific techniques mentioned in the video stood out for you as particularly impressive?
+
+### Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?
+
+### Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? 
+
 # Week 6 - Form, Space, and Order
 
 ### Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
