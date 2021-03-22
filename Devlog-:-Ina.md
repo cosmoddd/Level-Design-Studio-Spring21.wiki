@@ -1,3 +1,19 @@
+## Devlog 7
+
+**What specific techniques mentioned in the video stood out for you as particularly impressive?**
+
+I like how the developers limited the elements of sizes so that the things can be worked  systematically. These techniques are making the players have less confusion and making them feel less tired. If the materials are uneven, the people’s brain took a time to recognize the materials which will cause the players tired. When players playing the game for the first time, the brain starts to understand the system of the game, and this leads the players starting to become assured what they are going to do next. However, when the game is giving new materials all the time, the players will  every time. This might lead the players to lose their interest in the game.
+
+**Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?**
+
+I’m thinking of making a few prefabs of objects and making all of them similar. As I mentioned before, if I make an object uneven without reasons, it might cause the players to get tired. I’m also thinking about making elements that can fix the boring walls interestingly. In the video, the designer used cracks, greebles,mold, etc. I might add this to my basement areas. I’m not sure what I am going to add on the first floor and second floors of the museum though. 
+
+**Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process?**
+
+There are few reasons  why I choose the You are a squirrel as a final. First of all, I’m a beginner in lighting and textures so I thought it would be better for me to try a project that can be proper size. I thought the size of the project is perfect. Secondly, I love the project that includes the modern feeling and nature feeling together. Thirdly, I love the idea of the project and I also personally want to finish the project because I start it.
+Through this project, I want to learn how to make the elements systemically. Also I want to learn how to use textures and lighting. Finally, I also want to learn how I can bring the other elements that are done by others and properly place them in the right location.
+
+
 ## Devlog 6
 
 **Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?**
