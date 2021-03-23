@@ -1,10 +1,13 @@
 # Week 7 - Fallout 4 Modular Level Design
 
 ### What specific techniques mentioned in the video stood out for you as particularly impressive?
+I think just the amount of different tools, art, and assets being created and used for the design of these levels was just very impressive. Having to organize and create all of the different piece variants, making sure they fit and combined properly, etc. seems crazy logistically. 
 
 ### Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?
+I think this workflow sounds very interesting, and I personally very much enjoy and work well with modular kits like they use, since they give you the opportunity to almost try and be more creative through the constraints they provide. Although, unless I'm in a much larger project than those I'm working on now, it seems like quite a huge workflow to try and implement, with a lot of tool creation and iteration behind it. So it's likely quite out of scope for now.
 
 ### Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? 
+I am working on a level from my own capstone project, so hopefully it's obvious at to why I picked it! One of the big priorities for my group and I for our capstone is getting the tutorial level up and running, and making it a suitable intro to our game. I hope to definitely learn about iterating and working on teaching players mechanics through the design of the level itself rather than just text telling you what to do, similar to the goals of the midterm. 
 
 # Week 6 - Form, Space, and Order
 
