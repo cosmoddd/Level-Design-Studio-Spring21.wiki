@@ -12,13 +12,13 @@ Watching: Fallout 4's Modular Level Design
 
 #### 2. Would you see yourself using the 'Bethesda' workflow for your own level design practice?  Why or why not?
 
-Sure! Our workflow was similar to the "Bethesda" workflow. But this video definitely makes it more clear in our minds. Due to the time limitation, we need something that can significantly increase our level design speed. The modular kit is really useful if we're going to create a bunch of level in a short time.
+Sure! Our workflow was similar to the "Bethesda" workflow. But this video definitely makes it more clear in our minds. Due to the time limitation, we need something that can significantly increase our level design speed. The modular kit is really useful if we're going to create a bunch of levels in a short time.
 
 #### 3. Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? 
 
-Our thesis project is a sokoban-based action game. In this game there are tens of types of boxes and enemies, each has different effects. We've already made a very good/productive level editor last semester, which provides snapping, triggers, level-event-driven-logic, and so on. Coincidently, we haven't done much about the level design things after this level editor became stable and powerful. So in the final project, we hope to make full use of our time and this level editor to make levels for our thesis. 
+Our thesis project is a Sokoban-based action game. In this game there are tens of types of boxes and enemies, each has different effects. We've already made a very good/productive level editor last semester, which provides snapping, triggers, level-event-driven-logic, and so on. Coincidently, we haven't done much about the level design things after this level editor became stable and powerful. So in the final project, we hope to make full use of our time and this level editor to make levels for our thesis. 
 
-Even though this project is not an FPS genre, it contains all the important keypoints that a level design practice should have: the concept, the layout, the underlying story, the architecture/cultural stuffs, the key&lock system, the level events, the tutorials.. This is much more efficient to get into use than starting from an empty level design project.
+Even though this project is not an FPS genre, it contains all the important key points that a level design practice should have: the concept, the layout, the underlying story, the architecture/cultural stuffs, the key&lock system, the level events, enemy-placing, difficulty curve, the tutorials... This is much more efficient to get into use than starting from an empty level design project.
 
 # W6 Homework
 
