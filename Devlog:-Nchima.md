@@ -1,7 +1,7 @@
 # Devlog 7: Finals I
 ### What specific techniques mentioned in the video stood out for you as particularly impressive?
-## Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?
-## Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? 
+### Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?
+### Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? 
 
 ***
 
@@ -10,35 +10,35 @@
 
 The examples on determining the height of a room based on propotions did initially pique my interest but ultimately the mathemical inteprepitation of if fell a little dense for me to quickly disgest for implementation in my mid term. 
 
-## Now that you have at least one playtest under your belt, what's your next goal for this mid-term?
+### Now that you have at least one playtest under your belt, what's your next goal for this mid-term?
 
 To re order some of the arrangements of rooms in my level to give them more distinction from one other. This means deviating from the original blueprint of the museum, but will ultimately lead to a better play experience.
 
 ***
 
 # Devlog 5: Midterm II
-## How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
+### How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
 
 I think Udea's approach to architecture; that spaces should to be designed to feel like spaces that could exist, blends well with most of the principles we've covered so face, with the exception of The Witness. I believe every form should have a function (though not necessarily that they should be capable of existing in the "real world" we inhabit), that every space and piece of it should enable a person (in this case a player) to exist in it.
 
-## What do you feel are the biggest challenges for you on this mid-term right now?
+### What do you feel are the biggest challenges for you on this mid-term right now?
 Wrangling my modelling tools and create the spaces that I imagine as I have no 3D modelling or artistic experience.
 
 ***
 
 # Devlog 4: Midterm
-## Which space are you going to be the subject for your midterm? 
+### Which space are you going to be the subject for your midterm? 
 The Freer Museum in Washington DC
 
-## What draws you to that space?
+### What draws you to that space?
 The curves in the hallways and the almost monolithic aesthetic of the architecture, but most importantly, the almost Labrinth of rooms that could solve as a part of the puzzle in the player's quest to navigate space unseen.
 
-## What mechanics will you use?
+### What mechanics will you use?
 Teleport gun
 Enemy detection
 Grappling hook
 
-## This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?
+### This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?
 Path-space relations: To channel players into different feelings (and consequentially actions) as navigate from a closed hidden room (allowing players to be slow down, hide and contemplate action, moving to) long exposed hallways that require quick navigation to avoid detection.
 
 ***
