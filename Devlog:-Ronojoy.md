@@ -49,5 +49,15 @@ One point in the chapter that particularly stood out to me was the notion of the
 
 The next goal for my midterm is giving the player more to do in the space. Currently the space feels directionless for the player and I need to add something to direct the players movements through the level.
 
+**Devlog #7**
+
+
+One of the things that stood out to me the most was their approach to exterior design and how they approached distilling the streets/cityscape of Boston into something both recognizable and navigable but also in the scope of a video game. Their technique of visiting the space and figuring out what streets/signposts in the environment stood out to them and were most useful to navigate and recognize the space was pretty cool!. 
+
+One of the things about their approach to modular level design is that it seems designed specifically for large projects with large teams. I don’t personally see myself making modular kits to make levels outside of the basic prefabs that I already use. It seems like more upfront work for the modularity I don't need for the current scope of my projects.
+
+For my final I decided to keep working on the flatiron office space. This might be my downfall but I’m going to give it a shot. I want to throw myself into the deep end of the pool and learn to do all the parts of the process from start to finish. 
+
+
 
 
