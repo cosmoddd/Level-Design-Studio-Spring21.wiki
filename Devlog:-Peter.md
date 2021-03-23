@@ -90,3 +90,5 @@ _What specific techniques mentioned in the video stood out for you as particular
 _Would you see yourself using the 'Bethesda' workflow for your own level design practice?  Why or why not?_
 
 _Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process?_
+
+For my final, I approached John after being captivated by how visually coherent and stunning his rendition of the mall was. We personally have a history of working together, from GGJ and our final project for intro to game development so I know we'll have great chemistry. John's artistic skills and vision, are something I've always been captivated by, so through this project, I look forward to contributing my own sense of visual direction and see how they merge. Simultaneously, I hope to gain experience in designing a level with a collaborator and learn better ways to organize and construct a level so we can put emphasis on symmetry and cleanleness.   
