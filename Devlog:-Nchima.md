@@ -1,3 +1,10 @@
+#Devlog 7: Finals I
+## What specific techniques mentioned in the video stood out for you as particularly impressive?
+## Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?
+## Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? 
+
+***
+
 # Devlog 6: Midterm III
 ## Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
 
@@ -7,6 +14,7 @@ The examples on determining the height of a room based on propotions did initial
 
 To re order some of the arrangements of rooms in my level to give them more distinction from one other. This means deviating from the original blueprint of the museum, but will ultimately lead to a better play experience.
 
+***
 
 # Devlog 5: Midterm II
 ## How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
@@ -16,6 +24,7 @@ I think Udea's approach to architecture; that spaces should to be designed to fe
 ## What do you feel are the biggest challenges for you on this mid-term right now?
 Wrangling my modelling tools and create the spaces that I imagine as I have no 3D modelling or artistic experience.
 
+***
 
 # Devlog 4: Midterm
 ## Which space are you going to be the subject for your midterm? 
@@ -29,10 +38,10 @@ Teleport gun
 Enemy detection
 Grappling hook
 
-
 ## This week's reading offers a treasure trove of inspiring architectural techniques to facilitate movement through space.  Which examples and techniques presented in the book might you consider using for your midterm project?
 Path-space relations: To channel players into different feelings (and consequentially actions) as navigate from a closed hidden room (allowing players to be slow down, hide and contemplate action, moving to) long exposed hallways that require quick navigation to avoid detection.
 
+***
 
 # Devlog 3: Architecture in Level Design
 
@@ -56,6 +65,7 @@ For my real world interior, I picked a closely populated coffee shop.
 - You make meals for customers walking in and out while you try to eavesdrop
 - Get caught if you draw too much attention to yourself 
 
+***
 
 # Devlog 2: Blockmeshing & Principles of Level Design
 Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
@@ -88,11 +98,7 @@ The theory is that things like caves, doors and other such environmental opening
 
 I think in this case it would be more appropriate to use easily visible landmarks. 
 
-
-
-
 ***
-
 
 # Devlog 1
 
