@@ -1,14 +1,19 @@
 # Devlog 7: Finals I
 ### What specific techniques mentioned in the video stood out for you as particularly impressive?
-### Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?
-### Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? 
+Generally, the ability to treat the world/play-space as discrete pieces that can be put together. Specifically; the breaking of kit pieces into floors, celings, walls and tiles.  
+
+### Would you see yourself using the 'Bethesda' workflow for your own level design practice?  Why or why not?
+I generally already use a similar technique in game development; using Unity's prefab systems to save game objects into self dependable reusable pieces. However, I don't see myself using this to the granular scale entailed in the 'Bethesda' workflow. One reason being the time consuming nature of this technique would, to my eye, scale horribly as teams grow. The second reason being my personal nit-pick in that it inherently leads to very cookie-cutter designs as the level designers opt to just use what is available in the kit, i.e., the system seems unintentionally encourage people to "just put something together" without putting much thought into it.
+
+### Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process?
+I will be opting to leave my mid-term project behind and instead work on an untitled project from my Studio II. I picked this project because it has a unique set of play systems and mechanics that gel together to form what could have the potential to be a good game. However it lacks the levels to create tutorialise mechanics, and create engaging types of play. I'm hoping to learn how to design more elaborate levels, and design play spaces that teach people how to play. 
 
 ***
 
 # Devlog 6: Midterm III
 ### Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
 
-The examples on determining the height of a room based on propotions did initially pique my interest but ultimately the mathemical inteprepitation of if fell a little dense for me to quickly disgest for implementation in my mid term. 
+The examples on determining the height of a room based on proportions did initially pique my interest but ultimately the mathemical inteprepitation of if fell a little dense for me to quickly digest for implementation in my midterm. 
 
 ### Now that you have at least one playtest under your belt, what's your next goal for this mid-term?
 
