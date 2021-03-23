@@ -102,12 +102,12 @@ I think in this case it would be more appropriate to use easily visible landmark
 
 # Devlog 1
 
-## After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in how Wittkover abstracted everything in Alberti's projects?
+### After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkover? Or are you more interested in how Wittkover abstracted everything in Alberti's projects?
 
 I find that both pre and post Wittkover styles have their place, largely dependant on preferences of the designer at hand. That said, I am more interested in Wittkovers abstractionist approach of reducing a structure to its is bare necessity parts and abstracting out the decorativeive elements of a construction.
 
 
-## Can you think of a building where you live near or visited where its appearance is at odds with its purpose? Where the architectural form clashes with its use? Feel free to riff a bit here. The picture would be nice but optional.
+### Can you think of a building where you live near or visited where its appearance is at odds with its purpose? Where the architectural form clashes with its use? Feel free to riff a bit here. The picture would be nice but optional.
 The first building that comes to mind for me is a building in Lusaka, Zambia referred to as "The Coliseum, Block C"
 
 The Coliseum, Block C
