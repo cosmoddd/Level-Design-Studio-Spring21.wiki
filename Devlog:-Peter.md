@@ -82,3 +82,11 @@ Although a small section, I think this introduction of girders and support beams
 _Now that you have at least one playtest under your belt, what's your next goal for this mid-term?_
 
 Following the playtest, I began to realize issues regarding the direction and intent in my design. I realized that throughout the playtest, the scale and building were incentivizing the players to explore, but were exploring to only view the scenic architecture. Noticing this has made me realize certain barriers and restrictions are a necessity in guiding the player to their objectives. Although the intention of the level may be exploration, leaving the level open-ended can be very tricky when it comes to noticing a designer's intention. 
+
+## Devlog 7 - 3/22/2021
+
+_What specific techniques mentioned in the video stood out for you as particularly impressive?_
+
+_Would you see yourself using the 'Bethesda' workflow for your own level design practice?  Why or why not?_
+
+_Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process?_
