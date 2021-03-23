@@ -1,3 +1,21 @@
+# Week 8
+#1: What specific techniques mentioned in the video stood out for you as particularly impressive?
+Most of the talk is not that suprising to me, a 200+ hour Fallout 4 player. However, it's still fascinating to see how the industry is figuring out new ways for cost-saving solutions for level design while also providing designers (and modders!) a much more modular and easy-to-understand approach to create new levels.
+
+#2：Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?
+Yes. Because I'm already doing it. While creating a huge level, reusing previous assets is inevitable. What would happen if you first built all the walls in the level, and then realized that you need windows on almost half of those walls, which is exactly my case in midterm. Punching holes one by one is not only time consuming and would cause a lot of human error. On the other hand, a modular workflow, a prefab would allow designer to quickly lay out the level and adjust details later.
+
+#3：Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process?
+I picked my own level because I like what I do. I want to squeeze more playablity out of it and hope to flesh out a completly usable level asset after the end of this semester, and gain the knowledge on how to make one.
+
+# Week 6 (Don't know why this wasn't updated last week, but I'll just copy & paste the backup I have from my local txt file)
+#1: Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
+
+In fact my layout have already utilized many of the methods mentioned within the article. However, I WAS pretty lost when it comes to windows and room heights since some of the space in my level are pretty high, and I'm also considering adding windows or peekholes in my level in order to let the players see through and get a better grasp of the space they are in.
+
+#2: Now that you have at least one playtest under your belt, what's your next goal for this mid-term?
+I'll finish the enemy mechanism and make adjustment to the second part of the level so that players won't get lost.
+
 # Week 5
 #1: How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
 
