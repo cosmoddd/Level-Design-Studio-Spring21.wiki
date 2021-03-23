@@ -4,13 +4,13 @@
 
 I was amazed seeing just how many 'chunks' the environment is broken down into. Many of the spaces in the games mentioned during the video felt wholly organic to me, as a player going through them. I wouldn't have been able to guess many of these pieces tiled anymore - even if I did have a hunch that many of the 'gaps' were covered by odds and ends (something I find myself doing to hide strange geometry, at times)!
 
-**Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?**
+**2. Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?**
 
 I think Bethesda's workflow works exceptionally well for projects of very large scales. In much of my personal work, I find myself not needing to craft such gigantic spaces, and the spaces I have made up until now have all been fairly unique with set pieces (something that is doable purely because they are small scale projects). For these small scale projects, I think Bethesda's workflow has a lot of overhead for very little reward if most pieces are being used only once or twice in the entirety of the game. On larger projects, or even projects that are small but with many repeated parts, then I would see myself using the concept of kits. 
 
 The thing I found most useful to use in my own process on smaller games was their iterative process. Getting a blockout done quickly as possible, and into a playable state, and not letting artwork be the bottleneck is something I have struggled with in the past. As a design and art student, the visuals cement a lot of the environment for me, and I get a bit too fixated on perfection. 
 
-**Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? **
+**3. Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process?**
 
 I chose to stick with my own project for the final. To me, carrying this through to the end will help cement the process in my mind. I also struggle greatly with environmental storytelling, and making a space feel like it is 'lived in'. I've paired with Beau, and Jude on this final, and they have already helped greatly in fleshing this into not just a series of spaces, but into a world with logic and flow, and meaning in the pieces selected so far. I fall hook line and sinker for fantasy spaces, and with the two of them, we came up with a great concept to meld two architectural styles into the same space to craft a story between the two areas. Rather than rely on potentially colonialist narratives, the collectables are being shifted to something restorative in nature. 
 
