@@ -4,6 +4,8 @@
 
 I was amazed seeing just how many 'chunks' the environment is broken down into. Many of the spaces in the games mentioned during the video felt wholly organic to me, as a player going through them. I wouldn't have been able to guess many of these pieces tiled anymore - even if I did have a hunch that many of the 'gaps' were covered by odds and ends (something I find myself doing to hide strange geometry, at times)!
 
+Particularly, the compartmentalization of different components, and coming down to something more and more granular was very impressive, since it allowed for so much variety with most of the effort frontloaded for the work. 
+
 **2. Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?**
 
 I think Bethesda's workflow works exceptionally well for projects of very large scales. In much of my personal work, I find myself not needing to craft such gigantic spaces, and the spaces I have made up until now have all been fairly unique with set pieces (something that is doable purely because they are small scale projects). For these small scale projects, I think Bethesda's workflow has a lot of overhead for very little reward if most pieces are being used only once or twice in the entirety of the game. On larger projects, or even projects that are small but with many repeated parts, then I would see myself using the concept of kits. 
