@@ -87,8 +87,12 @@ Following the playtest, I began to realize issues regarding the direction and in
 
 _What specific techniques mentioned in the video stood out for you as particularly impressive?_
 
+Personally, I think how Bethesda treated their workflow felt intriguing to me. To make parts and bits which ultimately all work coherently, it's just based on the arrangement of the level designer. To create such a coherent story through just pieces shows how Fallout's art direction is truly an impressive feat. 
+
 _Would you see yourself using the 'Bethesda' workflow for your own level design practice?  Why or why not?_
 
+Bethesda's use of a modular workflow is something that I wish to adapt to my practice. Utilizing modular pieces allows for efficient use in time during development and lessens the workload on visual design. Also, I feel through employing a system of using building blocks, allows for cleanliness that you won't be able to achieve simply by eyeballing certain pieces. By using these prefabs, Bethesda can create marvelous-looking architecture and atmosphere while not straying from their practice. 
+ 
 _Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process?_
 
-For my final, I approached John after being captivated by how visually coherent and stunning his rendition of the mall was. We personally have a history of working together, from GGJ and our final project for intro to game development so I know we'll have great chemistry. John's artistic skills and vision, are something I've always been captivated by, so through this project, I look forward to contributing my own sense of visual direction and see how they merge. Simultaneously, I hope to gain experience in designing a level with a collaborator and learn better ways to organize and construct a level so we can put emphasis on symmetry and cleanleness.   
+For my final, I approached John after being captivated by how visually coherent and stunning his rendition of the mall was. We personally have a history of working together, from GGJ and our final project for intro to game development so I know we'll have great chemistry. John's artistic skills and vision, are something I've always been captivated by, so through this project, I look forward to contributing my own sense of visual direction and see how they merge. Simultaneously, I hope to gain experience in designing a level with a collaborator and learn better ways to organize and construct a level so we can put emphasis on symmetry and cleanliness.   
