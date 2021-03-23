@@ -1,3 +1,17 @@
+# Devlog Week 7? 8?
+
+### What specific techniques mentioned in the video stood out for you as particularly impressive?
+
+The most impressive technique was the idea of block sets of art that are able to be layered so that the level designer is able to set up the level any way they want without restriction from the art or assets. Also allowing for quick redesigns and artistic changes without having to completely create new art. 
+
+### Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?
+
+Yes in the sense of the workflow chart being "reversed" I feel like the level we are working on is pulled together with the brick and layout, the arches, and doorways, and beams are what will make the level shine. Not just the main pulls or hero elements.
+
+### Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? 
+
+I picked to work with Alessia and Jude on the midterm that Alessia blocked out because it had the most to offer in terms of learning for myself. While my mansion level was a baby to me, her level had both interior and exterior points, moving water, a chance to develop two different styles of architecture, the same exploration feel, but on a more linear scope than mine had. I hope to learn literally everything I can about environmental design and lighting, I am newer to the concept of lighting and want to learn tricks and trades to make it easier for me. I know the power lights can have in a scene and would love to become the light master lol.
+
 # Devlog Week 6
 
 ### Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
