@@ -1,3 +1,21 @@
+**DEVLOG 07**
+
+**Q1.** What specific techniques mentioned in the video stood out for you as particularly impressive?
+
+**Ans.** 
+
+**Q2.** Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?
+
+**Ans.** 
+
+**Q3.** Switching gears to your own final, why did you pick the project you're doing? What interests you about it, and what do you hope to learn through the process?
+
+**Ans.**
+
+
+***
+
+
 **DEVLOG 06**
 
 **Q1.** Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
@@ -7,6 +25,8 @@
 **Q2.** Now that you have at least one playtest under your belt, what's your next goal for this mid-term?
 
 **Ans.** My current goal is to make the space feel better to move around. From my playtesting, one of the main response that I got was that people liked the glass materials I had put on multiple walls since that gave it the feeling of an actual art gallery like MoMA and made the place feel the right amount of confusing to navigate. I will also be focusing on adding the Enemies at strategic locations.
+
+
 ***
 
 
