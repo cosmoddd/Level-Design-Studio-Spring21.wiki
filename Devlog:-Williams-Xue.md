@@ -1,3 +1,25 @@
+# W7 Homework
+
+Watching: Fallout 4's Modular Level Design
+
+### Questions:
+
+#### 1. What specific techniques mentioned in the video stood out for you as particularly impressive?
+
+1) the granularity: since we're going to make a box-based action game, the level consists of a lot of boxes. We're gonna use the minimum granularity.
+2) level design 5-pass iteration: this methodology provides a very good working pipeline for us. We'll follow these steps: starting from a level concept (what's the content/experience), sketching a layout, designing gameplay, completing whole logical connections, then finally polishing.
+3) "get real use cases ASAP": this is sort of very useful. During our development, we found that only when we dived into some development use cases can we figure out what we don't have/what we need to implement.
+
+#### 2. Would you see yourself using the 'Bethesda' workflow for your own level design practice?  Why or why not?
+
+Sure! Our workflow was similar to the "Bethesda" workflow. But this video definitely makes it more clear in our minds. Due to the time limitation, we need something that can significantly increase our level design speed. The modular kit is really useful if we're going to create a bunch of level in a short time.
+
+#### 3. Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? 
+
+Our thesis project is a sokoban-based action game. In this game there are tens of types of boxes and enemies, each has different effects. We've already made a very good/productive level editor last semester, which provides snapping, triggers, level-event-driven-logic, and so on. Coincidently, we haven't done much about the level design things after this level editor became stable and powerful. So in the final project, we hope to make full use of our time and this level editor to make levels for our thesis. 
+
+Even though this project is not an FPS genre, it contains all the important keypoints that a level design practice should have: the concept, the layout, the underlying story, the architecture/cultural stuffs, the key&lock system, the level events, the tutorials.. This is much more efficient to get into use than starting from an empty level design project.
+
 # W6 Homework
 
 Reading: Architecture Form, Space, and Order CH.6
