@@ -2,9 +2,22 @@
 
 **What specific techniques mentioned in the video stood out for you as particularly impressive?**
 
+1. Every time they showcase their kit, they start with simple parts of the kit, then they show levels/objects that are made with the kit. I am very impressed with the products they are able to make with the tool by the vast variety and just how polished they look. Especially the industry kit, I would not realize all these machines in game are all made with a kit.
+2. I really like how well the tool is made for the game. How everything is modular, how easy everything is snapped to a grid while they do not look like a grid system in game. How easy it is to change to different variations with the tools. Very impressive on how experienced they are when dealing with making levels like this. So they are able to make a full city with the tool and experience accumulated over their past games.
+
+
 **Would you see yourself using the 'Bethesda' workflow for your own level design practice?  Why or why not?**
 
+1. Have a standard size for doors and windows set very early. So we can reuse set or swap set pieces if we want to later.
+2. I think modeling large set pieces combines them together to create level. Then using debris to cover the connecting area is an ideal workflow for the scale of the final project.
+So I will adapt some of the Bethesda workflow for the final.
+
+
 **Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process?**
+
+Since my midterm is more an action focused game, I want to make a story driven game with light puzzle mechanics for the final. The main mechanic is going to be swapping between 2 different timelines of the same space and the player has the ability to change the timeline as they explore the space. This mechanics opens to a lot of narrative and puzzle potential which will be more than enough for a 10 mins experience. 
+Personally, I just want to know how much we are able to accomplish with a team, 6 weeks and all the experience and knowledge that we learned from the previous game we made. I wish to see a final product close to what I expected and legitimately released game in the market.
+
 
 # Devlog 6
 **Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?**
