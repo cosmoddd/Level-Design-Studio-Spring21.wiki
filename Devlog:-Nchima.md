@@ -6,7 +6,7 @@
 ***
 
 # Devlog 6: Midterm III
-## Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
+### Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?
 
 The examples on determining the height of a room based on propotions did initially pique my interest but ultimately the mathemical inteprepitation of if fell a little dense for me to quickly disgest for implementation in my mid term. 
 
