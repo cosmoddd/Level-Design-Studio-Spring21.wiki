@@ -80,3 +80,10 @@ Now that you have at least one playtest under your belt, what's your next goal f
 
 I’ve got feedback that for now the inside of rooms look too identical. The project looks more like an encounter design instead of a level design? So I’m considering complicating the interior structures of each room, instead of just squares/polygons as they are now. Basically try harder on the visuals of the space rather than put too much effort on game pacing. 
 
+**Week8**
+**What specific techniques mentioned in the video stood out for you as particularly impressive?**
+Since I've actually never studied modular system before, the idea of logically organizing the environment design of a game is impressive to me. I have a background as an immature 2D environment artist. It never occurred to me that the environments can be mathematically scripted and organized in a clever and time-saving way. In this case, environment artist only needs to make concept for a general vibe / core spots, and the rest is left for level designers. clever.
+**Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?**
+I couldn't actually see myself using the AAA workflow for my own level design projects. Since my projects are smaller-scale and more personal, I'd choose to try out more unique and organic way to build up level designs and put tons of my thoughts/narratives in designs of each corner. It might be more time-consuming, but it seems like a more poetic/artistic approach for me.
+**Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? **
+I chose Ina's midterm project 'You are a Squirrel' to work on. It's a four-level design, each with different level functions. It might generate striking storytelling effects just by decorating similar spaces with different art themes. Through this project I hope to learn how to quickly and purposely build up a specific art vibe in a space. 
