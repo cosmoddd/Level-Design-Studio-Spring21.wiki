@@ -62,7 +62,7 @@ In terms of proportion and scale, the reading made me reconsider the general con
 **Now that you have at least one playtest under your belt, what's your next goal for this mid-term?**
 My next goal for the midterm is to refine all the buildings and scale them more appropriately so they fit in the space and feel more organic. I'm also thinking of roughly texturing some of the buildings as well as adding some simple lighting to make the space have the intended feeling/draw.
 
-Devlog 5: 
+# Devlog 7: 
  The overall evolution of the techniques stood out to me the most. Particularly the evolution of the different kits they used and how when they were developing fallout 4 they had a really detail oriented system. The ability to create space on a grid that is relative to the position of another object opens the design space for these kits to relieve some of the sameness you get with similar workflows. Another concept that works beautifully in tandem with the orientation tool is the socket plug functionality of the kits. These essentially allow for the designers to merge spaces more seamlessly that before and without having to change kits for the doorway to make sense.  This also works with the holes in walls to break up the repetitiveness of hallways and rooms. 
 
 I can see myself working with a similar workflow. The kits allow the designer to get a real feel of the space before it is fully built and are modular enough where making interesting architecture is easily achieved. I also see myself working with this kit style tool because of how quickly you can get a level idea from concept to testing. It seems like the iterative cycle is very much built into the core of this level design tool which I think is essential to the level design process.
