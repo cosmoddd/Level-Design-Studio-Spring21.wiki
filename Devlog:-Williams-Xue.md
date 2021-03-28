@@ -6,7 +6,13 @@ Reading: “Texturing Values for Environments” (parts 1 and 2) by Rogelio Olgu
 
 #### 1. Was there a particular revision Corey did that you found relatable or could serve you in your own work?
 
+The average texture value can significantly affect the brightness of the space. And to add some color variant to differentiate stuff (e.g. the backrest chairs are getting lost among the color of the counter.
+
+In our game, the border bricks are too dark (against the black background). We'd like to replace them with some fence models and add some bright colors. The ground is dark yellow grids with a chessboard pattern, which makes the player feel tired after a while. We'd like to add more changes and props on the ground, and also add some narrative meaning to each corner of the ground.
+
 #### 2. Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?
+
+The pacing and the scene models/textures. We're going to make a boss level for our Sokoban action game. The pacing is hard to control because the player is too easy to get into combat. And the pacing is strongly related to the boss' AI behaviors. As for the scene modeling/texturing, we'd like to experimentally add some cultural/religious flavor to this level so we need to model some corresponding architectures and draw some good textures.
 
 # W7 Homework
 
