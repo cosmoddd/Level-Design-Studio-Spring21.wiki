@@ -1,3 +1,13 @@
+# W8 Homework
+
+Reading: “Texturing Values for Environments” (parts 1 and 2) by Rogelio Olguin
+
+### Questions:
+
+#### 1. Was there a particular revision Corey did that you found relatable or could serve you in your own work?
+
+#### 2. Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?
+
 # W7 Homework
 
 Watching: Fallout 4's Modular Level Design
