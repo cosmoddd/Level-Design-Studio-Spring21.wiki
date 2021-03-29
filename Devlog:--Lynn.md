@@ -1,4 +1,5 @@
 Devlog 8 - 3/29 Texturing Values for Environments
+
 **Was there a particular revision Corey did that you found relatable or could serve you in your own work?**
 All the revision Corey did is to aim for a readable environment. It is about the balance between the light and the texture. Together they tell a good story. From my own experience, I think knowing what you are aiming for is the fundamental part. It's better to know the effect aiming for after you finish them and all all the revision on the texture value. It's going to be super time consuming in that case.
 
