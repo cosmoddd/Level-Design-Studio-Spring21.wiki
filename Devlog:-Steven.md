@@ -1,7 +1,7 @@
 ****Devlog 7:****
 Before I read this article, the first thing I would do from my instinct when encountering with brightness problem was adjusting the lighting. However, the writer gives me a really useful suggestion that the average texture value could also affect the brightness of a space. The texture is related to the reflection of the objects, which would create a strong mixed lighting effect. In my game, there would be lots of scenes with different themes, like a snow mountain with iceboxes and white enemies, a green-background jungle with wooden boxes, or barrens with grey stones. It would be a big challenge for us the adjust the textures. We would not only try to not make them too similar in texture value (distinct an icebox from in the snow world, but also set a standard value for each scene to emphasize the diversity.
 
-2. Now that you've settled on your final project, what aspects are you looking forward to most? What is causing you the most concern?
+Q:Now that you've settled on your final project, what aspects are you looking forward to most? What is causing you the most concern?
 Seeing how the module generation would work would be the most exciting part for us. Getting use of the technique from the talk we watched last week, the module design method is so efficient to create tons of levels since our game consists of cubes and boxes. 
 For now, we are a little concerned about the AI design for the level. The way of attacking is in our game is different from traditional RPGs. Players kick the box to deal damage to the enemies or merge Boxed into powerful weapons to kill them. For this feature, the player's action would be quite unpredictable. How to react to players' diverse actions by AI designs would a big challenge for us.
 
