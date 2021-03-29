@@ -11,15 +11,24 @@ I am excited to create more models. I think I am already ready for that. However
 ## Devlog 7 - 3/23: Bethesda
 **What specific techniques mentioned in the video stood out for you as particularly impressive?**
 
+I like how they have modularized the whole process of level design. It really makes it easy for many people to cooperate with each other and understand each other's workflow.
+
 **Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?**
 
+
 **Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? **
+
+I will be working with Hongke to finish his midterm project, simply because we used the same mechanics, and his level seems more finished than mine. I also like his setting of a hospital which I think has a lot potential to be turned into a beautiful and scary scene.
 
 ## Devlog 6 - 3/2: Midterm & Form, Space and Order Ch. 6
 
 **Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?**
 
+To be honest. At this point after the layout has been sketch it become harder to revise the block-outs: changing one tiny ting may cause tweaking a whole bunch of other stuff (which I did painfully). This book a very helpful when considering the overall scale of a constructive building. One thing I changed after reading this book is the proportion of my temple. The scale of the different level of the temple is now tweaked into a beautiful curve. I think this would convey the message more of it is a scenery building and it stands for wealth, belief, and beauty.
+
 **Now that you have at least one playtest under your belt, what's your next goal for this mid-term?**
+I am still working on making the mechanics of the second part of the game -- when player enters the temple. The mechanic I introduced previously will appear again, and they becomes harder to solve and accommodate the other mechanics.
+The architecture is there, and I have tweaked the scale as I mentioned. Since player can always see the temple, I hope I convey the message that this is the final destination players aim for.
 
 
 
