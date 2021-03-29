@@ -1,4 +1,4 @@
-Devlog 8 - 3/29 Texturing Values for Environments
+## Devlog 8 - 3/29 Texturing Values for Environments
 
 **Was there a particular revision Corey did that you found relatable or could serve you in your own work?**
 
@@ -8,21 +8,22 @@ All the revision Corey did is to aim for a readable environment. It is about the
 
 I am excited to create more models. I think I am already ready for that. However, I am concerned about UV maps and texturing and lighting. I know nothing about lighting and shader stuff.
 
-Devlog 7 - 3/23: Bethesda
-What specific techniques mentioned in the video stood out for you as particularly impressive?
+## Devlog 7 - 3/23: Bethesda
+**What specific techniques mentioned in the video stood out for you as particularly impressive?**
 
-Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?
+**Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?**
 
-Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? 
+**Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? **
 
-Devlog 6 - 3/2: Midterm & Form, Space and Order Ch. 6
+## Devlog 6 - 3/2: Midterm & Form, Space and Order Ch. 6
+
 **Did any examples from the book make you consider new ways of thinking about proportion and scale in your mid-term?**
 
 **Now that you have at least one playtest under your belt, what's your next goal for this mid-term?**
 
 
 
-Devlog 5 - 3/2: Midterm!
+## Devlog 5 - 3/2: Midterm!
 **How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)**
 
 The interconnection and explorability of the entire world is very important in a level. Providing landmarks and spaces to review the places you have been or where you want to go is important for this feeling, because when you see or even return to the old location, it can give the player a sense of process and a sense of the past. The aftertaste of the road. It is very important to continuously provide information about the player's position in the world, which makes the player think that he is exploring the entire space.
@@ -33,7 +34,7 @@ This skill is fully reflected in the witness. The whole process of the game lies
 I think I care too much about how the mechanics of the game would possibly interest the player. I pay close attention on how do I make the level procedural in the sense of difficulty, and I have ignored how would the overall environment might shaped players' experience in the first place. Also, I am struggling utilizing the vertical space and movement. 
 
 
-Devlog 4 - 2/23: Form, Space and Order, CH. 5 Circulation
+## Devlog 4 - 2/23: Form, Space and Order, CH. 5 Circulation
 
 **Which space are you going to be the subject for your midterm?**
 I still think the space I found last week (Costal City Hallway) is a potential good game space. 
@@ -58,7 +59,7 @@ I would like to make it into a stealth game:
 •In cutting through a space, the path creates patterns of rest and movement within it.
 
 
-Devlog 3 - 2/15: Claire Hosking GDC - Architecture in Level Design https://www.youtube.com/watch?v=XW7KvppTspc
+## Devlog 3 - 2/15: Claire Hosking GDC - Architecture in Level Design https://www.youtube.com/watch?v=XW7KvppTspc
 
 **Are there any architectural techniques or stylistic approaches used in Bruder Klaus Chapel, or the Hadid's London Aquatic Center, that you might consider applying to your own work?  If not, then what other spaces inspire you?**
 
@@ -79,7 +80,7 @@ A stealth gameplay experience:
 
 
 
-Devlog 2 - 2/9: GDC talk Level Design Workshop: Blockmesh
+## Devlog 2 - 2/9: GDC talk Level Design Workshop: Blockmesh
 
 1. Which tips did you find most useful in the video and how would you see yourself using these tips in your own practice?
 
@@ -92,7 +93,7 @@ Devlog 2 - 2/9: GDC talk Level Design Workshop: Blockmesh
 
 
 
-Devlog 1 - 2/2: Naginsky – Column and Wall
+## Devlog 1 - 2/2: Naginsky – Column and Wall
 1. After seeing the video, do you personally feel more drawn to the more traditional approach of engaging in architecture pre-Wittkower? Or are you more interested in how Wittkover abstracted everything in Alberti's projects?
 
      I have always believed that the architecture of the church represented the highest level of technology, materials and aesthetics at the time. For me, Wittkower's approach is very thought-provoking. He removed the redundant decorative part and paid more attention to the essential role of an architectural element. Later architects followed in the footsteps of Wittkower, streamlined architectural elements, found the core symbolized by it, and stylized it. These cores represent people's essential needs and relationships with architecture. However, I don't think that Wittkower and Alberti's ideas are dualistic. As I said before, I think that the decorative and historic architecture represents the highest level of technology, materials and aesthetics at the time. Today, our materials and technology are advancing, so the aesthetic style has also changed. Wittkower provides very good ideas for contemporary architects. We continue to use these methods today, and will continue to be used in future social and technological changes. I personally appreciate the post-Wittkower construction method more. I think that people and society are constantly changing, so the relationship and needs of people, communities, and architecture are also changing. Therefore, contemporary architecture needs to consider essential factors more.
