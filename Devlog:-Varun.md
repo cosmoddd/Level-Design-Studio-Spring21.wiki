@@ -1,16 +1,30 @@
+**DEVLOG 08**
+
+**Q1.** Was there a particular revision Corey did that you found relatable or could serve you in your own work?
+
+**Ans.** 
+
+**Q2.** Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?
+
+**Ans.** 
+
+
+***
+
+
 **DEVLOG 07**
 
 **Q1.** What specific techniques mentioned in the video stood out for you as particularly impressive?
 
-**Ans.** 
+**Ans.** I think the part where they talk about focusing more on generic pieces than hero pieces was interesting. As an artist, I always thought that hero pieces are what makes the level interesting and fun to explore or look at, since these pieces are what brings heart into the levels as you can see the effort taken by modeling, texturing and lighting artists to make it look beautiful but at the same time, it is actually the repetitive parts of a level which actually brings in a sense of coherence and life into the level, so that when players actually see the hero piece, it stands out to them from rest of parts of the level and so, in a way, these generic pieces actually play an important role in the level in not only bringing familiarity of the space to players but also helping in making the hero pieces stand out more than what they would.
 
 **Q2.** Would you see yourself using the 'Bethesda' workflow for your own level design  practice?  Why or why not?
 
-**Ans.** 
+**Ans.** I think the techniques used by Bethesda are better for bigger teams and big projects. I think their techniques help a lot in time management when designing vast open worlds of their scale.
 
 **Q3.** Switching gears to your own final, why did you pick the project you're doing? What interests you about it, and what do you hope to learn through the process?
 
-**Ans.**
+**Ans.** I will be working along with Will R. on his midterm level which was based on Le Corbusier's museum of unlimited growth. I picked this project because I liked how the light and shadows plays on the structure and how the space gives the illusion of feeling similar yet different with every loop it takes inwards. I hope to learn more about lighting and material textures through the process.
 
 
 ***
