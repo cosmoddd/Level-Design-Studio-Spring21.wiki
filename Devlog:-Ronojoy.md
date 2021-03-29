@@ -59,5 +59,12 @@ One of the things about their approach to modular level design is that it seems 
 For my final I decided to keep working on the flatiron office space. This might be my downfall but I’m going to give it a shot. I want to throw myself into the deep end of the pool and learn to do all the parts of the process from start to finish. 
 
 
+**Devlog #8**
+
+
+	The first pass when he initially brightened all the textures particularly stood out to me. It’s something that I can see serving me in my own work. After reading this I’m sure to definitely be mindful of the brightness of the textures that I make for my own level and how lighting interacts with that. 
+	For my own final, I’m most looking forward to making all the characters that inhabit the office space and writing their lines. I’m worried about texturing the environment the most and have a fair amount of questions on what the best way to go about texturing the walls and such of such a large space is.
+
+
 
 
