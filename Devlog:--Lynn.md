@@ -1,3 +1,10 @@
+Devlog 8 - 3/29 Texturing Values for Environments
+**Was there a particular revision Corey did that you found relatable or could serve you in your own work?**
+All the revision Corey did is to aim for a readable environment. It is about the balance between the light and the texture. Together they tell a good story. From my own experience, I think knowing what you are aiming for is the fundamental part. It's better to know the effect aiming for after you finish them and all all the revision on the texture value. It's going to be super time consuming in that case.
+
+**Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?**
+I am excited to create more models. I think I am already ready for that. However, I am concerned about UV maps and texturing and lighting. I know nothing about lighting and shader stuff.
+
 Devlog 7 - 3/23: Bethesda
 What specific techniques mentioned in the video stood out for you as particularly impressive?
 
