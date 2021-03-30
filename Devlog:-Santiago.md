@@ -69,7 +69,9 @@ I can see myself working with a similar workflow. The kits allow the designer to
 
 # Devlog 8:
 **Was there a particular revision Corey did that you found relatable or could serve you in your own work?**
+
 Maintaining a light and approachable scene is definitely something I'm going to keep in mind as we continue to work on our scene. Another revision that Corey made was adding wall props to break up a wall with repeating textures. We have a lot of wall space and I feel we need some elements to break up these spaces drastically. Also, I think we have to focus more on our hero prop. Right now it draws the eye but with gameplay, it seems to fade since it has no relevance in the mechanics.
 
 **Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?**
-I'm looking forward to lighting the scene and having that tie the whole scene together by creating the particular mood we are going for. Additionally, I'm looking forward to filling up the atrium with debris to really give it the feel of a deteriorating space. The object of most concern for me is making sure the texturing process keeps the spaces cohesive while tieing it to the different models art style as well.
+
+I'm looking forward to lighting the scene and having that tie the whole scene together by creating the particular mood we are going for. Additionally, I'm looking forward to filling up the atrium with debris to really give it the feel of a deteriorating space. The object of most concern for me is making sure the texturing process keeps the spaces cohesive while tieing it to the different models art styles as well.
