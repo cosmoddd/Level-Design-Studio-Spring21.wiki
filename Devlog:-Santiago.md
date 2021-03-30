@@ -68,8 +68,8 @@ My next goal for the midterm is to refine all the buildings and scale them more 
 I can see myself working with a similar workflow. The kits allow the designer to get a real feel of the space before it is fully built and are modular enough were making interesting architecture is easily achieved. I also see myself working with this kit-style tool because of how quickly you can get a level idea from concept to testing. It seems like the iterative cycle is very much built into the core of this level design tool which I think is essential to the level design process.
 
 # Devlog 8:
-Was there a particular revision Corey did that you found relatable or could serve you in your own work?
+**Was there a particular revision Corey did that you found relatable or could serve you in your own work?**
+Maintaining a light and approachable scene is definitely something I'm going to keep in mind as we continue to work on our scene. Another revision that Corey made was adding wall props to break up a wall with repeating textures. We have a lot of wall space and I feel we need some elements to break up these spaces drastically. 
 
-
-Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?
-I'm looking forward to lighting the scene and having that tie the whole scene together by creating the particular mood we are going for. Additionally, I'm looking forward to filling up the atrium with debris to really give it the feel of a deteriorating space. The object of most concern for me is making sure the texturing process keeps the spaces cohesive while tieing it to the models art style as well.
+**Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?**
+I'm looking forward to lighting the scene and having that tie the whole scene together by creating the particular mood we are going for. Additionally, I'm looking forward to filling up the atrium with debris to really give it the feel of a deteriorating space. The object of most concern for me is making sure the texturing process keeps the spaces cohesive while tieing it to the different models art style as well.
