@@ -96,3 +96,12 @@ Bethesda's use of a modular workflow is something that I wish to adapt to my pra
 _Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process?_
 
 For my final, I approached John after being captivated by how visually coherent and stunning his rendition of the mall was. We personally have a history of working together, from GGJ and our final project for intro to game development so I know we'll have great chemistry. John's artistic skills and vision, are something I've always been captivated by, so through this project, I look forward to contributing my own sense of visual direction and see how they merge. Simultaneously, I hope to gain experience in designing a level with a collaborator and learn better ways to organize and construct a level so we can put emphasis on symmetry and cleanliness.   
+
+
+## Devlog 8 - 3/29/2021
+
+_Was there a particular revision Corey did that you found relatable or could serve you in your own work?_
+
+_Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?_
+
+As for the project, I'm thoroughly enjoying planning and creating textures. With textures, I hope to bring more life to the narrative of Palm vista. Similar to texturing techniques found in Thirty Flights of Loving, I want to create realistic-looking brands to be placed in Palm Vista. As for concerns, ironically it would have to be textured. Though I'm excited to dive into it, and fully aware of the aesthetic to achieve, it's technically difficult to do it. But hopefully, further experimentation with the software will allow for John and I to become acclimated to Blender's system. 
