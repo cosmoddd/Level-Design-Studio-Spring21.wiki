@@ -6,9 +6,9 @@ The third pass  on Corey's work was the one that stood out to me most. Specifica
 
 Even in my days of traditional art, I had trouble utilizing a full range of values. Either most of the work was too dark or too light if I were to stick with black or white. The extremes, with some in the middle, are what makes this work pop, and create visual excitement in the scene as it is no longer flat. 
 
-The layout was very much the same, structurally. The visuals of the scene strongly affected how the space felt inside, even when all the walls are the same. I think it felt a lot like considering real interior design, where dark cupboards and dark counters in a kitchen will make it feel smaller than lighter coloured decor. Context also matters, though - sometimes, having a room feel smaller can feel cozier, and bright colours can sometimes feel sterile. And in very small rooms, bright colours might actually make it feel boxy and weirdly small because you see the very edges of the room.There's a lot of writing about color psychology and I think that's a very relevant consideration in any level (both for learned game knowledge, like red being bad, or general color psychology).
+The layout was very much the same, structurally. The visuals of the scene strongly affected how the space felt inside, even when all the walls are the same. I think it felt a lot like considering real interior design, where dark cupboards and dark counters in a kitchen will make it feel smaller than lighter coloured decor. Context also matters, though - sometimes, having a room feel smaller can feel cozier, and bright colours can sometimes feel sterile. And in very small rooms, bright colours might actually make it feel boxy and weirdly small because you see the very edges of the room.There's a lot of writing about color psychology and I think that's a very relevant consideration in any level (both for learned game knowledge, like red being bad, or general color psychology). It might be interesting to see where they conflict, at times!
 
-
+[https://www.researchgate.net/publication/333928432_Effects_of_color_in_interior_design](https://www.researchgate.net/publication/333928432_Effects_of_color_in_interior_design)
 
 **2. Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?**
 
