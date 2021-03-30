@@ -1,10 +1,14 @@
 ***
 ## Week 9 Devlog Final week 2
 ### Was there a particular revision Corey did that you found relatable or could serve you in your own work?
-xxx
+I think Corey's use of light and shadow is very exciting.
+When making scenes or paintings, I summed up a very important experience, which is to use light and shadow to shape the entire picture and scene.
+Use light to emphasize the objects and details you want to express, and then use darkness to wrap the objects and parts. This technique gives the scene a primary and secondary relationship.
+In addition, if there are many illuminated areas in a dark picture, the atmosphere of the scene is very interesting.
 
 ### Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?
-xxx
+In architectural design, the quality of the design can be seen through engineering drawings or floor plans for an experienced architect. But for a person who has never studied architecture, that is, most clients who hire architects, the rendered image of the building is very important. In many cases, the quality of the rendered image determines the success or failure of a project.
+There is a similar situation in game design. The final presentation is a very important part of whether the game attracts players. Therefore, I hope to learn how to build excellent scenes and pictures in the game engine through this final project.
 
 
 
