@@ -1,4 +1,16 @@
 ***
+## Week 9 Devlog Final week 2
+### Was there a particular revision Corey did that you found relatable or could serve you in your own work?
+xxx
+
+### Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?
+xxx
+
+
+
+
+
+***
 ## Week 5 Devlog Midterm
 ### How do you feel about Ueda's approach to architecture in level design, taking into account the other examples we've looked at so far?  (Naughty Dog, Witness, Half Life, Bruder Klaus Chapel, etc)
 I really like two features of Ueda games.
