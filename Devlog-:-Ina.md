@@ -1,3 +1,18 @@
+## Devlog 8
+
+**Was there a particular revision Corey did that you found relatable or could serve you in your own work?**
+
+The Natural feeling of the bedroom is very interesting to me. I can see that he is trying to control the colors and compositions for making the room better. I also can see how he tries to adjust minor things(like posters) for his scenes. When I see the first shot of the bedroom, I’m kind of feeling like the room is from a deserted house which is not working at all. However, he kept adjusting everything until the room was working. He adjusted the elements’ scales, colors, patterns, textures, lights and added more elements to give details. In the final shot of the room, the room looks like a bright natural room that has a story. 
+
+**Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?**
+
+I have two concerns about our project. First of all, my Unity file is kind of very messy and I divided three scenes for my project which is very complicated to fix. I think I will spend more time fixing these problems. 
+
+Also, I’m trying to put more detail inside the game like adding a better story and trying to make the player move another floor without teleporting (I want to make a player walk downstairs) I’m also going to add the door opening with rotating animation included. Currently, there are three scenes inside the Unity file so I’m thinking of cleaning up the file first. While I’m fixing those problems, Yanxi will search for the great assets that we can use in the game. 
+
+Secondly, I have a concern with the textures and light. Currently, there are no lights and the textures are added in my game. I’m kind of worried about the consistency of the textures and colors. I might try my best to make the textures harmonize each other.
+
+
 ## Devlog 7
 
 **What specific techniques mentioned in the video stood out for you as particularly impressive?**
