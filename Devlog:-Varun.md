@@ -2,11 +2,11 @@
 
 **Q1.** Was there a particular revision Corey did that you found relatable or could serve you in your own work?
 
-**Ans.** 
+**Ans.** I liked how Corey kept on making changes to his 3D models through various passes, which was really interesting and is something that I would like to use in my own project because I often don't update / optimize / improve my 3d models and their layouts in the environment until late in the project and then, I realize that I will have to make changes in the lighting and textures accordingly and so it takes up a lot more time than needed.
 
 **Q2.** Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?
 
-**Ans.** 
+**Ans.** I am looking forward the most to stylizing our visuals in the level. Currently, my concern is that importing plant assets and models from Maya to Unity is causing rendering issues so I am looking for solutions to solve it.
 
 
 ***
