@@ -3,7 +3,7 @@
 
 _Was there a particular revision Corey did that you found relatable or could serve you in your own work?_
 
-Looking at the scene in black and white to check the values is a nice trick. The black and white image can be thought of as a kind of "under painting" like in traditional painting techniques and evaluated accordingly. It's nice to know that, behind all the high end technology, this work is still very much based on familiar visual principles about range, balance, contrast, etc.
+Looking at the scene in black and white to check the values is a nice trick. The black and white image can be thought of as a kind of "under painting" and evaluated accordingly. It's nice to know that, behind all the high end tech, this work is still very much based on familiar visual principles about range, balance, contrast, etc.
 
 _Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?_
 
