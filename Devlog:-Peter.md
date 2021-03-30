@@ -102,7 +102,7 @@ For my final, I approached John after being captivated by how visually coherent 
 
 _Was there a particular revision Corey did that you found relatable or could serve you in your own work?_
 
-I think Corey's decision to scrap nighttime lighting completely is something I need to adapt to my work. Often time when working on a piece, I find myself trying to find solutions through continuously adding elements in order to overshadow parts that look bland or awkward. Although it may be successful, I've never opted for the choice to remove it instead.   
+I think Corey's decision to scrap nighttime lighting completely is something I need to adapt to my work. Often time when working on a piece, I find myself trying to find solutions through continuously adding elements in order to overshadow parts that look bland or awkward. Although it may be successful, I've rarely opted for the choice to remove instead. But seeing Corey's success with his second pass utilizing a morning setting, allowed for him to achieve more creative success. Instead of looking to hide or fill, I should look to tuning or deleting the elements for a broader perspective of the project. 
 
 _Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?_
 
