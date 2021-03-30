@@ -1,3 +1,14 @@
+### 03.30
+# Texturing Values for Environments
+
+_Was there a particular revision Corey did that you found relatable or could serve you in your own work?_
+
+Looking at the scene in black and white to check the values is a nice trick. The black and white image can be thought of as a kind of "under painting" like in traditional painting techniques and evaluated accordingly. It's nice to know that, behind all the high end technology, this work is still very much based on familiar visual principles about range, balance, contrast, etc.
+
+_Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?_
+
+I'm excited to experiment with this texturing approach that we've settled on. I think the Matthew Lyons stuff is a good reference point to start from, and we'll just see how far along we get with the tools we have. We of course won't be able to go quite as deep with it as he has, but I think we can do a half decent approximation, or at the very least use this reference material as a jumping off point for our own, unique take. I've tried a similar texturing approach before, in a Studio 1 game last year, but I didn't spend enough time working through the problem and I was never totally happy with the way the art came out for that game, so this is also an opportunity for me to give it another shot and maybe even go back into the previous piece after school and rework it if we have more success this time around. That said, my previous experience with attempting something like this also make it the thing I'm most concerned about. I know how easy it is for this kind of approach to fall flat, especially on a tight deadline like we have here. And it feels even more important as we're going to be leaning on the "success" of this visual style to make the level stand out. It's not a very geometrically complex level and it doesn't have particularly exciting or involved mechanics or gameplay, so the visual appeal is going to be an even bigger factor.
+
 ### 03.22
 # Fallout 4's Modular Level Design: GDC Talk
 
