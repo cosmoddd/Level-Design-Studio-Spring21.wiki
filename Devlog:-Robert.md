@@ -2,7 +2,15 @@
 
 **Was there a particular revision Corey did that you found relatable or could serve you in your own work?**
 
+Honestly, it is a very nice post for an environment artist’s iteration over this space. I do not find a particular revision he made that I plan to serve my work. The main criticism he got is that the textures are too dark. I understand this can be an issue, but from my previous experience the majority of texture I can access online is being tuned to the right brightness. I guess Corey is making and baking his own texture, so the texture he made might end up a bit dark. 
+
+
 **Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?**
+
+I am very much looking forward to applying a lot of things just learned to the new level. Also spending a full month to work on and polish a level is going to be a different experience. Last thing I am excited to know is just how the workflow works for a level like this, I feel like I am going to make a lot of mistakes regarding the workflow.
+The first thing I am worried about is the space. I feel like we are changing some gameplay and texturing the space and giving the space a narrative. Changing the original layout is going to be inevitable. The only question is how much we are allowed to modify the space before it becomes too overwhelming that it starts to interfere with our work relating to textures and models. 
+The next thing I am worried about is the collaboration and communication. Because neither of us has experience on making a 3D level with detail. How to divide the work and not get in each other’s way is going to be a big topic of our discussion.
+
 
 
 # Devlog 7
