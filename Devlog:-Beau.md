@@ -1,3 +1,16 @@
+# Devlog Week 8
+
+### Was there a particular revision Corey did that you found relatable or could serve you in your own work?
+
+The most interesting revision that Corey did to me right now was the first one. Looking at the part one of the blog, and thinking about the Greyscale and lightness of textures is something that up until now I was not always 100% conscious of. I would always find things I think looked good and fit, but I tend to enjoy a darker look and I feel like looking into lightening up the textures that I choose to use would do nothing but help me!
+
+The rest of his revision brought incredible things and I will make sure to note things like "You cant light crap and make it look good" and the importance of making sure your hero prop actually is the hero for you. Art design and layouts have always been a since of anxiety for me, I find I am not naturally gifted at it and lack certain instincts when it comes to choosing good assets. I hope that by looking at levels the way that its broken down in this it will help me improve my personal process in art design.
+
+### Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?
+
+Honestly here the aspects that I am looking forward to the most is working with my team. Both Jude and Alessia are incredibly talented and I feel like I am able to just absorb and learn as much as I can from them as we work on this. I am looking forward to learning about shaders, and maybe particle effects (particle effects are my favorite thing to play around with right now.) I also am exceptionally excited to be working on the level we chose. Alessia gave us an incredible base with many different aspects we can learn from working on. 
+
+What is currently causing me the most concern is two fold. Fold one, time, the level is a beast and I want to devote the time to make it look as good as it is. I hope I am able to time manage better and put in some quality work. The second point of concern is that I feel like I am the weakest member of my team when it comes to art design. I am not at all proficient in Blender or any 3d modelling software, so I am hoping that I can be useful and am trying to do what I can to help them work. I feel as if because of time, now is not the time for me to stall the project and attempt to learn 3d modelling when I could be searching for assets or set dressings or anything else. I just hope that I am able to provide as much to the team as I know both Jude and Alessia will.
 # Devlog Week 7? 8?
 
 ### What specific techniques mentioned in the video stood out for you as particularly impressive?
