@@ -1,3 +1,12 @@
+# Devlog 8: Finals II
+1. Was there a particular revision Corey did that you found relatable or could serve you in your own work?
+At this moment, I find most of the revisions necessary to environmental artists which is a little far from my work. Most of the revisions were focused on framing the renders in the right (literal and figurative) light, which is far from my realtime interaction emphasis. One revision that I particularly found mind-blown and really useful to the extent of using it in my own work is coveting my scene to greyscale to judge the legibility of a scene and the impact of light bouncing around, and keeping the greyscale texture values on or around 50%.
+
+2. Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?
+I'm most looking forward to designing play spaces that facilitate different kinds of player experimentation with the unique mechanics. What is concerning me the most is the amount of 3D modelling that I'll continually have to put into this. I've never 3D modelled before so I'll have to spend a lot of time learning Blender.
+
+
+
 # Devlog 7: Finals I
 ### What specific techniques mentioned in the video stood out for you as particularly impressive?
 Generally, the ability to treat the world/play-space as discrete pieces that can be put together. Specifically; the breaking of kit pieces into floors, celings, walls and tiles.  
