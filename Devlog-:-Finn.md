@@ -1,3 +1,24 @@
+**Devlog 8 : Bedroom Rework and Final 1**
+
+_Was there a particular revision Corey did that you found relatable or could serve you in your own work?_
+
+The obvious is definitely the note on the setting up textures for lighting well, especially as I am using some textures from online for the final. I’ve definitely been in those moments where I’m constantly fiddling with lighting in a scene to try and make things legible, where they answer was far more likely in the environment itself. 
+
+Also the work done to the bed is tremendous. Being a main prop that takes up a lot of screen space, it did both direct a lot of the scene and dilute the overall image. Changing it made room for a much better scene to emerge, and plays much better to the strengths of the scene as a whole. Especially moving it from a near solid block of red to instead a set of sheets that direct the eye off the bed. 
+
+Finally, the move to make the walls not just a different, cooler color, but just generally less noisy rings very strongly to me. Like with the bed, they drew too much attention while failing to offer much. The new walls still have appropriate decals at the top, but focus the eye inwards rather than having the eye trail up the side of the wall.
+
+_Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?_
+
+I’m most looking forward to lighting. It’s my favorite thing to do in really any project, but I usually as very focused on abstract or technological lighting. Getting to light buildings and interiors with only minimal / broken technology and natural lighting is a change of pace that I’m really excited to try out, regardless of how it turns out in the end. 
+
+Equally, placing materials and models has already been a joy, and already done wonders to solidify some of the work I was trying to do initially. Getting to add details in and see the entire level pop has been really satisfying, especially when I was a little bummed on the end result of the midterm. That now feels like prep-work, and now I’m really digging deep and unearthing the good work and planning I already did.
+
+The main things I’m concerned for are two-fold. One, we have a semi-high quality set of textures but largely blocky props. So far the two have worked together in my section of the level, but that might change drastically once we enter the mall. I think my whole team is going to have to do a lot to coordinate on our style and implementation to make them mesh well together. To be honest, in the right framing the blockiness of the models could be seen as some sort of decay that contrasts them against the harsher, more lived in exterior. That's one way to make even an incongruous implementation work, we just have to mean it. 
+
+That being said, it goes along with my real concern which is just working in a three man team on the same level. It’s large (as ever I seem only capable of making things that are just quite large), and I’m very glad to have Santiago and Andrew working with me. But working on our sections of the level individually and them gluing them together is going to be an inherently painful process, especially when it comes to lining up brushes in the correct order and the like. And also as with the above, we may end up with different approaches to how we implement our props and materials, and we’ll definitely need to have ongoing discussions to fine-tune the artistic direction. I imagine it will start more incoherent and move towards coherency, and I’m personally fine with that so long as we maintain a constant conversation and push towards that coherency. 
+
+
 **Devlog 7 : Fallout 4 and Beginning the Final**
 
 _What specific techniques mentioned in the video stood out for you as particularly impressive?_
