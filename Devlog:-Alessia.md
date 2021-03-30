@@ -1,3 +1,19 @@
+# Week 9 Devlog #
+
+**1. Was there a particular revision Corey did that you found relatable or could serve you in your own work?**
+
+The third pass  on Corey's work was the one that stood out to me most. Specifically, the element that stood out most was the bed, and the sheets that were changed. He mentioned in the article that _"I would get feedback and no matter how much I changed, you can’t make a piece of crap look good. The previous blankets were awful for a variety of reasons. The folds made no sense, the scale was off, the textures were atrocious, and there was no color cohesion or layering between what a bed is composed of."_ And while I agree, I think even the pop of colour on the new sheets stood out as highly effective. The bright white and stripped print stood out from the dark room much more than the maroon. Even the small changes make a huge difference in the work. 
+
+Even in my days of traditional art, I had trouble utilizing a full range of values. Either most of the work was too dark or too light if I were to stick with black or white. The extremes, with some in the middle, are what makes this work pop, and create visual excitement in the scene as it is no longer flat. 
+
+**2. Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?**
+
+The thing that is causing me the most concern is first that the modelling of our few unique props will take a while (the building, our objective contraption, and the waterfall bridge around the sand). I think spending too much time on these will hinder us making progress on the level as a whole. 
+
+I am also worried about set dressing, first for lack of time, and second, for my lack of skill in that regard. I've relieved both Beau and Jude have a plethora of ideas we could use to fill certain spaces. Some of the spaces had been harder to brainstorm for, even for our asset list. 
+
+I'm excited to add in that last bit of gameplay to our level though! And the tiny bit of lighting we have added makes a world of difference from the flat blockout - I'm excited to see just how much more adding light adds depth to the scene. Additionally, despite my concerns about the building taking time, even as our hero prop, that is for the interior of the structure. I think the exterior of the structure will be done in a much more timely manner, allowing for playtesting of the outside of the level much faster. 
+
 # Week 8 Devlog (Week 7 was the midterm, so I've skipped that number!)
 
 **1. What specific techniques mentioned in the video stood out for you as particularly impressive?**
