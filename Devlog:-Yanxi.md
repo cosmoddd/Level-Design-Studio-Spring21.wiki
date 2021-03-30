@@ -93,3 +93,14 @@ I couldn't actually see myself using the AAA workflow for my own level design pr
 **Switching gears to your own final, why did you pick the project you're doing?  What interests you about it, and what do you hope to learn through the process? **
 
 I chose Ina's midterm project 'You are a Squirrel' to work on. It's a four-level design, each with different level functions. It might generate striking storytelling effects just by decorating similar spaces with different art themes. Through this project I hope to learn how to quickly and purposely build up a specific art vibe in a space. 
+
+**Week 9**
+
+Was there a particular revision Corey did that you found relatable or could serve you in your own work?
+
+I find the change to ‘3rd Pass’ inspiring. The room visual effect becomes more consistent and clean. The visual center is naturally guided to the window in the middle, cooperatively by the highlight of the light source comes from the window, weakening of the lamp light at the corner of the scene, and from what I think  the most impressive change - the bed sheet color. It didn’t come to me that when the light sources fail to lead players’ attention direction, the issue might instead be the color combination, which also serves as a tool for guiding focus of sights. 
+
+Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?
+
+I’m most looking forward to dealing with lighting and texturing to set the intended moods. Since our projects contain a large amount of art pieces and we decided to make them the visual focus of the game, I’m concerned if we can successfully embed any consistent storytelling through the design of these assets. 
+
