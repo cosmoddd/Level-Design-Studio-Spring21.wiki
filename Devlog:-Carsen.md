@@ -1,3 +1,10 @@
+# Week 8 - Texturing Values For Environments
+
+### Was there a particular revision Corey did that you found relatable or could serve you in your own work?
+
+### Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?
+As someone most interested in the level design aspects, I'm looking forward mainly to being able to iterate on the level itself and make it better and better with playtesting. I also am excited as the visuals and models slowly come together, as it's always satisfying to see a space come to life after just being a bunch of boxes for so long. I'm a little concerned about lighting with the special shader we are using, and I'm thinking if worst comes to worst I will need to give things an alternate texture in order to get some proper lighting in the level.
+
 # Week 7 - Fallout 4 Modular Level Design
 
 ### What specific techniques mentioned in the video stood out for you as particularly impressive?
