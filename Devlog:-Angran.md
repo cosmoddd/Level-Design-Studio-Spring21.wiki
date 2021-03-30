@@ -1,8 +1,10 @@
 # Week 9
 #1: Was there a particular revision Corey did that you found relatable or could serve you in your own work?
+
 I think the change Corey applied between the 2nd and 3rd pass is pretty smart. The second pass, while the general lighting feels right (warm and soft), that desk lamp feels way too sharp and just simply uncomfortable. I believe my level might make the same mistake where I put both cold light and warm light. Uniformity of a environment matters.
 
 #2: Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?
+
 I'm looking forward to create a level with...well, simply aesthetically pleasing, with some of my own texture and models, which brings to my concern, whether I can control the scope of this project and find/create assets that meets my goal.
 
 # Week 8
