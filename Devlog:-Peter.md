@@ -102,6 +102,8 @@ For my final, I approached John after being captivated by how visually coherent 
 
 _Was there a particular revision Corey did that you found relatable or could serve you in your own work?_
 
+I think Corey's decision to scrap nighttime lighting completely is something I need to adapt to my work. Often time when working on a piece, I find myself trying to find solutions through continuously adding elements in order to overshadow parts that look bland or awkward. Although it may be successful, I've never opted for the choice to remove it instead.   
+
 _Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?_
 
-As for the project, I'm thoroughly enjoying planning and creating textures. With textures, I hope to bring more life to the narrative of Palm vista. Similar to texturing techniques found in Thirty Flights of Loving, I want to create realistic-looking brands to be placed in Palm Vista. As for concerns, ironically it would have to be textured. Though I'm excited to dive into it, and fully aware of the aesthetic to achieve, it's technically difficult to do it. But hopefully, further experimentation with the software will allow for John and I to become acclimated to Blender's system. 
+As for the project, I'm thoroughly enjoying planning and creating textures. With textures, I hope to bring more life to the narrative of Palm vista. Similar to texturing techniques found in Thirty Flights of Loving, I want to create realistic-looking brands to be placed in Palm Vista. As for concerns, ironically it would have to be textured. Though I'm excited to dive into it, and fully aware of the aesthetic to achieve, it's technically difficult to do it. But hopefully, further experimentation with the software will allow for John and me to become acclimated to Blender's system. 
