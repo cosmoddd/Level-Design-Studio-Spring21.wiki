@@ -1,3 +1,11 @@
+# Devlog Week 9
+
+I think one of Corey's best (and most helpful) revisions was ultimately based in the mood of the entire scene. It seemed that letting go of a commitment to the night setting was the first step that led to a larger breakthrough. I felt the daylight that they rendered allowed for more a more nuanced scene without straying from its original thesis. I think every designer has struggled with letting go of an idea or influence because of one's deep emotional attachment, but often times it comes back to the notion of a "timesink". I appreciated how Corey candidly addressed this in their blog post, pretty clearly stating that they did have to pour in a lot of hours to make up for lost time. However, they worked within their own constraints and managed to create a scene that they were proud of.
+
+I am very excited to balance out lighting, materials, and textures with shaders towards building a cohesive atmosphere. I also generally enjoy experimenting with shaders for the sheer possibility that they allow for; one variable can easily shift the mood of an entire level.
+
+In all honesty, I don't feel I have a whole lot of concerns. Beau and Alessia are incredible, talented teammates and I'm confident we all have a balanced array of skills to support each other. I do want to stay mindful of my role within the project, ensuring that I can contribute as much as I possibly can.
+
 # Devlog Week 8
 I have not really worked on many modular level design systems before, save for few tile maps for personal projects, so it was fascinating to expand upon my own understanding of modularity into 3D space, while also learning about some techniques that I could also apply to 2D games. All in all, I think the most important part of the talk was that it was conceptually centered in a humanist approach to designing spaces (despite the clear intent to sing praises of Bethesda's evolving workflow across pipelines.) Because level kits can allow for an earlier playable prototype, they ultimately result in a more empathetic product. While this might seem at odds with the notion of "generic" set pieces, the talk demonstrated how level kits can be designed to create organic and believable spaces that can reach play testers sooner in the design process. And because of the inherent flexibility, changes can be more easily made alongside player responses.
 
