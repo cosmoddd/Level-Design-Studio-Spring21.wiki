@@ -1,1 +1,2 @@
+## [TEXTURING AND UV IN BLENDER] (https://github.com/cosmoddd/Level-Design-Studio-Spring21/wiki/TEXTURING-AND-UV-IN-BLENDER)
 ## [MIDTERM](https://github.com/cosmoddd/Level-Design-Studio-Spring21/wiki/Midterm-Rubric)
