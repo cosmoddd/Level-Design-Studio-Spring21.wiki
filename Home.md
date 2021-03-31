@@ -1,6 +1,6 @@
 **CHECK YOUR NYU GMAIL ACCOUNT FOR A COLLABORATION INVITE.**
 
-## FINAL INFO (coming)
+## [FINAL INFO](https://github.com/cosmoddd/Level-Design-Studio-Spring21/wiki/FINAL)
 
 ## [MIDTERM INFO](https://github.com/cosmoddd/Level-Design-Studio-Spring21/wiki/Midterm-Rubric)
 
