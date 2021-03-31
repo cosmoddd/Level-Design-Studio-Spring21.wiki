@@ -16,3 +16,7 @@
 ![](https://i.imgur.com/0FetaAY.jpg)
 ### 9. Now you are ready to edit the UV maps.  
 ![](https://i.imgur.com/WDlbtNv.jpg)
+
+## But what if I don't have UV maps?
+In Blender's Edit mode, select the faces you want and click UV -> Unwrap or Smart UV Project
+![uv map ez](https://i.imgur.com/yhkcLbe.png)
