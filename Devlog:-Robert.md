@@ -1,3 +1,10 @@
+# Devlog 9
+
+**When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.**
+
+**Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?**
+
+
 # Devlog 8
 
 **Was there a particular revision Corey did that you found relatable or could serve you in your own work?**
