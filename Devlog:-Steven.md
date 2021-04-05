@@ -1,4 +1,4 @@
-****Devlog 7:****
+****Devlog 8:****
 Before I read this article, the first thing I would do from my instinct when encountering with brightness problem was adjusting the lighting. However, the writer gives me a really useful suggestion that the average texture value could also affect the brightness of a space. The texture is related to the reflection of the objects, which would create a strong mixed lighting effect. In my game, there would be lots of scenes with different themes, like a snow mountain with iceboxes and white enemies, a green-background jungle with wooden boxes, or barrens with grey stones. It would be a big challenge for us the adjust the textures. We would not only try to not make them too similar in texture value (distinct an icebox from in the snow world, but also set a standard value for each scene to emphasize the diversity.
 
 Q:Now that you've settled on your final project, what aspects are you looking forward to most? What is causing you the most concern?
