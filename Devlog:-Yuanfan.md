@@ -1,7 +1,12 @@
 ***
 ## Week 10 Devlog Final
 ### When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.
-xx
+All media influence each other, and I think the use of light I like appears in various media. For example, in the game control, I particularly like the concrete wall in the game, and the combination of concrete and different elements, such as the combination of concrete and plants. Especially the use of light by control, such as the light from the roof in the lobby. I think this light is full of mystery and beauty, and it perfectly combines light and architecture.
+https://user-images.githubusercontent.com/56196639/113727853-1adb5580-9728-11eb-8bee-350146625db0.jpg
+These elements have already appeared in other media, such as the Church of Light, the Church of Water, and the Church of Wind by my favorite architect Tadao Ando. In these buildings,Tadao Ando combines concrete with different natural elements.
+In the Church of Light, Tadao Ando used concrete to create a cross of light. This use of structure and natural elements is something I very much hope to express in game design.
+https://user-images.githubusercontent.com/56196639/113727846-19119200-9728-11eb-94a2-875e2eed1c00.jpg
+
 
 ### Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?
 xx
