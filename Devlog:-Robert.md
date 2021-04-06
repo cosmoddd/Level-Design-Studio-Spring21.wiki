@@ -3,9 +3,11 @@
 **When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.**
 
 I am looking at a lot of tomb raider levels for lighting references. Because our level mainly consists of ruins underground like a lot of tombs in tomb raiders. It mainly is going to be a very dim global light that very gently lit everything in the scene. A part of the level will have directional light from holes in the ceiling. Then other light emitted from torches, flashlights or magical items in the level.
-
+![](https://ibb.co/Jz49YD6)
 
 **Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?**
+
+The progress feels very slow, because we are modifying the space to fit it into the new standard. Jason is making textures that will be the standard wall texture for the level. There are a lot of things in the scene that need to be textured. A lot of props that need to be added. We have around a month left to finish it. I just have to put more time into the project.
 
 
 # Devlog 8
