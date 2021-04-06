@@ -1,3 +1,33 @@
+# Devlog Week 10
+When I approach lighting, I find myself inspired by different kinds of media depending on the mood/aesthetic I want to convey. However, I have styles gravitate towards, as well as a deep interest in the stylization that low- fidelity aesthetics allow for. In other words, games, paintings, and animation clips often inform my work more often than photographs and film.
+
+There are three kinds of styles I look to when rendering aesthetics in my games: collage, dithering, and cel shading. Due to their specific histories in art as well as their dissonant dimensionalities, different kinds of media tend to lend well to some rather than others. And in opportunities where two or more of these styles overlap in a project, I try to embrace my instincts to create a scene that can expresses unique abstract forms yet remains convincing (hopefully).
+
+The below works were not direct inspirations of the scenes I rendered, but provide some context for my visual influences.
+
+![alt text](https://www.google.com/url?sa=i&url=https%3A%2F%2Fobradinn.com%2F&psig=AOvVaw0vFzZsiIIiqJGX86L5tqX6&ust=1617835294846000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMCTyaLY6u8CFQAAAAAdAAAAABAD)
+
+Return of the Obra Dinn, video game, example of dithering inspiration
+
+compared to my work: India Pale
+![alt text](https://ibb.co/yPkMVbR)
+
+
+![alt text](https://i.pinimg.com/564x/91/26/b1/9126b1eb1ebb8cbcbe82fd90cf8f528c.jpg)
+Tea Trees Lake Ainsworth by Rachel Newling, Linocut, example of collage inspiration
+
+compared to my work, The Raven Queen
+https://images.squarespace-cdn.com/content/v1/5fd7c58370a00114ded7384a/1607982444244-4TYBX1ZXINIC67F8J927/ke17ZwdGBToddI8pDm48kL3VKmwKI3leYB51VJjLFB8UqsxRUqqbr1mOJYKfIPR7LoDQ9mXPOjoJoqy81S2I8N_N4V1vUb5AoIIIbLZhVYxCRW4BPu10St3TBAUQYVKcQ643Xlia2-fGNGmT0Ni4GzSBWYegu4Na6KP29i9RHf4IJOBaNFWew0RIOS0ELFXu/walk+into+the+forest.png?format=750w
+
+
+![alt text](https://www.instagram.com/p/BYHPaM1Dl5p/)
+Larsson McSwain, Illustration, example of Collage and Cel Shading inspiration
+
+compared to my work, Ponch: Cyberspace Investigator
+![alt text](https://images.squarespace-cdn.com/content/v1/5fd7c58370a00114ded7384a/1607980886578-6BPSOUBY5OUUX9P1QGRQ/ke17ZwdGBToddI8pDm48kEs1HKeKxdPy-zlbfVTwLG4UqsxRUqqbr1mOJYKfIPR7LoDQ9mXPOjoJoqy81S2I8N_N4V1vUb5AoIIIbLZhVYxCRW4BPu10St3TBAUQYVKcO1gcBmfjD49IgPT8qnd-FUNKDOL3raDSZMtwEyPxnptiRuDTtgk5AlABhpuwp1e_/LowerTank_Home.png?format=1500w)
+
+
+
 # Devlog Week 9
 
 I think one of Corey's best (and most helpful) revisions was ultimately based in the mood of the entire scene. It seemed that letting go of a commitment to the night setting was the first step that led to a larger breakthrough. I felt the daylight that they rendered allowed for more a more nuanced scene without straying from its original thesis. I think every designer has struggled with letting go of an idea or influence because of one's deep emotional attachment, but often times it comes back to the notion of a "timesink". I appreciated how Corey candidly addressed this in their blog post, pretty clearly stating that they did have to pour in a lot of hours to make up for lost time. However, they worked within their own constraints and managed to create a scene that they were proud of.
