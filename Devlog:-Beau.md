@@ -1,3 +1,19 @@
+# Devlog Week 10
+
+### When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.
+
+When I think about lighting a scene, the majority of the inspiration I draw from is either other games, or movies. Mostly I consider what shadows I want and work backwards. I recently just finished The Witness and loved the use of shadows for puzzle solving in the autumn leaves section. 
+![](https://cdn.gamer-network.net/2016/usgamer/p6_46.jpg)
+
+Another game that stood out to me was the Fallen Order game. The use of light on the sabers as well as the environment was incredible.
+![](https://s3.amazonaws.com/prod-media.gameinformer.com/styles/full/s3/2019/06/21/de20c4f7/jfo-reveal-screen-bracca-shipbreakingyard-16x9.jpg.adapt_.crop16x9.818p.jpg)
+
+As far as movies go, as funny as it is looking at the two versions of the Justice league is an interesting study of lighting to create mood and feeling. I found a picture that represents the changes, however the darker feel with the blue lighting of the Snyder cut gives the same scene a more intense feel.
+![](https://img.buzzfeed.com/buzzfeed-static/static/2021-03/19/4/asset/507aca16de1d/sub-buzz-2730-1616127214-1.jpg)
+
+Another movie, my favorite, that uses light to show the devolving exterior of the Nazi regime was Jojo Rabbit. The first picture is from the beginning when the main character is a Nazi youth, and the second is from when the perfect exterior has fallen.
+![](https://filmschoolrejects.com/wp-content/uploads/2019/09/Jojo-Rabbit-Jump-1280x720.jpg)![](https://nofilmschool.com/sites/default/files/styles/article_wide/public/jojo5.jpg?itok=kAMU_a9P)
+
 # Devlog Week 8
 
 ### Was there a particular revision Corey did that you found relatable or could serve you in your own work?
