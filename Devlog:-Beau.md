@@ -14,6 +14,10 @@ As far as movies go, as funny as it is looking at the two versions of the Justic
 Another movie, my favorite, that uses light to show the devolving exterior of the Nazi regime was Jojo Rabbit. The first picture is from the beginning when the main character is a Nazi youth, and the second is from when the perfect exterior has fallen.
 ![](https://filmschoolrejects.com/wp-content/uploads/2019/09/Jojo-Rabbit-Jump-1280x720.jpg)![](https://nofilmschool.com/sites/default/files/styles/article_wide/public/jojo5.jpg?itok=kAMU_a9P)
 
+###  how's it been going?  Any unforeseen challenges or smooth sailing or what?
+
+I think we are making good progress. Alessia and Jude are still incredible and I am doing better at feeling like I can contribute, I'm excited to keep working and move into things like particles and shadows and even more lights. I feel like I am learning a lot.
+
 # Devlog Week 8
 
 ### Was there a particular revision Corey did that you found relatable or could serve you in your own work?
