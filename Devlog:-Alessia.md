@@ -1,3 +1,33 @@
+# Week 10 Devlog # 
+
+**When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?**
+
+Most of the media I look to for inspiration lands in the games, film, and paintings categories. 
+Games are always a large aesthetic driver, and the most obvious influence I look towards is in the stylistic choices of games by Supergiant. 
+
+|![](https://i.pinimg.com/originals/9e/e3/8a/9ee38a13c2f6dbbeb20d1995365e6d82.jpg)|![](https://scientificgamer.com/blog/wp-content/uploads/2014/05/transistor_snapshots.jpg)|![](https://i.ytimg.com/vi/lRk5avJlKes/maxresdefault.jpg)|
+|---|---|---|
+
+I gravitate a lot to works that use volumetric style (or fake volumetric style) lighting, because it adds a sense of depths, solidity, and often warmth to a space. To me, the lighting is very often about the mood, almost more than the functionality. 
+
+Film wise, my  tastes have always leaned into the science fiction and fantasy worlds. I'm often drawn to my favorite works here too, time and time again. 
+|![](https://static.wikia.nocookie.net/starwars/images/7/71/Lukevaderesb.png/revision/latest?cb=20201017142105)|![](https://specials-images.forbesimg.com/imageserve/5dfe2fbd25ab5d0007cefda8/960x0.jpg?fit=scale)|
+|---|---|
+![](https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/star-wars-the-rise-of-skywalker-dagger-of-mortis-1571762442.png)
+
+|![](https://atolkienistperspective.files.wordpress.com/2015/02/hobbits-hiding-from-nazgul.jpg)|![](https://www.nyfa.edu/student-resources/wp-content/uploads/2015/04/16773_the_lord_of_the_rings.jpg)|
+|---|---|
+
+High contrast, with an emphasis on the surreal, and ephemeral emotions, these works also have nostalgia attached to it. Many of these are references for a pastiche, in an attempt to capture these fleeting, yet impactful emotional highlights. Oftentimes, the storyboards also serve as references, with their initial blocked in lighting, and the descriptive notes about noteworthy elements in each composition. 
+
+In the realm of paintings, my influence is mostly from the Rococo genre of theatrical, ornamental style paintings. The Swing comes to mind as being particularly influential, with it's bright lighting, whimsical nature, and bold, yet soft and gentle colour choices. 
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Joean_Honor%C3%A9_Fragonard_-_The_Swing.jpg/800px-Joean_Honor%C3%A9_Fragonard_-_The_Swing.jpg)
+
+**Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?**
+
+
+
 # Week 9 Devlog #
 
 **1. Was there a particular revision Corey did that you found relatable or could serve you in your own work?**
