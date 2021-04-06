@@ -26,7 +26,10 @@ In the realm of paintings, my influence is mostly from the Rococo genre of theat
 
 **Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?**
 
+I have had some issues in moving things from CSG into proper models, but most of that ended up just being more of a hurdle in time consumption. 
+Additionally, while there is some difficulty in having the team all work in one scene, this has worked decently smoothly on account of us all have different schedules for getting work done. It only makes it difficult in catching up with one another's work outside of class times. 
 
+Otherwise, the final has been smooth sailing for our team! This project was an ambitious endeavour, but we are making slow and steady progress towards the finish line. We've started more with out key objects/spaces, and then will continue to work our way into the rest of the level. 
 
 # Week 9 Devlog #
 
