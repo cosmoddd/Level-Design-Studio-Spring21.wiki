@@ -10,6 +10,7 @@ The below works were not direct inspirations of the scenes I rendered, but provi
 Return of the Obra Dinn, video game, example of dithering inspiration
 
 compared to my work: India Pale
+
 ![alt text](https://ibb.co/yPkMVbR)
 
 
@@ -18,10 +19,12 @@ compared to my work: India Pale
 Tea Trees Lake Ainsworth by Rachel Newling, Linocut, example of collage inspiration
 
 compared to my work, The Raven Queen
-https://images.squarespace-cdn.com/content/v1/5fd7c58370a00114ded7384a/1607982444244-4TYBX1ZXINIC67F8J927/ke17ZwdGBToddI8pDm48kL3VKmwKI3leYB51VJjLFB8UqsxRUqqbr1mOJYKfIPR7LoDQ9mXPOjoJoqy81S2I8N_N4V1vUb5AoIIIbLZhVYxCRW4BPu10St3TBAUQYVKcQ643Xlia2-fGNGmT0Ni4GzSBWYegu4Na6KP29i9RHf4IJOBaNFWew0RIOS0ELFXu/walk+into+the+forest.png?format=750w
+
+![alt text](https://images.squarespace-cdn.com/content/v1/5fd7c58370a00114ded7384a/1607982444244-4TYBX1ZXINIC67F8J927/ke17ZwdGBToddI8pDm48kL3VKmwKI3leYB51VJjLFB8UqsxRUqqbr1mOJYKfIPR7LoDQ9mXPOjoJoqy81S2I8N_N4V1vUb5AoIIIbLZhVYxCRW4BPu10St3TBAUQYVKcQ643Xlia2-fGNGmT0Ni4GzSBWYegu4Na6KP29i9RHf4IJOBaNFWew0RIOS0ELFXu/walk+into+the+forest.png?format=750w)
 
 
 ![alt text](https://www.instagram.com/p/BYHPaM1Dl5p/)
+
 Larsson McSwain, Illustration, example of Collage and Cel Shading inspiration
 
 compared to my work, Ponch: Cyberspace Investigator
