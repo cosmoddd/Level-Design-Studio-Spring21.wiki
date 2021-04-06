@@ -80,7 +80,7 @@ Now that you have at least one playtest under your belt, what's your next goal f
 
 I’ve got feedback that for now the inside of rooms look too identical. The project looks more like an encounter design instead of a level design? So I’m considering complicating the interior structures of each room, instead of just squares/polygons as they are now. Basically try harder on the visuals of the space rather than put too much effort on game pacing. 
 
-**Week8**
+**Week7**
 
 **What specific techniques mentioned in the video stood out for you as particularly impressive?**
 
@@ -94,7 +94,7 @@ I couldn't actually see myself using the AAA workflow for my own level design pr
 
 I chose Ina's midterm project 'You are a Squirrel' to work on. It's a four-level design, each with different level functions. It might generate striking storytelling effects just by decorating similar spaces with different art themes. Through this project I hope to learn how to quickly and purposely build up a specific art vibe in a space. 
 
-**Week 9**
+**Week 8**
 
 Was there a particular revision Corey did that you found relatable or could serve you in your own work?
 
@@ -104,3 +104,13 @@ Now that you've settled on your final project, what aspects are you looking forw
 
 I’m most looking forward to dealing with lighting and texturing to set the intended moods. Since our projects contain a large amount of art pieces and we decided to make them the visual focus of the game, I’m concerned if we can successfully embed any consistent storytelling through the design of these assets. 
 
+**Week 9**
+
+When you think about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.
+
+I feel like movies/Paintings/Photographs, these post-processed artworks might be better as lighting inspiration, since lightings in these media are one important artistic expression, which has been purposely designed to fulfil certain aesthetic or narrative purposes. In this sense, game lightings are more similar to these media lightings than natural lighting.
+![](https://i.pinimg.com/564x/76/95/96/76959618edc95cbf88941bcdd7ecf345.jpg)
+
+Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?
+
+We were having a little difficulty regarding the labor division. Currently we plan to both work on the same thing at the same time (eg. 1st floor lighting setting), then compare our results, and either take pros from both sides to make a finalized version, or just take whichever works better. I’m not personally sure if this is an effective workflow for level design co-working. We are gonna give it a try and see how it goes.
