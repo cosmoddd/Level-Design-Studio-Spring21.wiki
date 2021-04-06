@@ -1,3 +1,16 @@
+## Devlog 9
+
+**When you think about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.**
+
+https://docs.google.com/presentation/d/1vRqNtgGWaowOQAu7hvyJb-Q12HpRp2qNmMqTbD_DxHs/edit#slide=id.gcca13def23_0_0
+
+I personally want to make a lighting like Ghibli style or the photo of the museum(Unity Assets) that I uploaded on the presentation. Yanxi and I are thinking of trying both of them and seeing which one is working. We are currently trying out many styles! 
+
+**Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?**
+
+I spend lots of time studying Quixel Mixer, Substance painter and Substance Alchemist.(I didn’t use Substance Painter yet but I tried another two.) I made four walls and a floor. I also studied lighting but I spent more time checking the 3d modeling and bringing it to Unity. Yanxi is working on the lighting and we are thinking of combining textures, lights and 3d modeling together soon. We had some issues with Unity so we couldn’t combine the file yet. 
+
+
 ## Devlog 8
 
 **Was there a particular revision Corey did that you found relatable or could serve you in your own work?**
