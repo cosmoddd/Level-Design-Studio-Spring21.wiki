@@ -5,9 +5,11 @@ There are three kinds of styles I look to when rendering aesthetics in my games:
 
 The below works were not direct inspirations of the scenes I rendered, but provide some context for my visual influences.
 
-![alt text](https://www.google.com/url?sa=i&url=https%3A%2F%2Fobradinn.com%2F&psig=AOvVaw0vFzZsiIIiqJGX86L5tqX6&ust=1617835294846000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMCTyaLY6u8CFQAAAAAdAAAAABAD)
+Return of the Obra Dinn, video game, example of dithering
 
-Return of the Obra Dinn, video game, example of dithering inspiration
+![alt text](https://obradinn.com/img/shots/Ship-01.png)
+
+
 
 compared to my work: India Pale
 
@@ -16,16 +18,17 @@ compared to my work: India Pale
 
 ![alt text](https://i.pinimg.com/564x/91/26/b1/9126b1eb1ebb8cbcbe82fd90cf8f528c.jpg)
 
-Tea Trees Lake Ainsworth by Rachel Newling, Linocut, example of collage inspiration
+Tea Trees Lake Ainsworth by Rachel Newling, Linocut, example of collage
 
 compared to my work, The Raven Queen
 
 ![alt text](https://images.squarespace-cdn.com/content/v1/5fd7c58370a00114ded7384a/1607982444244-4TYBX1ZXINIC67F8J927/ke17ZwdGBToddI8pDm48kL3VKmwKI3leYB51VJjLFB8UqsxRUqqbr1mOJYKfIPR7LoDQ9mXPOjoJoqy81S2I8N_N4V1vUb5AoIIIbLZhVYxCRW4BPu10St3TBAUQYVKcQ643Xlia2-fGNGmT0Ni4GzSBWYegu4Na6KP29i9RHf4IJOBaNFWew0RIOS0ELFXu/walk+into+the+forest.png?format=750w)
 
 
+Larsson McSwain, Illustration, example of collage and cel shading
+
 ![alt text](https://www.instagram.com/p/BYHPaM1Dl5p/)
 
-Larsson McSwain, Illustration, example of Collage and Cel Shading inspiration
 
 compared to my work, Ponch: Cyberspace Investigator
 ![alt text](https://images.squarespace-cdn.com/content/v1/5fd7c58370a00114ded7384a/1607980886578-6BPSOUBY5OUUX9P1QGRQ/ke17ZwdGBToddI8pDm48kEs1HKeKxdPy-zlbfVTwLG4UqsxRUqqbr1mOJYKfIPR7LoDQ9mXPOjoJoqy81S2I8N_N4V1vUb5AoIIIbLZhVYxCRW4BPu10St3TBAUQYVKcO1gcBmfjD49IgPT8qnd-FUNKDOL3raDSZMtwEyPxnptiRuDTtgk5AlABhpuwp1e_/LowerTank_Home.png?format=1500w)
