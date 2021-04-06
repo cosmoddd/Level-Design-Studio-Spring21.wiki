@@ -1,3 +1,12 @@
+## Devlog 9 - 4/6 Texturing Values for Environments
+
+**When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.**
+
+I tend to look at photographs and other rendering example on Artstation because they usually tells a good story through a seamless combination of lighting and the environment.
+
+**Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?**
+I am sooo mad. I did not completely follow the typical 3D art making workflow. I ended up messed up with my UV maps of the models I made, and this lead to distortion of texture applying. I still do not know what exactly I need to do to avoid that in my future work. I hope I could get this straight this week.
+
 ## Devlog 8 - 3/29 Texturing Values for Environments
 
 **Was there a particular revision Corey did that you found relatable or could serve you in your own work?**
