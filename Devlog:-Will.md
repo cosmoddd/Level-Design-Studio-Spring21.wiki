@@ -1,3 +1,14 @@
+### 04.06
+# How To Light a Level
+
+_When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log._
+
+Lately I've been watching this YouTube channel where this art history guy does these deep dives into specific Magic: The Gathering card artists and their larger bodies of work. This one was on my mind when I was messing around with volumetrics this week: [https://www.youtube.com/watch?v=76nChQJGMP4](https://www.youtube.com/watch?v=76nChQJGMP4). The video highlights this specific artists use of pure, white light in all his work, even in paintings that are otherwise really dark and shadowy, he finds a way to hit the full value spectrum within each individual piece. Of course, like Robert mentioned in the GDC talk, this is easier done in 2D media where you have more control over the viewing angle, but I like the basic principle. It's sort of antithetical to the approach we're taking with our level right now, where we're keeping our value range pretty limited so everything appears soft and somewhat washed out, but I wonder if we're losing some degree of drama or vitality when we do that? I think if I can get some volumetric lights set up right that might be a way to push up the value range.
+    
+_Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?_
+Varun has been having git lfs issues all week and I've been trying to catch up with my thesis, so we haven't made a whole lot of progress. He's been working on the plants a lot, however, and I went through the level and cleaned up a bunch of geometry and organized my "modules" into prefabs to test out this "modules rising out of the sea as you approach" thing that we've discussed. I think it's going to require some particle effects and a good amount of sound design in order to make the effect really work. And then I've also been messing with the lighting, but we have a fairly simple setup that mostly just relies on the directional light from the sun and some strategic post processing/ambient occlusion. So I've started looking into volumetric lights and messing around with this free asset I found on the asset store, but it's proving a bit difficult, so I might look into one of the cheaper paid options if there's one that stands out.
+
+
 ### 03.30
 # Texturing Values for Environments
 
