@@ -1,3 +1,17 @@
+**DEVLOG 09**
+
+**Q1.** When you thinking about lighting a scene, what media do you look to for inspiration?
+
+**Ans.** 
+
+**Q2.** Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?
+
+**Ans.** 
+
+
+***
+
+
 **DEVLOG 08**
 
 **Q1.** Was there a particular revision Corey did that you found relatable or could serve you in your own work?
