@@ -2,11 +2,11 @@
 
 **Q1.** When you thinking about lighting a scene, what media do you look to for inspiration?
 
-**Ans.** 
+**Ans.** I usually like referencing movies for lighting and have been doing that for my thesis but for this class' final project, I have been looking more at other artworks and illustrations, like the works of the artist [Matthew Lyons](http://matthew-lyons.com/2019/06/environments.html) which we had also used in our mood-board.
 
 **Q2.** Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?
 
-**Ans.** 
+**Ans.** Yes, I was having issues with pushing my work on git. It turned out to be an issue due to git lfs and so I was attempting to fix that. Ultimately, I wasn't able to solve it through lfs but I had to remove some large files, which were high poly assets, turned them into low poly versions on Maya and re-upload them into the scene and only then I was able to upload and push it on to the repo. Meanwhile, Will was working on lighting the scene and he has added volumetric light shafts into the level which improves the atmosphere a lot. It still needs some tweaking but I think the final version will look very good.
 
 
 ***
