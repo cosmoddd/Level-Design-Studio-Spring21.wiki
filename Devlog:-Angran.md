@@ -1,3 +1,13 @@
+# Week 10
+#1: When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.
+
+I believe game and film would be a more direct reference compared to other media. While I'm currently directly referencing from Echo, I would also take a close look at games with great lighting-such as Metal Gear Solid V, Detroit (this game is basically a film), Resident Evil series (this is an odd one but I personally got really deep into Resident Evil 6-while not perfect, that game has a considerable amount of good environmental art and lighting.) 
+
+#2: Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?
+
+It's been...sorta rough, but not only from the process itself. I currently am working on creating a texture from scratch, mimicking the art style from Echo, since there aren't any similar ones online. What makes things worse is for the past few days my workflow has been interrupted by several internship interview and assessment which considerably reduced my working time on this project (Just as I typed down this devlog, I've received yet another invitation, scheduled after Tuesday's class). I've been expecting cutting the scope at some point for this project, but not in such way.
+However, I believe if I managed to put this texture into a working status, it could be a huge step for this project and it could be applied to basically all the walls. If it doesn't work, we've agreed that we would just use the asset from online and make the best combination out of them. Therefore, I'm worried, but not desperate, and has a working plan in my head.
+
 # Week 9
 #1: Was there a particular revision Corey did that you found relatable or could serve you in your own work?
 
