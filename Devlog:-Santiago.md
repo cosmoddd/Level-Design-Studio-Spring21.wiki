@@ -75,3 +75,13 @@ Maintaining a light and approachable scene is definitely something I'm going to 
 **Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?**
 
 I'm looking forward to lighting the scene and having that tie the whole scene together by creating the particular mood we are going for. Additionally, I'm looking forward to filling up the atrium with debris to really give it the feel of a deteriorating space. The object of most concern for me is making sure the texturing process keeps the spaces cohesive while tieing it to the different models art styles as well.
+
+# Devlog 9:
+
+**When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.**
+
+When lighting a scene I turn to several types of media depending on the overall tone of the space I'm building. Games are the most direct forms of inspiration but some of the best lighting in games I have experienced have been complex dynamic systems so I can't quite achieve the same effect, but I can draw from some moments to light my spaces. For example, Ghost of Tsushima has an incredibly complex lighting system that dynamically changes through your actions and current objectives, but key moments such as when you are freeing Asamo Bay have a set lighting that helps the storytelling and gameplay. I also look at photography for inspiration when lighting a scene. NYC-based photographer Dina Litovsky captures the ambient light of the city beautifully creating striking pieces that demonstrate powerful real-world lighting.
+
+**Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?**
+
+The final has been going well lighting the main atrium area has been a challenge that we are still not sure how we want to tackle. We want to experiment with several ideas for it and at the same time, we don't want to do much to detract from the natural light and shadows cast by our roof. Apart from that the texturing and filling of the Atrium has been going well. I added some rubble and other environmental details that would lead players to understand the world a bit more. 
