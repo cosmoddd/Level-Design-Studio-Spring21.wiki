@@ -9,7 +9,7 @@ I tend to look at photographs and other rendering example on Artstation because 
 I am sooooooo mad. 
 Maybe I did not completely follow the typical 3D art making workflow? I ended up messed up with my UV maps of the models I made, and this lead to distortion of texture applying. I still do not know what exactly I need to do to avoid that in my future work. I hope I could get this straight this week.
 
-![](<a href="https://ibb.co/fr8DGFQ"><img src="https://i.ibb.co/ygh4BPV/IMG-2550.jpg" alt="IMG-2550" border="0"></a>)
+<a href="https://ibb.co/fr8DGFQ"><img src="https://i.ibb.co/ygh4BPV/IMG-2550.jpg" alt="IMG-2550" border="0"></a>
 
 ## Devlog 8 - 3/29 Texturing Values for Environments
 
