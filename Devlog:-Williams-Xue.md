@@ -1,3 +1,15 @@
+# W9 Homework
+
+### Questions:
+
+#### 1. When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.
+
+Our game is a 3D grid-based game, so we're looking for games like that as references, e.g. Minecraft Dungeons. The level we want to create has an ancient Greek lab theme, so we'll make a series of ancient Greek building assets like stone columns/walls, torches, etc.. 
+
+#### 2. Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?
+
+It's always challenging to put assets inside tiles to the game without adding any repetitions. We're trying to add more variants to every asset (random rotation, different models) to avoid that happening. Also, it's challenging to add some verticality to our game because the combat and movement are almost happening at the same height. But we'll find a solution to help the player navigate through floors with different heights (via elevator or steps).
+
 # W8 Homework
 
 Reading: “Texturing Values for Environments” (parts 1 and 2) by Rogelio Olguin
