@@ -1,6 +1,8 @@
 ****Devlog 9:****
 I was intersted in how light works in fps games, although our game is more like a top-down third-person game. Lijiang tower in Overwatch gives me some inspiration in light management. The map was built in a night scene and the whole environment was surrounded by darkness. To make the map readable and guide the two teams to encounter each other, the designer in Blizarrd use some awesome light design techniques. They make the main route decorated with white direct light in order to make sure most of the characters such as tanks and gun players would have conflicts through this path. For the secondary paths, they apply several spots of light to make its brightness slightly darker than the main road. It creates an appropriate atmosphere for characters with high mobility such as ninja to utilize this route. Since our game is built in a dungeon, the two biggest challenge when dealing with lighting is how to guide the player clearly and create a horrible atmosphere. The example of the Lijiang Tower gives us a perfect reference.
 
+For now, we are working on the texture and the lighting. We are trying to unify the texture since the style between characters and the environment is a little bit weird. Also, we are adding the lighting effect on torches to make the map more readable.
+
 
 
 ****Devlog 8:****
