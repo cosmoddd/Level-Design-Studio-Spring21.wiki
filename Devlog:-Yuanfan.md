@@ -1,4 +1,14 @@
 ***
+## Week 10 Devlog Final
+### When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.
+xx
+
+### Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?
+xx
+
+
+
+***
 ## Week 9 Devlog Final week 2
 ### Was there a particular revision Corey did that you found relatable or could serve you in your own work?
 I think Corey's use of light and shadow is very exciting.
