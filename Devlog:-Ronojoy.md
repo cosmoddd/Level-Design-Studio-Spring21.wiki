@@ -67,5 +67,13 @@ The first pass when he initially brightened all the textures particularly stood 
 For my own final, I’m most looking forward to making all the characters that inhabit the office space and writing their lines. I’m worried about texturing the environment the most and have a fair amount of questions on what the best way to go about texturing the walls and such of such a large space is.
 
 
+**Devlog #9**
+
+
+	This’ll come as a surprise to no one but traditionally when I think about lighting I think about film. Some films that come to mind that stand out in the lighting department are Taxi Driver for its neon city lights, Citizen Kane for its use of shadows and honestly anything Robert Yeoman does just looks so good! 
+	The final has been going okay! Still having some trouble with making textures that I really like for the walls but overall okay! Working in one office for the time being and once I finalize a good workflow with the lights and textures I’m going to start working on the other rooms.
+
+
+
 
 
