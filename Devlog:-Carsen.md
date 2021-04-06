@@ -1,3 +1,10 @@
+# Week 9 - Lighting & Check in
+### When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?
+I honestly think that while looking at real-life examples for lighting a scene is very useful, many times the way light works / looks in real life can be very different from games. Trying to recreate a scene from real life can be potentially frustrating since it can be really difficult to match exactly how it looks and to know what certain parameters to tweak to get there, and that is barring the technical limitations. While obviously looking at a real life image, it can be a useful reference, but I think it can be more useful to look to other digital media for inspiration. Especially looking at other games, once you are a little familiar with how lighting works you can try and deconstruct what sort of techniques other games use for lighting their scenes, which makes the reference a little more translatable for helping you light a game yourself.
+
+### Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?
+Last week as been a bit of a whirlwind, since I was participating in a week long game jam that took quite a bit of my time up. But, now that everything is done and submitted, I will be getting back to work on my capstone/final. The game jam did help a bit though, as it helped us discover a Unity store shader asset that we may be able to use instead of our custom one. The best part about it is that it can actually interact with lighting(!) which was the biggest blocker for our custom shader. I'm going to be experimenting with the shader this coming week and trying to get the look as close as possible to our previous one, but this time with some sweet sweet lighting support.
+
 # Week 8 - Texturing Values For Environments
 
 ### Was there a particular revision Corey did that you found relatable or could serve you in your own work?
