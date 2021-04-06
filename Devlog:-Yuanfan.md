@@ -12,7 +12,9 @@ In the Church of Light, Tadao Ando used concrete to create a cross of light. Thi
 
 
 ### Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?
-xx
+I am making a scene about the Soviet space station.
+I especially hope to use the glow effect of the light in the scene, but I have not solved this problem after studying for a period of time.
+My other difficulty is that the modeling software I am used to is not very suitable for manipulating materials. And I am also very bad at combining the UV of the model with the material in Blender, and I often compress the material on one line.
 
 
 
