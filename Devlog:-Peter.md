@@ -107,3 +107,9 @@ I think Corey's decision to scrap nighttime lighting completely is something I n
 _Now that you've settled on your final project, what aspects are you looking forward to most?  What is causing you the most concern?_
 
 As for the project, I'm thoroughly enjoying planning and creating textures. With textures, I hope to bring more life to the narrative of Palm vista. Similar to texturing techniques found in Thirty Flights of Loving, I want to create realistic-looking brands to be placed in Palm Vista. As for concerns, ironically it would have to be textured. Though I'm excited to dive into it, and fully aware of the aesthetic to achieve, it's technically difficult to do it. But hopefully, further experimentation with the software will allow for John and me to become acclimated to Blender's system. 
+
+
+## Devlog 9 - 4/06/2021
+
+Personally, I would utilize photographs as an inspiration due to the easily accessible nature of just simply doing a google search. Additionally, the majority of lighting in photographs captures the essence of the moment. So when creating specific shots within the game, these moments can be made to heighten the tension and realism to create a captivating experience for the player. Besides photos, I also love traversing levels in single-player action games due to how much emphasis they put on the ambiance set by lighting for the player. 
+
