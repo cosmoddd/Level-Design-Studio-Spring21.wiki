@@ -14,6 +14,7 @@ compared to my work: India Pale
 
 
 ![alt text](https://i.pinimg.com/564x/91/26/b1/9126b1eb1ebb8cbcbe82fd90cf8f528c.jpg)
+
 Tea Trees Lake Ainsworth by Rachel Newling, Linocut, example of collage inspiration
 
 compared to my work, The Raven Queen
