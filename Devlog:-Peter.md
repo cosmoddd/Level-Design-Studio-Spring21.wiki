@@ -111,5 +111,11 @@ As for the project, I'm thoroughly enjoying planning and creating textures. With
 
 ## Devlog 9 - 4/06/2021
 
+_When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log._
+
 Personally, I would utilize photographs as an inspiration due to the easily accessible nature of just simply doing a google search. Additionally, the majority of lighting in photographs captures the essence of the moment. So when creating specific shots within the game, these moments can be made to heighten the tension and realism to create a captivating experience for the player. Besides photos, I also love traversing levels in single-player action games due to how much emphasis they put on the ambiance set by lighting for the player. 
+
+_Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?_
+
+Overall the project has been progressing pretty smoothly and the majority of the texturing for the mall has been completed. Besides some props like the escalator and some wreckage areas, a good amount of that has been completed as well. Though progress has been ok, we dealt with some difficulty concerning GitHub but we were able to work separately after John sent me a copy of the unity file so we can both spend more time experimenting and putting in our own prop models as well. 
 
