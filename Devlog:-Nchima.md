@@ -1,3 +1,10 @@
+# Devlog 9: Finals II
+#When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.
+When I think about lighting I mainly look to games and film because of the "real" nature of lighting. Unlike photos or paintings which tend to be framed for the specific window they are capturing, in film (and to an even future extent in games) the light can and will vary based on how your camera moves with your character. A simple (and now somewhat overused) example of the impact of lighting in a game that always draws me is Minecraft RTX.
+
+#Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?
+TBH, not great. I'm finding myself spending more time learning, fighting and finicking with Blender than I am crafting spaces. I miss the blockout days.
+
 # Devlog 8: Finals II
 ## Was there a particular revision Corey did that you found relatable or could serve you in your own work?
 At this moment, I find most of the revisions necessary to environmental artists which is a little far from my work. Most of the revisions were focused on framing the renders in the right (literal and figurative) light, which is far from my realtime interaction emphasis. One revision that I particularly found mind-blown and really useful to the extent of using it in my own work is coveting my scene to greyscale to judge the legibility of a scene and the impact of light bouncing around, and keeping the greyscale texture values on or around 50%.
