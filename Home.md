@@ -7,7 +7,7 @@
 Welcome to the Level-Design-Studio-Spring21 wiki.  Here we will provide a variety of useful tools for you to use in your level design practice.  This is also the space for you to keep up your devlog work.  
 
 ## Useful Links
-
+[Unity Lighting Cheat Sheet](https://docs.google.com/document/d/1z2yZ-UGwZsjpWu2KSRZJO2vyJMyl2J03rP_cKFVc9P8/edit?usp=sharing) <br>
 https://level-design.org
 
 ## Useful Terminology
