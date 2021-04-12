@@ -1,3 +1,13 @@
+# Devlog 10
+
+**Look around a room you spend a lot of time in.  Any room will suffice.**
+**If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)**
+
+**Why were those items put there?  What purpose do they serve?**
+
+**Bonus question - was there ever a time you went somewhere and noticed a detail in that place that told an unexpected story?**
+
+
 # Devlog 9
 
 **When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.**
