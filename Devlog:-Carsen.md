@@ -1,3 +1,13 @@
+# Week 10 - Room Look
+### If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
+Just using my dorm room, one small part of my room that might tell a lot is a small "bulletin board" that hangs on the wall. It's basically just a small 1x1 ft. cork board, but a lot of stuff has ended up pinned to it. It has pictures, tickets/wristbands to various events, and just various pin-able memorabilia. 
+
+### Why were those items put there?  What purpose do they serve?
+They were put there just to have a collection of things that I have done, or a keepsake of an event that impacted me/ I enjoyed in some way. It also feels better to have them hanging there as a memory than just to throw them away!
+
+### Bonus question - was there ever a time you went somewhere and noticed a detail in that place that told an unexpected story?
+
+
 # Week 9 - Lighting & Check in
 ### When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?
 I honestly think that while looking at real-life examples for lighting a scene is very useful, many times the way light works / looks in real life can be very different from games. Trying to recreate a scene from real life can be potentially frustrating since it can be really difficult to match exactly how it looks and to know what certain parameters to tweak to get there, and that is barring the technical limitations. While obviously looking at a real life image, it can be a useful reference, but I think it can be more useful to look to other digital media for inspiration. Especially looking at other games, once you are a little familiar with how lighting works you can try and deconstruct what sort of techniques other games use for lighting their scenes, which makes the reference a little more translatable for helping you light a game yourself.
