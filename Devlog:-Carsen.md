@@ -6,7 +6,7 @@ Just using my dorm room, one small part of my room that might tell a lot is a sm
 They were put there just to have a collection of things that I have done, or a keepsake of an event that impacted me/ I enjoyed in some way. It also feels better to have them hanging there as a memory than just to throw them away!
 
 ### Bonus question - was there ever a time you went somewhere and noticed a detail in that place that told an unexpected story?
-
+Honestly, I've been racking my brain for places like this, because I _know_ that I have had this sort of experience before. But I guess the unfortunate part about questions like this is that I can't think of anything right now, but it'll randomly come to me a few days from now..
 
 # Week 9 - Lighting & Check in
 ### When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?
