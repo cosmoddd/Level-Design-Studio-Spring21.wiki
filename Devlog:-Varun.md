@@ -1,5 +1,21 @@
 **DEVLOG 09**
 
+Look around a room you spend a lot of time in.  Any room will suffice.
+
+**Q1.** If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
+
+**Ans.** The room I will be talking about is my current room, which is a standard bedroom in a pre-war building in Brooklyn. When you enter this room, the first thing that they would see is a twin-size bed and a desk with a gaming laptop on it. On the opposite end, there is an open, collapsible closet filled partially with clothes and partially with miscellaneous items. There is a pothos plant kept on a window and depending on the time of the day, because of the way sunlight falls on it, it can appear as the central hero piece/prop in the room. All these items immediately indicate that this is a student's room.
+
+**Q2.** Why were those items put there?  What purpose do they serve?
+
+**Ans.** The items were put their for the sake of simplicity and also out of laziness, or ease and comfort. You can also notice that the lack of items like posters or pictures on the wall indicates that the person has either moved in recently or is just not planning to live here for a longer time. You can also see some bags kept under the bed which indicates that they are used to packing up all their stuff and moving around places.
+
+
+***
+
+
+**DEVLOG 09**
+
 **Q1.** When you thinking about lighting a scene, what media do you look to for inspiration?
 
 **Ans.** I usually like referencing movies for lighting and have been doing that for my thesis but for this class' final project, I have been looking more at other artworks and illustrations, like the works of the artist [Matthew Lyons](http://matthew-lyons.com/2019/06/environments.html) which we had also used in our mood-board.
