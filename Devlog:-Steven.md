@@ -1,5 +1,5 @@
 ****Devlog 10:****
-The room I spent most of my time staying in is my bedroom. If someone steps into my room, the first thing that would catch his eyes would be the three big screens laying on the table. They are put side by side, which would indicate that I need a border scene to browse the information from the computer. They might guess I'm a designer or IT engineer.
+The room I spent most of my time staying in is my bedroom. If someone steps into my room, the first thing that would catch his eyes would be the three big screens laying on the table. They are put side by side, which would indicate that I need a board scene to browse the information from the computer. They might guess I'm a designer or an IT engineer.
 
 The second thing that would indicate my interest is the painting on the wall. It lost some color since the long history. It was drawn by me when I was 6. The stroke on the painting is quite simple and childish. This item shows that I love drawing since I was a child.
 
