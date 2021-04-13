@@ -85,3 +85,15 @@ When lighting a scene I turn to several types of media depending on the overall 
 **Final check-in - how's it been going?  Any unforeseen challenges or smooth sailing or what?**
 
 The final has been going well lighting the main atrium area has been a challenge that we are still not sure how we want to tackle. We want to experiment with several ideas for it and at the same time, we don't want to do much to detract from the natural light and shadows cast by our roof. Apart from that the texturing and filling of the Atrium has been going well. I added some rubble and other environmental details that would lead players to understand the world a bit more. 
+
+# Devlog 10
+
+** Look around a room you spend a lot of time in. Any room will suffice. If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)**
+
+My room in my current apartment is basically a shoebox with a bed and a desk but a few key items turn this small covid work/living space into my room. The first item is actually a collection of items but functions like one. It's a collection of restaurant postcards, magazine clippings, and a few small prints from different places I have been. Another key item in the room is my Costa Rican Flag. 
+
+**Why were those items put there?  What purpose do they serve?**
+
+This collage of wall hanging is there for both the aesthetic appeal of not just having a white wall but also as small mementos of travels, a meal with friends, and gifts from loved ones. They serve a distinct purpose they fill the space with my experiences and reminders of the people around me. While the collage is more about where I have gone or nights I have had a great time with friends, my flag represents where I'm from a small visual representation of home and everything that stands for. 
+
+**Bonus question - was there ever a time you went somewhere and noticed a detail in that place that told an unexpected story?**
