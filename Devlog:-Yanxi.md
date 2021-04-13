@@ -115,15 +115,18 @@ Final check-in - how's it been going?  Any unforeseen challenges or smooth saili
 
 We were having a little difficulty regarding the labor division. Currently we plan to both work on the same thing at the same time (eg. 1st floor lighting setting), then compare our results, and either take pros from both sides to make a finalized version, or just take whichever works better. I’m not personally sure if this is an effective workflow for level design co-working. We are gonna give it a try and see how it goes.
 
-Week 10
+**Week 10**
 
-1. If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
+If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
 Why were those items put there?  What purpose do they serve?
 
 If someone goes into the kitchen in my apartment. They will see 
 1) These jars on the shelf. It may suggest that the people who live here try to devote themselves to a healthy diet. (There are collagen, cacao, goji, Chia seeds, honey powders, so maybe the owner makes protein smoothies frequently.) 
+file:///D:/NYU/%E7%A0%94%E4%B8%80%E5%86%AC%E5%AD%A3/Level%20Design%20Studio/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20210412183129.jpg
 2) On the fridge door, there is a ‘weekly cleaning checklist’. (The people who live here do a house cleanup every week, so they’re living a relatively organized and tidy life. Also the signature on the note is ‘Sia’, reflecting that at least one of the dwellers is a girl.) 
+file:///D:/NYU/%E7%A0%94%E4%B8%80%E5%86%AC%E5%AD%A3/Level%20Design%20Studio/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20210412183143.jpg
 3) There are two water filters on the counter. (It implies that there are two people currently living here.)
+file:///D:/NYU/%E7%A0%94%E4%B8%80%E5%86%AC%E5%AD%A3/Level%20Design%20Studio/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20210412183146.jpg
 
 
-2. Bonus question - was there ever a time you went somewhere and noticed a detail in that place that told an unexpected story?
+Bonus question - was there ever a time you went somewhere and noticed a detail in that place that told an unexpected story?
