@@ -1,4 +1,29 @@
 ***
+## Week 11 Devlog Final
+### Look around a room you spend a lot of time in.  Any room will suffice. If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
+### Why were those items put there?  What purpose do they serve?
+The props that explain the personality and hobbies of the owner cannot be the kind of common items that will appear in anyone's home, such as sofas, hangers, tables, or water glasses.
+Props that are not very common may illustrate the character of the owner.
+For example, if a guest comes to my room, he/she will see a cat box, and the guest will know that I have a cat without seeing the cat.
+Similarly, if you see a guitar, most people think it may be decoration. If you see more than two guitars, the guests may think that the owner loves playing guitar very much.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+***
 ## Week 10 Devlog Final
 ### When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.
 All media influence each other, and I think the use of light I like appears in various media. For example, in the game control, I particularly like the concrete wall in the game, and the combination of concrete and different elements, such as the combination of concrete and plants. Especially the use of light by control, such as the light from the roof in the lobby. I think this light is full of mystery and beauty, and it perfectly combines light and architecture.
