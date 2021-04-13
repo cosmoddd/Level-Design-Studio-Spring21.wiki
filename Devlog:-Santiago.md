@@ -88,7 +88,7 @@ The final has been going well lighting the main atrium area has been a challenge
 
 # Devlog 10
 
-** Look around a room you spend a lot of time in. Any room will suffice. If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)**
+**Look around a room you spend a lot of time in. Any room will suffice. If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)**
 
 My room in my current apartment is basically a shoebox with a bed and a desk but a few key items turn this small covid work/living space into my room. The first item is actually a collection of items but functions like one. It's a collection of restaurant postcards, magazine clippings, and a few small prints from different places I have been. Another key item in the room is my Costa Rican Flag. 
 
