@@ -1,3 +1,11 @@
+## Devlog 10
+
+**Look around a room you spend a lot of time in.  Any room will suffice.**
+**If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there. Why were those items put there?  What purpose do they serve?**
+
+There are many modern feeling art statues inside the museum and we also put white concrete texture to the wall. These items and textures are making the room look like a museum. Yanxi and I also decided to add some anti - squirrel stuff inside the museum. For example, we added a squirrel notice sign. We haven't added yet but we are also thinking of making blue cubes and red cubes as acorns and poison acorns to tell a story. (The workers at the museums don’t like squirrels) We are trying to put modern statues that work on our level.
+
+
 ## Devlog 9
 
 **When you think about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.**
