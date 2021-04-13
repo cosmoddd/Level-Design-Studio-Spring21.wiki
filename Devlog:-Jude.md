@@ -1,7 +1,7 @@
 # Devlog Week 11
 Upon first entering my small apartment, the first thing one usually notices is my massive monitor. Space is limited, and so my desk is almost totally adjacent to the foyer. The classic comment I hear when I invite a new friend over is "Yep, you're a game designer".
 
-I spend most of my days in front of my monitor, and it is also what I use to watch movies with in those moments where friends do visit. So it is, in a way, the center of my life, and my apartment, as it also has a proper vantage point from the couch.
+I spend most of my days in front of my monitor, and it is also what I use to watch movies with in those moments when friends do visit. So it is, in a way, the center of my life, and my apartment, as it also has a proper vantage point from the couch.
 The second thing people notice is a silly collage- a prized posession that was a special gift- that I placed on the wall facing the doorway. The hodgepodge of colourful contruction paper, magazine cutouts, and Katie Lang's gorgeous face appropriately spells out:
  
 "don't closet your CLASSIC cowgirl Lesbian Agenda. ENJOY THE HEART and the bone FOR THE LAST TIME be Gay Don't Stop The big top HERE'S TO JUST BEING POLITICALLY immoral"
