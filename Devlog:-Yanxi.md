@@ -122,7 +122,7 @@ Why were those items put there?  What purpose do they serve?
 
 If someone goes into the kitchen in my apartment. They will see 
 1) These jars on the shelf. It may suggest that the people who live here try to devote themselves to a healthy diet. (There are collagen, cacao, goji, Chia seeds, honey powders, so maybe the owner makes protein smoothies frequently.) 
-![](file:///D:/NYU/%E7%A0%94%E4%B8%80%E5%86%AC%E5%AD%A3/Level%20Design%20Studio/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20210412183129.jpg)
+![](https://drive.google.com/file/d/10RRCzX_Lt8kAexgiqZCPw0zetX49vcXh/view?usp=sharing)
 2) On the fridge door, there is a ‘weekly cleaning checklist’. (The people who live here do a house cleanup every week, so they’re living a relatively organized and tidy life. Also the signature on the note is ‘Sia’, reflecting that at least one of the dwellers is a girl.) 
 ![](file:///D:/NYU/%E7%A0%94%E4%B8%80%E5%86%AC%E5%AD%A3/Level%20Design%20Studio/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20210412183143.jpg)
 3) There are two water filters on the counter. (It implies that there are two people currently living here.)
