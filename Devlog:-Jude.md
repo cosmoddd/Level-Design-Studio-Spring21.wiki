@@ -1,3 +1,15 @@
+# Devlog Week 11
+Upon first entering my small apartment, the first thing one usually notices is my massive monitor. Space is limited, and so my desk is almost totally adjacent to the foyer. The classic comment I hear when I invite a new friend over is "Yep, you're a game designer".
+
+I spend most of my days in front of my monitor, and it is also what I use to watch movies with in those moments where friends do visit. So it is, in a way, the center of my life, and my apartment, as it also has a proper vantage point from the couch.
+The second thing people notice is a silly collage- a prized posession that was a special gift- that I placed on the wall facing the doorway. The hodgepodge of colourful contruction paper, magazine cutouts, and Katie Lang's gorgeous face appropriately spells out:
+ 
+"don't closet your CLASSIC cowgirl Lesbian Agenda. ENJOY THE HEART and the bone FOR THE LAST TIME be Gay Don't Stop The big top HERE'S TO JUST BEING POLITICALLY immoral"
+
+While the composition is small, it is extremely colourful against the washed out beige walls and floors. This collage is much like an inspirational message board to me, so I intentionally placed in somewhere that I would see it everyday. Other than that, it's pretty self explanatory.
+
+![alt text](https://ibb.co/ZcN6PCf)
+
 # Devlog Week 10
 When I approach lighting, I find myself inspired by different kinds of media depending on the mood/aesthetic I want to convey. However, I have styles gravitate towards, as well as a deep interest in the stylization that low- fidelity aesthetics allow for. In other words, games, paintings, and animation clips often inform my work more often than photographs and film.
 
