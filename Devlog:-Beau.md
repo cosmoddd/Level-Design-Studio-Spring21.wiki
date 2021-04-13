@@ -1,3 +1,17 @@
+# Devlog Week 11
+
+### If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
+
+The first thing you would see when you walk into my room would be my bed, as well as Milkshakes cat tower. The next distinctive features are the multitude of posters and artworks that hang all over the walls in my room, Michelle is a huge fan of Saoirse Ronin, so we have about 5 posters of her, as well as my favorite poster, which is a picture of Dinosaurs looking at a meteor that says "Never Forget"
+
+### Why were those items put there?  What purpose do they serve?
+
+The two beds were placed in the room as a form of function, serving to be a place for me to sleep, and for Milkshake to sleep. Milkshakes tower is right next to my bed because I wanted her to spend time with us and sleep on my side of the bed (which worked very well by the way). The posters are all just there to represent things that we, my partner and I, love. We have two art pieces from Korra, 5 Saoirse Ronin posters, 1 incredible dinosaur poster, and then some other smattering of art that we found enjoyable or made.
+
+### Bonus question - was there ever a time you went somewhere and noticed a detail in that place that told an unexpected story?
+
+I kinda am cheating on the bonus question, but mostly that is because I have not left my apartment in over a year and a month due to the current climate. That being said, there have been multiple times where Milkshake will hide, but she leaves little story details of her path along the way, a moved toy, a disturbed curtain, a knocked over piece of paper, all of these will point me to her next hiding spot.
+
 # Devlog Week 10
 
 ### When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.
