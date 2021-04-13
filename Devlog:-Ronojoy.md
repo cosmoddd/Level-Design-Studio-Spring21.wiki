@@ -75,6 +75,15 @@ This’ll come as a surprise to no one but traditionally when I think about ligh
 The final has been going okay! Still having some trouble with making textures that I really like for the walls but overall okay! Working in one office for the time being and once I finalize a good workflow with the lights and textures I’m going to start working on the other rooms.
 
 
+**Devlog #10**
+
+
+Looking around my bedroom in NJ, there are 2 primary sections that would give a good indicator of who lives there. One is the top of the dresser which has a stack of literature books ranging from Dante to Aldous Huxley, on top of which is a fledgling record collection with way too much Paul Simon and next to the books is another small collection of 45’s with a disproportionate amount of Beatles singles. On the other side of the room there is an old chair with a bass and an electric stacked on top of each other and on the arm of the chair there’s a couple of English textbooks and notes. 
+
+The records and books on top of the dresser were primarily placed there out of necessity and ease of access and the same goes with the guitars positioned on the chair next to the amplifier. 
+
+
+
 
 
 
