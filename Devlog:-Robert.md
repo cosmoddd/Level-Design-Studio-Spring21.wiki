@@ -3,10 +3,17 @@
 **Look around a room you spend a lot of time in.  Any room will suffice.**
 **If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)**
 
+If I would enter my room, I would notice first my room is a bit messy and there are math homework booklets on the table. The clothes are not in the hanger or in the closet. They piled up on a chair. There is a desktop and a ps4 in the room. There are also a lot of unopened board games piled in the closet. 
+
+
 **Why were those items put there?  What purpose do they serve?**
+
+As I write this down, I realize it is not just the item that matters in environmental storytelling. How the items are being presented and how these items combine are also very important. Like my clothes being on the chair is more important than the clothes itself in terms of environmental storytelling. The math homework booklets show the resident is likely a student. The desktop and ps4 shows the resident playing games. The unopened board games shows the resident was playing board games but has not been playing recently. 
+
 
 **Bonus question - was there ever a time you went somewhere and noticed a detail in that place that told an unexpected story?**
 
+I cannot really think of a good example at this moment. 
 
 # Devlog 9
 
