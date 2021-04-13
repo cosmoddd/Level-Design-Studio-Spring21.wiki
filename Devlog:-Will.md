@@ -1,3 +1,14 @@
+### 04.13
+# What Happened Here? Environmental Storytelling
+
+_Look around a room you spend a lot of time in. Any room will suffice. If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)_
+
+Piles of books stacked against the walls on the floor, and on the surfaces of the desk and dresser. A mattress on the floor, with clothes scattered around. The curtain over the window is nailed to the frame, rather than being hung on rods.
+
+_Why were those items put there?  What purpose do they serve?_
+
+Laziness? Money problems? A lack of interest in maintaining a social facade? The person either can't be bothered or can't afford to buy a bookshelf and a bed frame. Scanning the books, they characterize someone who is academic and also a little nerdy (lots of graphic novels and science fiction mixed in with theoretical texts and classic literature). With the number of books they have, it's likely they _could_ afford to buy a bookshelf to display all their books, but they just can't be bothered. Same with the bed. The mattress on the floor doesn't quite communicate "poverty" or a tight budget, as there's plenty of other furniture and other costly stuff in the room (the expensive gaming laptop, for example). So we have to assume they just never bothered to buy a bed frame and instead threw their mattress down on the floor when they moved in. They seem to tend to do the same with their clothes as well, and the haphazardly hung curtain over the window reinforces this idea. We can guess this person is young (not trying to impress anybody with their home decor, still maintaining some adolescent housekeeping habits that they haven't quite shed yet) and a bit of a lazy academic type.
+
 ### 04.06
 # How To Light a Level
 
