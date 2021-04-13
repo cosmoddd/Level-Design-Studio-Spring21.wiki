@@ -1,7 +1,7 @@
 # Week 11 Devlog # 
 
-Look around a room you spend a lot of time in.  Any room will suffice.
-If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there. Why were those items put there?  What purpose do they serve?
+**Look around a room you spend a lot of time in.  Any room will suffice.**
+**If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there. Why were those items put there?  What purpose do they serve?**
 
 
 The room I spend the most time in, currently, is my bedroom. This room also serves as my work room, since it has a desk, thus I spend the majority of my waking and sleeping hours there.
@@ -10,7 +10,7 @@ One item that would jump out at the bat is a small space heater attached to an e
 
 Additionally, another object of note would be a clear plastic tub of clothing. The clothing inside might be more indicative of age range, potentially due to the styles of certain articles of clothing, and general lack of business attire, save for a few select pieces. The tub itself, along with the tape name stuck to it, would give away the name of the owner (me again!) and would indicate that either the tub is moved often, or that the living arrangement is somewhat temporary. As well, it is there for practicality - lack of closet space means there is a need for another method of storage in the room. 
 
-Bonus question - was there ever a time you went somewhere and noticed a detail in that place that told an unexpected story?
+**Bonus question - was there ever a time you went somewhere and noticed a detail in that place that told an unexpected story?**
 
 It was difficult to think of something to answer this question with after so long being indoors in my own home. 
 
