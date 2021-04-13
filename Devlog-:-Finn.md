@@ -1,3 +1,20 @@
+**Devlog 10 & Rooms**
+
+_If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)_
+
+Oculus Quest on Top of a Doom Cacodemon plushie
+A clock that lights up different words to form a sentence of what time it is (It is __ Quarter __ Past __4)
+
+_Why were those items put there?  What purpose do they serve?_
+
+The Oculus Quest was placed there to be next to the charger. The reason the plushie in underneath is twofold. For one, the plushie is registered as a head by the headset. Thus, if the headset is placed on top of the plushie, the headset activates and makes an ambient setup noise. This makes it very difficult to leave it on accidentally, as the noise cues you into the fact that it is still on. 
+The Clock is obviously to tell time, but the sentence construction makes it very easy to communicate what the time is to someone else. Instead of having to look at a analogue clock, convert the hands to numbers, numbers to words, and then communicate that, you can get the correct words at a glance and communicate it immediately. 
+
+_Bonus question - was there ever a time you went somewhere and noticed a detail in that place that told an unexpected story?_
+
+My friend’s parents own a theater, that used to be a somewhat in disrepair cinema. Touring it with them early after they got it, there were two fascinating details. In the basement, there was a metal support beam that had rusted at the base, or something. At first glance it seemed still connected, but lean on it and would just push away and start swinging, revealing it was just hanging from the ceiling. Meanwhile, on the top floor in an obscure room, there were some sketches etched into the wall, of some planes and people under them. Upon further inspection, it was realized they were sketches from some people during the blitz in London, who were sketching the bombers above them. Afterwards there was work done to ensure they were preserved, after being left out for decades. Both these details I suppose are opposite ends of what exactly a uncared for but immense building can look like, hiding incredible secrets both fascinating and slightly terrifying. 
+
+
 **Devlog 9: Lighting and Final 2**
 
 _When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log._
