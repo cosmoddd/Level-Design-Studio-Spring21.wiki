@@ -8,7 +8,7 @@ The second thing people notice is a silly collage- a prized posession that was a
 
 While the composition is small, it is extremely colourful against the washed out beige walls and floors. This collage is much like an inspirational message board to me, so I intentionally placed in somewhere that I would see it everyday. Other than that, it's pretty self explanatory.
 
-![alt text](https://ibb.co/ZcN6PCf)
+![](https://ibb.co/ZcN6PCf)
 
 # Devlog Week 10
 When I approach lighting, I find myself inspired by different kinds of media depending on the mood/aesthetic I want to convey. However, I have styles gravitate towards, as well as a deep interest in the stylization that low- fidelity aesthetics allow for. In other words, games, paintings, and animation clips often inform my work more often than photographs and film.
