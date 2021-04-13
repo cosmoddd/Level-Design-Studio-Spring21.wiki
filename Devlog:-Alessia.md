@@ -1,3 +1,22 @@
+# Week 11 Devlog # 
+
+Look around a room you spend a lot of time in.  Any room will suffice.
+If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there. Why were those items put there?  What purpose do they serve?
+
+
+The room I spend the most time in, currently, is my bedroom. This room also serves as my work room, since it has a desk, thus I spend the majority of my waking and sleeping hours there.
+
+One item that would jump out at the bat is a small space heater attached to an extension cord. This would imply, at a glance, that the room is likely chilly, and not well insulated. It is cold in the winter, but in the warmer months, it would tell a different story - that the individual that stays there (me) is always cold, considering the temperature of the room in warmer months. It would also give an indication that it is a room that is frequented often, considering the fact that it is always plugged into the extension cable (even if the extension cable is not plugged into the wall), and it sits directly next to the chair at the work desk. It is a very deliberate position with the face of the heater pointed at the space underneath the desk, and at the side of the chair, rather than being tucked to the wayside. 
+
+Additionally, another object of note would be a clear plastic tub of clothing. The clothing inside might be more indicative of age range, potentially due to the styles of certain articles of clothing, and general lack of business attire, save for a few select pieces. The tub itself, along with the tape name stuck to it, would give away the name of the owner (me again!) and would indicate that either the tub is moved often, or that the living arrangement is somewhat temporary. As well, it is there for practicality - lack of closet space means there is a need for another method of storage in the room. 
+
+Bonus question - was there ever a time you went somewhere and noticed a detail in that place that told an unexpected story?
+
+It was difficult to think of something to answer this question with after so long being indoors in my own home. 
+
+Wracking my brain for an answer, I would have to perhaps say a vending machine partway up a mountain in Japan surprised me quite a lot. I knew they were very prevalent through the country, but I didn't expect to see them so far up a trail. It made me think a lot about the fact that someone had to install the machine partway up this mountain, and someone had to be coming back, on foot, to restock it. 
+
+
 # Week 10 Devlog # 
 
 **When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?**
