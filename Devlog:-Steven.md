@@ -1,3 +1,10 @@
+****Devlog 10:****
+The room I spent most of my time staying in is my bedroom. If someone steps into my room, the first thing that would catch his eyes would be the three big screens laying on the table. They are put side by side, which would indicate that I need a border scene to browse the information from the computer. They might guess I'm a designer or IT engineer.
+
+The second thing that would indicate my interest is the painting on the wall. It lost some color since the long history. It was drawn by me when I was 6. The stroke on the painting is quite simple and childish. This item shows that I love drawing since I was a child.
+
+The second 
+
 ****Devlog 9:****
 I was intersted in how light works in fps games, although our game is more like a top-down third-person game. Lijiang tower in Overwatch gives me some inspiration in light management. The map was built in a night scene and the whole environment was surrounded by darkness. To make the map readable and guide the two teams to encounter each other, the designer in Blizarrd use some awesome light design techniques. They make the main route decorated with white direct light in order to make sure most of the characters such as tanks and gun players would have conflicts through this path. For the secondary paths, they apply several spots of light to make its brightness slightly darker than the main road. It creates an appropriate atmosphere for characters with high mobility such as ninja to utilize this route. Since our game is built in a dungeon, the two biggest challenge when dealing with lighting is how to guide the player clearly and create a horrible atmosphere. The example of the Lijiang Tower gives us a perfect reference.
 
