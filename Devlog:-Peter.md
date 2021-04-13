@@ -119,3 +119,8 @@ _Final check-in - how's it been going?  Any unforeseen challenges or smooth sail
 
 Overall the project has been progressing pretty smoothly and the majority of the texturing for the mall has been completed. Besides some props like the escalator and some wreckage areas, a good amount of that has been completed as well. Though progress has been ok, we dealt with some difficulty concerning GitHub but we were able to work separately after John sent me a copy of the unity file so we can both spend more time experimenting and putting in our own prop models as well. 
 
+## Devlog 10 - 4/13/21
+
+_If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there._
+
+For the room, I have decided is my gaming den or the room I grew up in. When someone initially enters my room, there is a giant poster of the manga series, "Oyasumi pun pun" a coming of age story which is my personal favorite manga of all time. So if you are well acquainted with me, you'd automatically be aware of my essential need to give in to buying and hoarding cheap pop culture merchandise. This claim is additionally supported when you do a 360 around my room and realize just how many figures and mangas I have stored inside this tiny room. Additionally, there is a picture frame of a trip to Washington with my family, but that's just crumb compared to the rest of the merchandise lining the walls of my room. 
