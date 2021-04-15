@@ -1,4 +1,13 @@
-# Devlog 9: Finals II
+# Devlog 9: Finals IV
+
+## Look around a room you spend a lot of time in. Any room will suffice. If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
+I would pick my room. An off-campus student housing building deliberately built with students in mind. You can tell that from the moment you walk into the apartment; there is no common area (a living room of sorts) simply a kitchenette, 3 doors leading into two bedrooms and a bathroom. Everything has a function. Walking into one of the bedrooms, the first thing you notice is a desk with an "ergo" chair. 
+
+## Why were those items put there?  What purpose do they serve?
+Items like the desk (for example) are put there to give a person that is (most likely) a student the essentials that they need to function and study from home (a recognisable student life staple even before the pandemic).
+
+
+# Devlog 9: Finals III
 ## When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.
 When I think about lighting I mainly look to games and film because of the "real" nature of lighting. Unlike photos or paintings which tend to be framed for the specific window they are capturing, in film (and to an even future extent in games) the light can and will vary based on how your camera moves with your character. A simple (and now somewhat overused) example of the impact of lighting in a game that always draws me is Minecraft RTX.
 
