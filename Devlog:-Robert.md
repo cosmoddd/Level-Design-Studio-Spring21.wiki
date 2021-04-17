@@ -1,3 +1,9 @@
+# Devlog 11
+
+**What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?**
+
+**Project check-in.  How's it going??**
+
 # Devlog 10
 
 **Look around a room you spend a lot of time in.  Any room will suffice.**
