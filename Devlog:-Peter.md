@@ -124,3 +124,11 @@ Overall the project has been progressing pretty smoothly and the majority of the
 _If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there._
 
 For the room, I have decided is my gaming den or the room I grew up in. When someone initially enters my room, there is a giant poster of the manga series, "Oyasumi pun pun" a coming of age story which is my personal favorite manga of all time. So if you are well acquainted with me, you'd automatically be aware of my essential need to give in to buying and hoarding cheap pop culture merchandise. This claim is additionally supported when you do a 360 around my room and realize just how many figures and mangas I have stored inside this tiny room. Additionally, there is a picture frame of a trip to Washington with my family, but that's just crumb compared to the rest of the merchandise lining the walls of my room. 
+
+## Devlog 11 - 4/19/21
+
+_What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?_
+
+
+_Project check-in.  How's it going??_
+For this week, John and I decided to take it a little easy considering this was supposedly our spring break weekend. As for my work contribution this week specifically, I messed around with Blender and completed tasks that we posted on the Trello board and was able to become a little more familiar with this program. I learned of a technique known as the catenary knot which allowed me to create hanging vines that connected two points. This technique allowed for me to create objects similar to hanging wires, which helped in further enhancing our narrative of a ruined mall setting.
