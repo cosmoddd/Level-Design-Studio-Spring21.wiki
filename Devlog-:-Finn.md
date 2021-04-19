@@ -1,3 +1,32 @@
+**Devlog 11 – Mankind Divided and Final Check in 3 / 4 ?**
+
+_What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?_
+
+To begin with, I’m relatively familiar with Mankind Divided, having played it all the way through once and dabbled it a couple more times, along with both Human Revolution and the original Deus Ex. I nearly wrote an entire essay in High School on the design of Prague and its multiple layers and movement opportunities, so I think you can see some of Mankind Divided in my work already.
+
+I like the initial notes on both camera positioning and “player” width versus “human” width. I think an easy mistake to get into when starting level design is to be overly dedicated to real-life architectural measurements and standards, because they are just experienced differently in games. It matters much less for a ceiling or hallway to be the right proportions than for it to fit the proportions the player perceives, playing it on a 2D screen on a couch a meter or so away. This is why I like to establish player height and camera angles very early on, and build the environment around that, rather than try to retrofit in the player later.  I will say this doesn’t hold for VR, but that’s because the player’s height and perception is literally forced to match their IRL height and perception.
+
+I like the note too that the smallest apartment in the game is still massive by most standards to facilitate the player. I’ve been playing through Judgement recently, which has a very small office the character lives in. It features bespoke animations for the character to shimmy past the chairs in the center of the room, but that’s the kind of animation and control work needed to make a small space work in a game. It then also puts the onus on the designer to still make it seem shoddy and small, or at least shoddier and smaller than the rest of the other apartments.
+
+I’ll also say to the point of credible doors, and this is what my essay was almost about, was that Mankind Divided may be the most tightly connected small space in a game. Vents in one basement will lead into another, and rooftops can be jumped or teleported across to access them in ways not originally possible. Many of the skills in Deus Ex open up movement options, like hacking, high jumps, short range teleports and more. So where you start Mankind Divided walking the streets, by the end your rarely touching pavement. The last section of the game actually has you hunted by the police in the Hub, so you have to use all the shortcuts you’ve not just gotten access too, but learned to complete the final set of quests and Hub content, all while not moving in the streets where the police are. For an unfinished game, it’s a pretty spectacular arc. I really like using the Bank as a world boundary too, as it uses a world boundary to strong effect. Instead of it being the end of a road, it seems like all roads lead to the Bank, and it makes it far more menacing than if it were just off to the side of the street. Plus, you get to delve into this boundary, rather than having it be a flat wall.
+
+The point about roads looping into themselves is very strong. I’ll say this technique didn’t work for me in Watch Dogs Legion, but that’s because I literally know the streets that they have cut off into one another. But its better for the player to not realize theres an exit after wandering around for 10 minutes, then to see an exit they can’t use. At least the prior creates the feeling of wandering and being lost in a city you don’t understand.
+
+I like the note that modular buildings allow you to adjust rules, like that a ceiling should be minimum 4 meters, but then different spaces get to adjust that. It stops each space from running into the issue that Fallout 4 I think, where each room “feels” the same, even as multiple things in and around it are changed. I notice this issue in COD: Warzone too, which uses pre-set modular interiors for buildings. It means running through a door can lead to any possible interior inside of it, and you end up learning each interior component rather than how they connect. Running through a door in that game might as well be teleporting me across the map for all I know. 
+
+Hexagons are good for connecting things. Don’t particularly have a point beyond that. 
+
+Prague is absolutely full of “tidbits” from micro-environmental stories to NPCs, it feels very lived in and dense in a way most games don’t. And absolutely key to that is the mix of written and environment design content. The fact that I can go into someone’s room, read their emails, and then understand why their room is designed the way it was from those emails, or get given a code that lets me unlock a safe or secret passage, and that maybe that passage takes me somewhere they like. The thing about little details like this is that they build and branch off of other details, intended or not, until one player’s route through the city becomes a narrative they experience over their journey. 
+
+_Project check-in.  How's it going??_
+
+It’s going surprisingly well? I feel like just saying that will jinx it, but really. Most of our models and materials are in, or ready to go in, the main geometry is there. We really are at the polishing stage at the moment, making sure things are coherent and clean, but there aren’t any major concerns we have going forward, nor is there much even left to do. Maybe I just feel this way because other class projects are feel endless, and this one is just the least endless, but it’s honestly pretty good.
+
+I think lighting is still the big concern, not even in terms of “how” we light, but in terms of realtime versus baked lights. Baking these lights is just going to suck whenever we get around to it, but we will need to. I imagine it will look great, but I always find it takes a couple bakes to fine tune the variables and figure out some issues. And if those bakes take multiple hours, like these might, then that’s gonna be something to contend with. 
+
+So, in full anticipation that somehow things will have completely fallen apart by next week, feeling good and not too concerned overall!
+
+
 **Devlog 10 & Rooms**
 
 _If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)_
