@@ -2,7 +2,7 @@
 
 ### What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work? Or, what would you want to apply from their approach?
 
-WIP
+Definitely applying the ideas of not perfectly conforming to real life for the sake of the game level. While the apartment/kitchen the player moves around in is supposed to be messy, there ends up being a lot of stuff that normally someone wouldn't have on their kitchen counter. For example, a large desk fan sitting next to the sink facing it? While there could be a story reason for this owner putting it there, it is not super typical in a kitchen. Thinking about it, though, I suppose that could be a good thing to try and justify with environmental storytelling!
 
 ### Project check-in.  How's it going??
 
