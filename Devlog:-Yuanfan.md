@@ -1,4 +1,20 @@
 ***
+## Week 12 Devlog Final
+### What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
+I think the process of making a game is a process of intellectual competition between the designer and the player. Once the player finds the traces of the designer, such as the "world boundaries" described by Eidos Montreal, the designer can be said to have been defeated by the player.
+
+So the designer's goal is to make the virtual world more reasonable and more like the real world, even if it can't completely simulate reality, at least it must conform to common sense. For example, a rigid barrier such as an air wall is very rough, and anyone's intelligence can easily find such game design mistakes.
+
+I really like Eidos Montreal's description of modality and split buildings. I think this can not only save a lot of draw calls, but also optimize the running speed of the game, and it can also reduce the work of scene designers and level designers. For example, Khrushchyovka is a classic Soviet architectural form. By repeating Khrushchyovka, a Soviet-style city can be quickly realized in the game.
+
+
+
+
+
+
+
+
+***
 ## Week 11 Devlog Final
 ### Look around a room you spend a lot of time in.  Any room will suffice. If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
 ### Why were those items put there?  What purpose do they serve?
