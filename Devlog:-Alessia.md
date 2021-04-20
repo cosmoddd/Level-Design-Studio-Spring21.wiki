@@ -1,3 +1,21 @@
+# Week 12 Devlog #
+
+**What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?**
+
+One of the biggest techniques my team is currently using is 'anything that can be repeated, should be repeated'. Part of our level build is a small town, and rather than trying to make every building unique in its own way, we are repeating a handful of buildings at varying orientations to get the sense of a cohesive city without having every building feel completely identical. Using this handful of models lets us build out enough of a space to feel like a town, while also acting as a bit of a time saving measure, since we no longer need to make over a dozen buildings to fill the space.
+
+Another technique we are attempting is having those 'mini stories' inside of our spaces. In the article, one of the examples is of an apartment, where the player is never required to go, but that tells a little story of the people that lived there. Though non-essential to playing the level, we are attempting to build some micro-stories about the folks that lived in the town before it was abandoned. 
+
+Something I wish I knew how to do was dynamic loading. Our level is small enough that it runs fine as a solo unit. However, it still contains a very large number of objects, and if the scope were to increase further, I could see it might have the potential to become slower (especially considering our use of fog, and future use of volumetric lights). Being able to dynamically load objects, but also certain lighting sources, could help cut down on memory and CPU/GPU costs in the long run.  
+
+**Project check-in.  How's it going??**
+
+We've made substantial progress! All of the CSG objects from the original have been replaced in the Unity build, save for one. There are also a few Unity Primitives still in the scene, and these are just interactable objects we have not yet replaced with other interactable meshes. 
+
+Do still have some scope concerns - there is one additional mechanic that we as a team would like to add. But I think we have added many of the major necessary components that we wanted to preserve from the original level. 
+
+Thanks to Greg's advice as well, lightmap baking has gone considerably smoother!  
+
 # Week 11 Devlog # 
 
 **Look around a room you spend a lot of time in.  Any room will suffice.**
