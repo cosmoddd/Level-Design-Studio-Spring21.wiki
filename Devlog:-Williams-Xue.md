@@ -1,3 +1,13 @@
+# W10 Homework
+
+Reading: Deus Ex - Making of Mankind Divided
+
+### Questions:
+
+#### 1. What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
+
+#### 2. Project check-in.  How's it going??
+
 # W9 Homework
 
 ### Questions:
