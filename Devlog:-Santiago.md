@@ -97,3 +97,16 @@ My room in my current apartment is basically a shoebox with a bed and a desk but
 This collage of wall hanging is there for both the aesthetic appeal of not just having a white wall but also as small mementos of travels, a meal with friends, and gifts from loved ones. They serve a distinct purpose they fill the space with my experiences and reminders of the people around me. While the collage is more about where I have gone or nights I have had a great time with friends, my flag represents where I'm from a small visual representation of home and everything that stands for. 
 
 **Bonus question - was there ever a time you went somewhere and noticed a detail in that place that told an unexpected story?**
+
+# Devlog 11
+
+**What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?**
+The idea of a door signifies to the player the fact that they have reached the limits of the space you have built. I like their approach to this problem is creating a space where these doors evade the sense of a world limit but instead, they are there because you have already constructed in the player's mind the idea of the space behind it without having to construct it. Additionally, how they hide the world boundaries also fit preserving the player's suspension of disbelief. They sacrifice the cities real-world design for creating a more seamless experience for the player.
+
+I also like the approach of having spaces that imply characters and their spaces. They give the example of the kid who lost his mom in an explosion. This adds to the size of the world considerably by creating a larger world that the player isn’t directly in contact with but is aware of its existence.
+
+ 
+
+**Project check-in.  How's it going?**
+
+The project is going well after our last meeting I have more of a direction to go in terms of lighting so I just have to sit down and work on it for a while to get it right. Additionally, I have to test a way to make the big banner for the theater move and show text. I have an idea for how to do it but i will have to check if it works. 
