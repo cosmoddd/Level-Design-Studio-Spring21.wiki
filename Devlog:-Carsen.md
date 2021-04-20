@@ -8,6 +8,8 @@ Definitely applying the ideas of not perfectly conforming to real life for the s
 
 It has been a little bumpy recently for this project/my capstone, since we've hit a few rough roadblocks that sucked up a lot of time. Because of this, I feel like our pipeline is decently behind in terms of visuals, comparing to other projects in this class at least. I've found myself doing a lot of level layout tweaks as we get some playtesting feedback, but it also means that stuff is changing around a lot and I have less time to make things look good at the moment. That in addition to the technical issues we've been having is making it feel kinda bad for how little progress it feels like I'm making. Things are definitely getting done, but again just comparing to other levels in the class, the visual polish has a while to go.
 
+Last-minute UPDATE: I have discovered that our original custom shader works with baked lighting! Hooray, there may still be hope after all.
+
 # Week 10 - Room Look
 ### If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
 Just using my dorm room, one small part of my room that might tell a lot is a small "bulletin board" that hangs on the wall. It's basically just a small 1x1 ft. cork board, but a lot of stuff has ended up pinned to it. It has pictures, tickets/wristbands to various events, and just various pin-able memorabilia. Also, a big area that has a ton of stuff would be the desk, since it holds all of the other random memorabilia that can't be hung, as well as just a bunch of items that might indicate me, ranging from my gaming consoles to vinyl records.
