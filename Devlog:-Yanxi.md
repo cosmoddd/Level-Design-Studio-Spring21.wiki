@@ -130,3 +130,8 @@ https://drive.google.com/file/d/1xNEFCdzEVLomU5-DdLuafzENxbuGBifd/view?usp=shari
 
 
 Bonus question - was there ever a time you went somewhere and noticed a detail in that place that told an unexpected story?
+
+Week 11
+
+What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
+The idea that they strive to hide or weaken the sense of "world boundary" to players is inspriring to me. In our final project now, we let the player starts outside a window of the museum. Players can climb their way in through the window using the geography by the window. 
