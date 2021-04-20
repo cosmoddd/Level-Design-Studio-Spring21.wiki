@@ -1,3 +1,14 @@
+### 04.20
+# Deus Ex - Making of Mankind Divided
+
+_What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?_
+
+In our final we're also using modular environmental assets built on a standardized grid, although our game is so much smaller that we're not really concerned with the same kind of optimization issues as they were. At more of a design level, I'm trying to fill my thesis game with lots of little secret areas to reward player exploration in the same way that they mention briefly in the paper. And I've also been dealing with the issue of hiding the "edge" of the world, although I've gone with the old-fashioned "just make it an island and surround it with water" trick. My environment is already so unrealistic that it's not an issue if the layout doesn't "make sense" as there's no explicit real-world referent to compare it to. Nonetheless, I think the "island" trick is getting a little played out and it's definitely worth thinking about more subtle ways to hide world edges in game levels.
+
+_Project check-in.  How's it going??_
+
+Ok! We've got our modules mostly settled and we're moving in a more "realistic" direction with our materials. We've also ditched the spiral layout and I've added modules with branching paths, so now the whole thing is turning into more of a maze, which feels cool. I was concerned about keeping the experience interesting when the level was just a single path, as we don't have a lot of "stuff" to fill our building with right now. We're mostly relying on the atmosphere and the architecture itself to be compelling in its own right, and the more complex layout is really helpful in that regard.
+
 ### 04.13
 # What Happened Here? Environmental Storytelling
 
