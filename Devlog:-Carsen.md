@@ -1,3 +1,13 @@
+# Week 11 - Deus Ex
+
+### What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work? Or, what would you want to apply from their approach?
+
+
+
+### Project check-in.  How's it going??
+
+
+
 # Week 10 - Room Look
 ### If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
 Just using my dorm room, one small part of my room that might tell a lot is a small "bulletin board" that hangs on the wall. It's basically just a small 1x1 ft. cork board, but a lot of stuff has ended up pinned to it. It has pictures, tickets/wristbands to various events, and just various pin-able memorabilia. Also, a big area that has a ton of stuff would be the desk, since it holds all of the other random memorabilia that can't be hung, as well as just a bunch of items that might indicate me, ranging from my gaming consoles to vinyl records.
