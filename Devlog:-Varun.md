@@ -6,7 +6,7 @@
 
 **Q2.** Project check-in.  How's it going??
 
-**Ans.** We finally decided to stick to a more realistic looking environment after going through testing of low-poly plants, underwater plants, endless ocean, etc. We are still sticking to our stylization and post-processing but we will be playing around more with materials and textures.
+**Ans.** We finally decided to stick to a more realistic looking environment after going through testing of low-poly plants, underwater plants, endless ocean, etc. We are still sticking to our stylization and post-processing but we will be playing around more with materials and textures. Besides textures, our next step will also be to fill in our environment with props and assets as that is something we are lacking right now.
 
 
 ***
