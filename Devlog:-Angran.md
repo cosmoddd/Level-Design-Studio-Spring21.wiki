@@ -1,3 +1,21 @@
+# Week 12
+#1: What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
+I'm pretty impressed by the modeling technique the modeler team pulled with the UV, and we've already been through the modular asset. What really attracted me is the close loop map. I spent 10 hours in this game and never noticed that there was an "end of the road." However, it was also the disorientation that prevented me from playing the game. Therefore, my first reaction towards how they dealt with the world boundary is that it's a double-edged sword. In countless games such as Batman series, Spiderman series, Watchdog series, etc., it would become really tricky on explaining why Gotham or New York or Chicago is looping itself (especially when they are all surrounded by water). However, if the background could be better justified, I believe that a close loop map could add a lot of playablity to the game.
+In Fallout 4, I noticed that not only myself, but dozens of players who spent similar amount of time on Fallout like me tend not to approach the border of the map or spend less time around the borders since "it breaks the illusion." Plus, players tend to believe that the end of the map is where the level designers got lazy and doesn't have much content-though Fallout series do contain some surprisingly detailed places on the edges of their maps, which only makes it worse knowing that many players avoided those places by instinct. However, if a close loop map exists (not saying that Fallout series should have those), such problems would not exsit in world exploring.
+
+
+#2: Project check-in.  How's it going??
+I have to admit that I'm not that happy when Robert suddenly mention that we need to redo the blockout, but I still went with it. We've basically fleshed out the fundimental structures of the level-which is walls, pillars and archs. I'm in charge of the modeling part therefore I'm confident to say that simply putting together a environment is not that hard. The hard part comes when we have to put together a completely new gameplay with it. I personally believe this will be the last change-of-plan to our project.
+
+
+# Week 11
+#1: If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
+We do have a huge portrait of the owner of that place.
+
+#2: Why were those items put there?  What purpose do they serve?
+The owner himself, in order to compensate his massive ego.
+
+
 # Week 10
 #1: When you thinking about lighting a scene, what media do you look to for inspiration?  Games?  Photographs?  Film?  Paintings?  Architecture?  Feel free to riff here, or post an example in your log.
 
