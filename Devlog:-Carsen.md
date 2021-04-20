@@ -6,7 +6,7 @@
 
 ### Project check-in.  How's it going??
 
-
+It has been a little bumpy recently for this project/my capstone, since we've hit a few rough roadblocks that sucked up a lot of time. Because of this, I feel like our pipeline is decently behind in terms of visuals, comparing to other projects in this class at least. I've found myself doing a lot of level layout tweaks as we get some playtesting feedback, but it also means that stuff is changing around a lot and I have less time to make things look good at the moment. That in addition to the technical issues we've been having is making it feel kinda bad for how little progress it feels like I'm making. Things are definitely getting done, but again just comparing to other levels in the class, the visual polish has a while to go.
 
 # Week 10 - Room Look
 ### If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
