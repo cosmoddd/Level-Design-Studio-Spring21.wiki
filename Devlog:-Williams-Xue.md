@@ -6,9 +6,11 @@ Reading: Deus Ex - Making of Mankind Divided
 
 #### 1. What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
 
+
+
 #### 2. Project check-in.  How's it going??
 
-Last week, we replaced the column, wall, and floor tile assets.
+Last week, we replaced the column, wall, and floor tile assets. Also, we're discussing the general color hue of this level. It's an old temple of some dragons, buried by earth and sand. So the overall architecture should be broken and textured aged.
 
 # W9 Homework
 
