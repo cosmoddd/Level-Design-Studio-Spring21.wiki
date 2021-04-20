@@ -83,6 +83,11 @@ Looking around my bedroom in NJ, there are 2 primary sections that would give a 
 The records and books on top of the dresser were primarily placed there out of necessity and ease of access and the same goes with the guitars positioned on the chair next to the amplifier. 
 
 
+**Devlog #11**
+
+
+Eidos Montreal’s approach to the city is particularly interesting. Now this wouldn’t necessarily have direct application to my level design final but in general their trick of making the city circular so the player never runs into a wall where the level ends is neat and something I can see myself trying to incorporate if I do a cityscape. 
+In terms of the final it’s going okay. Slightly slower than I would like since baking lights into the mesh is still giving me quite a few issues. Hopefully I get them resolved this week though.
 
 
 
