@@ -1,3 +1,18 @@
+## Devlog 11
+
+**What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?**
+ 
+I think I can pick two things from this reading.
+First one is _anything that can be repeated,_ should be repeated.
+Currently, Yanxi and I are focusing on one building which is a museum. In the museum, the artworks cannot be repeated so Yanxi and I spent a lot of time finding modern feeling sculptures. Thus, I thought we can’t reuse the models. However, we realized that we need to use the limited amounts of textures so that we can give consistency to our game visual. Also, after a few tryouts, we also decided to reuse some parts of sculptures to give consistency.  
+ 
+
+**Project check-in.  How's it going??**
+
+Our team is spending a lot of time trying out some textures, lightings, and models.
+It might look like we are updating very minor things every week but after we settle down the lighting and textures, the work progress will be quicker. I’m thinking of finishing the first floor this week (hopefully) and starting stair building. I’m planning to start on the second floor next week. We have only a few weeks left so we are thinking of pushing to work more. I’m also thinking to start working on the whole building without adjusting minor things and maybe do minor things later. In the beginning, Yanxi and I were planning to fix the third floor(the goal) by adding some level there. If Yanxi has time, Yanxi might work on this part so that she can try level (not only visual).
+
+
 ## Devlog 10
 
 **Look around a room you spend a lot of time in.  Any room will suffice.**
