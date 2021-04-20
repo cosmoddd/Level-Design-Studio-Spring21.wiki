@@ -6,7 +6,7 @@ Reading: Deus Ex - Making of Mankind Divided
 
 #### 1. What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
 
-
+I really like the "no end of the roads" concept. It makes sense that the player shouldn't be told here is the boundary of the game. I think we would like to explore more in this approach in our project. For example, we could put more barriers (rocks, broken walls) with narrative meaning at the end of the roads.
 
 #### 2. Project check-in.  How's it going??
 
