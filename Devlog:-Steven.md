@@ -1,4 +1,5 @@
 ****Devlog 11:****
+The technique of dealing with the boundary in the game inspired me a lot. In the article, they used two ways to make the player feel the game is endless. The first is to create some events, like a traffic jam. The second is to make a complex scene. In our game, the 2D boundary would make the player feel quite uncomfortable because it directly cut the environment. Now we are trying to applying the second method in the article. We put some dungeon entrance on the side, pretending that the space is unlimited. This would create an illusion for the player that space is prolonged to a far distance without adding extra resources.
 
 ****Devlog 10:****
 The room I spent most of my time staying in is my bedroom. If someone steps into my room, the first thing that would catch his eyes would be the three big screens laying on the table. They are put side by side, which would indicate that I need a board scene to browse the information from the computer. They might guess I'm a designer or an IT engineer.
