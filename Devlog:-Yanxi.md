@@ -134,4 +134,7 @@ Bonus question - was there ever a time you went somewhere and noticed a detail i
 Week 11
 
 What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
-The idea that they strive to hide or weaken the sense of "world boundary" to players is inspriring to me. In our final project now, we let the player starts outside a window of the museum. Players can climb their way in through the window using the geography by the window. 
+The idea that they strive to hide or weaken the sense of "world boundary" to players is inspriring to me. In our final project now, we let the player starts outside a window of the museum. Players can climb their way in through the window using the geography by the window. Now I realized this might now work for the best, for players might rebellliously try an alternative path of going into the woods next to the museum, and they will reach the world boundary (the end of the plane) pretty soon. Now I figure that letting the players start at the middle of jumping off the window edge might be a solution. Also after the landing, they will find out that the height of the window edge is out of reach, so it's impossible for them to jump back. 
+
+Project check-in.  How's it going??
+Doing good. From our experienced gained from the two floors we're working on, it will be easier when it gets to floor 2 & 3. 
