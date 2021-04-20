@@ -8,6 +8,8 @@ Reading: Deus Ex - Making of Mankind Divided
 
 #### 2. Project check-in.  How's it going??
 
+Last week, we replaced the column, wall, and floor tile assets.
+
 # W9 Homework
 
 ### Questions:
