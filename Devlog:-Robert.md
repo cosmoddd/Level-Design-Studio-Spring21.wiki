@@ -2,7 +2,18 @@
 
 **What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?**
 
+We have already applied some of the techniques to the level before I read this document.
+1. We made walls and pillars. Since they are repeated elements of the basic architecture for the game, we made larger set pieces consist of multiple smaller walls and pillars. We did this just to save time as we are replacing the blockout with actual custom pieces. We did not have any concern with optimizations yet. 
+2. The second thing we do is have modified parameters for the material to create variants. We have the 2 different timelines for the levels. The present timeline of the level is almost an identical copy of the past timeline level. But we tweak the  parameters of material of the past timeline level to make it look broken and old. 
+3. We also planned to fit small bits of story everywhere in our levels like they do in the micro apartment in their game. 
+
+Apparently they are dealing with issues within their game such as the scale of space with a third person camera, limitation of console’s graphic power and a larger non-linear level. These problems do not exist at our level, so it is likely we will not use other techniques they mentioned in the document. 
+
+
 **Project check-in.  How's it going??**
+
+I am still working on this level for this week’s playtest. I feel like we have got a lot of things done already. I feel confident the level will work well as a final project. 
+
 
 # Devlog 10
 
