@@ -1,3 +1,13 @@
+#Devlog Week 12
+
+### What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
+
+The idea that jumped out to me; namely because it was a large part of my last career as an actor/stage combatant, but the idea of suspension of disbelief. This idea that you do not need to make everything hyper-realistic because the player will recognize and not question what they are given to some extent is nice. We are using this idea with the seclusion of the city in a mountainside. The logical application of a city secluded this way is troublesome but banking on the suspension of disbelief factor allows for the game to make sense. The same goes for the lit lamps in the tower, we just use the justification of magical light which is allowing us to illuminate the interior more clearly without ruining the feel of abandonment.
+
+### Project check-in.  How's it going??
+
+It feels like its moving. I hope we can transition into the next week smoothly. We misunderstood when the playable version was do and so we crunched last week and overall I feel like we may have either caught up or gotten a bit ahead which is a nice place to be. 
+
 # Devlog Week 11
 
 ### If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
