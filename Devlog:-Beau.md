@@ -1,4 +1,4 @@
-#Devlog Week 12
+# Devlog Week 12
 
 ### What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
 
