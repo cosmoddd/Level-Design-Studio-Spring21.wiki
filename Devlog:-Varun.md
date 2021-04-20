@@ -1,3 +1,17 @@
+**DEVLOG 11**
+
+**Q1.** What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
+
+**Ans.** We are using modules to build our level similar to how Eidos Montreal used them. We are using the modules so that we don't need to stick to the original spiral design of the museum of unlimited growth but rather make our layout more non-linear like a maze. Also in our case, the environment is not so vast that we have to think about repetitions, draw calls, but we do have to think a bit about CPU/GPU load since we are now using scanned assets and realistic water shaders that might increase the load of the scene. 
+
+**Q2.** Project check-in.  How's it going??
+
+**Ans.** We finally decided to stick to a more realistic looking environment after going through testing of low-poly plants, underwater plants, endless ocean, etc. We are still sticking to our stylization and post-processing but we will be playing around more with materials and textures.
+
+
+***
+
+
 **DEVLOG 10**
 
 Look around a room you spend a lot of time in.  Any room will suffice.
