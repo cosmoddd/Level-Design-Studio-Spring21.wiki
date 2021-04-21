@@ -1,3 +1,14 @@
+# Devlog 9: Finals V
+
+1. What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
+
+"Anything that can be repeated should be repeated". Part of the result of having a game set in space is that space stations are very formulaic, so we are reusing the same pipes (hallways), cubes (rooms) and all manner of structure. The trouble is the monotony that results from this, which we side-step by differentiating props and textures... but even those props and textures are in themselves a small handful of repeated textures. We have considered some dynamic loading of scenes (stitching the entire and exist points of aligned scenes to match) so team members work on distinct levels and the program stitch them together, but opted out of it a few weeks later. 
+
+
+2.	Project check-in.  How's it going??
+Better now, getting more to grips with my 3D modelling troubles and created a nice well lit scene based on the aesthetic of concept images from Tarkovsky's Solaris. Sadly this is still consuming a lot of my time and making me late on my devlogs.
+
+
 # Devlog 9: Finals IV
 
 ## Look around a room you spend a lot of time in. Any room will suffice. If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
