@@ -1,3 +1,12 @@
+# Devlog 12
+
+**This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century.  **
+
+**What about now?  What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.**
+
+**Coming on the home stretch of the project, how's it going now?**
+
+
 # Devlog 11
 
 **What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?**
