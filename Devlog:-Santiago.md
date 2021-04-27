@@ -110,3 +110,22 @@ I also like the approach of having spaces that imply characters and their spaces
 **Project check-in.  How's it going?**
 
 The project is going well after our last meeting I have more of a direction to go in terms of lighting so I just have to sit down and work on it for a while to get it right. Additionally, I have to test a way to make the big banner for the theater move and show text. I have an idea for how to do it but i will have to check if it works. 
+
+
+This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century.  What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.
+
+Architecture starts to take on a commercial representation of functional buildings as a architectural importance 
+representational role to show their monetary role and to further reinforce national identity 
+architecture in history comes to be the cultural ethos and its representational role change through time
+
+The temple in greek times is a physical structure that encapsulates the  ethos of democracy and intellectual life
+
+During the Christian church
+
+Palazzo changes the perspective from the church to monarchical figures
+
+Industrial capitalism is the new cultural ethos. based on the production of steam turbines.  
+
+
+What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.
+Coming on the home stretch of the project, how's it going now?
