@@ -139,3 +139,15 @@ The idea that they strive to hide or weaken the sense of "world boundary" to pla
 
 Project check-in.  How's it going??
 Doing good. From our experienced gained from the two floors we're working on, it will be easier when it gets to floor 2 & 3. 
+
+**Week 12**
+
+This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century. 
+What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.
+
+Skyscrapers, from my perspective, represent the modern time architectural paradigm in every way. The aesthetic production, including architecture, media, daily products, always reflect contemporary social stands on technology development progress. I think the technology keywords for 21st century are smart and user-oriented. Instead of “inventing” and getting excited with the emergence of a new technology, we switched our focus more on the optimization of the existing ones. And the optimization lays on smart - more efficient to achieve same functionality, and user-oriented - providing the users with better experience. These two concepts converge onto the design of a skyscraper. The minimalism of the outer appearance implies the emphasis on the functionality, and also the notion of “smart” - simplest design but better result. The heavy use of glass reflects the user-friendly consideration -- designers emphasize more on the interior living experience rather than the exterior practicability. Residents are having better views and daylightings on the inside, while it is causing light pollution on the outside. 
+
+
+Coming on the home stretch of the project, how's it going now?
+
+We are focusing more on the first floor and basement, because the time is running out and these two floors are good representatives of the contrast of different environment styles in the game. 
