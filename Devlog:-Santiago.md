@@ -114,6 +114,8 @@ The project is going well after our last meeting I have more of a direction to g
 
 This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century.  What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.
 
+I think no real building defines the current architectural paradigm. I feel that many buildings erected today are more of an homage to different styles of the past so you might say that the current paradigm is one of reflection and appreciation for what came before. This appreciation of what came before but repurposed for our modern needs is seen everywhere. The desire to preserve yet update drives this movement. Buildings in cities around the world are repurposed, the facades stay intact while their interiors are gutted and modernized.
+
 Architecture starts to take on a commercial representation of functional buildings as a architectural importance 
 representational role to show their monetary role and to further reinforce national identity 
 architecture in history comes to be the cultural ethos and its representational role change through time
