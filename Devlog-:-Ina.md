@@ -1,3 +1,16 @@
+## Devlog 12
+
+**This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century. What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?**
+
+Personal opinion, compared with the past, I feel like the architectural paradigm for our present-day has less connection between material, image, and meaning. In the past, the materials that the people used for architecture were more representing their lives. They choose the materials that they can find in their area and they build the buildings that have meaning like a mythical way. Today, people build the architectures with materials and design for practical purposes. 
+
+The difference from the past is that the development of science and technology is affecting architecture. For example, air conditioners, elevators, and artificial materials made the world have less influence on the environment which made people get away from the regional custom. 
+
+**Coming on the home stretch of the project, how's it going now?**
+I think it's taking more than I thought. I was planning to finish the second floor until last week but I couldn't. I'm planning to finish it before this week and start playtesting as many as I can.
+I also going to reduce the mesh sizes of the models so that I can make the game lighter.
+I need to reduce the texture size too but I'm kind of scared to touch the texture yet. So I'm thinking to do this later.
+
 ## Devlog 11
 
 **What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?**
