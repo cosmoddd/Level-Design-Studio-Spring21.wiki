@@ -91,5 +91,14 @@ Eidos Montreal’s approach to the city is particularly interesting. Now this wo
 In terms of the final it’s going okay. Slightly slower than I would like since baking lights into the mesh is still giving me quite a few issues. Hopefully I get them resolved this week though.
 
 
+**Devlog #12**
+
+
+I think current paradigm, and definitely the one I see the most often both here and back home is the high rise residential/office building. At Least in India with the ever growing middle class the demand for slightly upscale high rise apartments are pretty high, usually pretty soon after a place becomes primarily residential office spaces move into the area as well. Both of these building types look eerily similar, with very few material differences in construction. 
+
+In terms of my final project, getting the lights to look good in the rooms and hallways not affected by the sunlight from the window is getting to be quite the challenge. Overall I think I’m in a decent spot just need to be able to put in some time to finalize the lighting situation and I should be good to go. 
+
+
+
 
 
