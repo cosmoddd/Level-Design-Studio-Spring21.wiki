@@ -7,7 +7,9 @@ First of all, skyscrapers are required to hold vast amount of resource and perso
 Second, represented by their name, skyscrapers are utilizing the sky. At certain point, we started to notice the consequences of our actions. We are beyond leaving problems for next generations to solve (*whisper* although we are still doing that) and started to realize that the horrendous speed of industrialization will stretch our cities way too wide, and take way too much space. Skyscrapers are a perfect representation of increasing population and requirement of workers the current society has.
 Third, quick question, have you ever taken a look at Manhattan from the sky, or from Brooklyn across the East River? Have you ever seen as the sun rises and falls, the skyscrapers would reflect the shimmer of the sun; As cloud and storm approach, you can feel the same coldness from the reflection of the sky; As night falls, the skyscrapers would shine as bright as if it’s day. Skyscrapers have unique facades that reflect the time of the day. Living in a society where everyone has to be on the clock, instead of installing clocks everywhere, I believe that skyscrapers act as a beautiful alternative solution.
 
-#2: I'm still working on modeling. It's easy to find a model for your everyday object. But it's not so easy when you want a specific art style. However, I still believe we could make the final deadline. The only concern I currently have is related to some technical problems with baking light maps in Unity. I might take a look at the recordings before asking questions.
+#2: Coming on the home stretch of the project, how's it going now?
+
+I'm still working on modeling. It's easy to find a model for your everyday object. But it's not so easy when you want a specific art style. However, I still believe we could make the final deadline. The only concern I currently have is related to some technical problems with baking light maps in Unity. I might take a look at the recordings before asking questions.
 
 
 # Week 12
