@@ -82,3 +82,19 @@ In my home, hidden behind a drape of curtains is a dining room that isn’t a di
 Devlog Entry 11:
 
 When building my cave environment, I use the instantiation technique as explained in the Deux Ex / Eidos text about world-building.  By choosing from a small library of assets, I'll repetitively use the same objects to build the environments but adjust the basic parameters of the objects to give the illusion of variation.  Such as scaling and or rotating an object in different positions, or intentionally stacking or "melding" the objects together closely; giving the appearance of a bigger or different object when really it's just 2 of the same repeated objects.  Instantiation is a technique I'm quite familiar with and use all the time in my work.  In addition to this, I'm also familiar with their other points of discussion such as designing navigable 3D spaces which in many ways break the laws of architecture for the sake of gameplay or working with workaround techniques to optimize CPU and GPU performance.  Although I did find the technique of compressed texture mapping useful.  I'll have to consider using the 2 UVs method next time around.  In terms of my progress for my project, I'm making good timing.  I'm nearly finished creating the entire cave area play space in which I'll be posting screenshots in the blocktober channel.  I've also made all the appropriate feedback changes from our last meeting in the ceremonial chamber of the cave, and have continued to playtest and build the rest of the cave.  I'm expecting to have the entire layout finished by Thursday and begin adding polish, adjustments to lighting, and decoration in the cave along with all the dungeon mechanics the cave will have.  I'm feeling positive about my work :)
+
+Devlog Entry 12:
+
+In this day and age, the new buildings that represent our current architectural paradigm are the "modern building" styles.  These structures are characterized by their simplicity and heavy use of geometric shapes as well as treating walls as a window.  Or in some cases, a window as a wall.  Some of these structures can look complex, twisted, or angled.  Below are some examples of modern style buildings:
+
+![Modern Building](https://study.com/cimages/videopreview/videopreview-full/r6ygar0zui.jpg)
+
+![Modern BUilding 2](https://mk0travelawayrru2xew.kinstacdn.com/wp-content/uploads/2018/07/contemporary-architecture-vienna.jpg)
+
+![Modern Building 3](https://www.designlimitededition.com/wp-content/uploads/2019/08/Here-Are-The-Contemporary-Buildings-That-Redefined-Recent-Architecture-FT.jpg)
+
+As in the images above, there is a heavy emphasis on geometrical shapes; making the structure more of an art piece or monument to its surroundings.  The structures are often smooth, blocky, or curvy.  And make use of different material surfaces that are more design choices than a structural function.  Whenever I look at these structures, the word "geometry" comes to mind.  They feel like a computer-generated structure from a 3D modeling program made manifest in the real world.  Their shape doesn't contribute to the function of the building.  But rather, create a spectacle for onlookers to observe and admire.  As an up-and-coming paradigm, when houses are torn down to make way to this new kind of structure, the older homes seem out of place and this new style seems alien or futuristic.  Perhaps there will be a time when all buildings will be made this way until a time a new paradigm is realized.  
+
+![Modern Building 4](https://cdn.archilovers.com/projects/c_383_c5435876-a6f4-42ca-818e-97d7bdf11c79.jpg)
+
+As for the progress on my level, with the overall cave dungeon layout completed, I now only have to add the mechanics to which to make the area playable as well as add some more props and polish to complete the map.  I'm nearly finished and look forward to showing it off :) 
