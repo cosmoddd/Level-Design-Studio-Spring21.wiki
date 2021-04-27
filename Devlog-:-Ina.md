@@ -7,6 +7,7 @@ Personal opinion, compared with the past, I feel like the architectural paradigm
 The difference from the past is that the development of science and technology is affecting architecture. For example, air conditioners, elevators, and artificial materials made the world have less influence on the environment which made people get away from the regional custom. 
 
 **Coming on the home stretch of the project, how's it going now?**
+
 I think it's taking more than I thought. I was planning to finish the second floor until last week but I couldn't. I'm planning to finish it before this week and start playtesting as many as I can.
 I also going to reduce the mesh sizes of the models so that I can make the game lighter.
 I need to reduce the texture size too but I'm kind of scared to touch the texture yet. So I'm thinking to do this later.
