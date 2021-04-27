@@ -4,6 +4,7 @@
 Personally, I think the architectural paradigm that most represents present day is the use of glass to create tall and tall sky piercing ladders to heaven. While the material properties of glass started as a means to cut a hole of visibility in stone masonry, the production of stronger and lighter materials changed the dynamic. As construction materials became stronger and lighter, buildings pierce higher into the sky. It seems to me that at some point architects unshackled themselves from creating buildings asking how they can recreate the heavy symbolism of masonry to embracing the fact that class is an inherently lightweight material. As buildings extended further into the sky, the near-endless views of glass created an architecture that allowed occupants to feel like they are in the air, inching ever so closely to the heavens.
 
 **Coming on the home stretch of the project, how's it going now?**
+
 Much better now, Struggling less with 3D modelling. An aesthetic and design principle for the game is finally starting to form. It feels like the project is now just beginning.
 
 
