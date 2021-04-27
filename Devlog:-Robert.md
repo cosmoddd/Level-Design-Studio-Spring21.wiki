@@ -1,10 +1,14 @@
 # Devlog 12
 
 **This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century.**
-
 **What about now?  What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.**
 
+I would say the skyscraper as a broad type is an architectural paradigm of the previous 20 years. The skyscrapers in this case are defined as building among the tallest 10 buildings when they were built. The building cost is usually so high that it would not justify its pure commercial benefits. They were built to showcase the strength of the country, city, and company behind them. They usually look distinct as part of the city skyline. They mostly serve as tourist attractions and expensive office spaces. They are similar to the turbine factory as they serve actual building functions but more importantly, they are advertisements. Since they have to be built so tall, they mainly use steel frames. These skyscrapers are built possible because of the recent development of high-speed elevators, wind-resistant structures, etc. 
+
+
 **Coming on the home stretch of the project, how's it going now?**
+
+The final project is going well. We finished all the levels with new walls and grounds. The things left to finish are filling the place with props and doing light passes.
 
 
 # Devlog 11
