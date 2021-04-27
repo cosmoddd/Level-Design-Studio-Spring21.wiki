@@ -6,13 +6,14 @@ This video talks about architectural paradigms - the Greek temple the architectu
 
 I believe the skyscraper represents the architectural paradigm of the present day, both from it's exterior appearance and its interior construction. It is a testament to our building power today, with many skyscrapers reaching dizzying heights. Despite the immense size of these structures that loom in cities, there is a certain delicateness that is built into them, as they make heavy use of nearly entirely glass exteriors all the way up. 
 
+Aesthetically, this does a few things. The first is that the building on the exterior appears to be a testament to this building strength, to use glass rather than stone or even metal as the most prominent feature. Skyscrapers carry a certain lightness to them, and in the case where the glass utilized is blue-toned, it emulates the sky and the clouds in colour and in reflection during daylight hours. 
+
 In the night as well, it does mirror this vision we have of the sky, pinpricks of light shining through some windows depending on which spaces are currently being utilized. Like stars they shine out of the darkened exterior, and perhaps ironically contribute to the light pollution that makes seeing true stars a greater difficulty for city dwelling individuals. 
 
 On the interior, the sensibility of the building in condominiums is all about presenting a refined image to the public. Each unit is constructed to similar specifications in material, in color, and in how the space is filled. All the grandeur of the exterior is packed into small boxes inside, changing the fluidity into something confined. The same goes for office spaces, which often further subdivide the space with cubicles, and hotels which follow a a similar formulaic structure on the interior for any living spaces. 
 
 ![](https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/17530_500x650.jpg)
 
-Aesthetically, this does a few things. The first is that the building on the exterior appears to be a testament to this building strength, to use glass rather than stone or even metal as the most prominent feature. Skyscrapers carry a certain lightness to them, and in the case where the glass utilized is blue-toned, it emulates the sky and the clouds in colour and in reflection during daylight hours. 
 
 
 
