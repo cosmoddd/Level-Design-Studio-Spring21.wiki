@@ -1,3 +1,33 @@
+**DEVLOG 12**
+
+This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century.
+
+**Q1.** What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.
+
+**Ans.** I think a lot of the buildings and architectural styles we saw in the video were a result of the culture in those places, at those time periods. So, I think that the building that represents our modern day will definitely be a skyscraper. Their vast tall heights and rising floors perfectly represent our modern capitalism based corporate hierarchy, where taller is better and the ones at the topmost levels have everyone / everything 'beneath' them. But even in skyscrapers, in terms of style I specifically want to point out at the towers that have been inspired from nature and biological structures.
+Example 1-
+![](https://qph.fs.quoracdn.net/main-qimg-a9e1ebde41ad1d6dca49726008653f00.webp)
+
+The Burj Khalifa was inspired from a regional desert flower along with traditional Islamic architectural styles.
+
+Example 2-
+![](https://i0.wp.com/londontopia.net/wp-content/uploads/2015/06/The-Gherkin_safra-group.jpg)
+
+The Gherkin in London was inspired from Sponges and Sea Anemones which helps in the circulation and ventilation of air within the building.
+
+Example 3-
+![](https://images.adsttc.com/media/images/5e53/d106/6ee6/7e16/8000/0050/slideshow/45306693912_6749ea5480_o.jpg?1582551289)
+
+The Lakhta Center in Saint Petersburg, Russia is inspired from the particular phenomenon of soft free-flowing water turning into hard crystalline ice. It uses a similar double layered structure for insulation against the extreme climate of Russia
+
+**Q2.** Coming on the home stretch of the project, how's it going now?
+
+**Ans.** Yeah the project is going well. The module pieces have helped us a lot and so we are still experimenting with different layouts to see what will work best. Will has also started adding in PBR materials at certain sections which retains the clean minimalist look of the structures but also adds some noise to them. The feedback we got last Tuesday helped us in pointing out that the structure in itself was great to look at and walk around and so we are deciding to keep it simple like that instead of populating it with more foliage
+
+
+***
+
+
 **DEVLOG 11**
 
 **Q1.** What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
