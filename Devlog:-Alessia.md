@@ -1,3 +1,14 @@
+# Week 13 Devlog #
+
+This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century. 
+**What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.**
+
+**Coming on the home stretch of the project, how's it going now?**
+I think the biggest thing that stands out to me is that no matter how many things we add to the world, it still feels very empty at times. It makes me realize just how many items there are even just in my own room in real life, and we're multiplying that over a much larger scale both indoors and outdoors. I think as a team we are moving in the right direction, but at a slower rate than we had intended. Sketchfab is an absolute lifesaver in this regard, as there's not a chance we'd be able to custom make every model for this game. 
+
+The biggest hurdle to overcome has been lighting. The transition from outdoor to indoor lighting has been a large  task that we are slowly overcoming. The interior of the temple is much better lit now, but some of the buildings could still use some work to make them feel a little more cohesive with the rest of the lighting scheme. 
+
+
 # Week 12 Devlog #
 
 **What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?**
