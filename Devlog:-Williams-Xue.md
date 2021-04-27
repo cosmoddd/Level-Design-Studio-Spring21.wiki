@@ -11,7 +11,7 @@ I think the apartments and ordinary residential buildings represent the architec
 
 #### 2. Coming on the home stretch of the project, how's it going now?
 
-Last week, 
+Last week, we expand our tutorial levels to 6 chapters. We're mainly configuring the tutorial logic. For example, when/where to lock/unlock the player's ability and teach it.
 
 # W10 Homework
 
