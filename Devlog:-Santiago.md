@@ -112,22 +112,10 @@ I also like the approach of having spaces that imply characters and their spaces
 The project is going well after our last meeting I have more of a direction to go in terms of lighting so I just have to sit down and work on it for a while to get it right. Additionally, I have to test a way to make the big banner for the theater move and show text. I have an idea for how to do it but i will have to check if it works. 
 
 
-This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century.  What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.
+## Devlog 12
+**This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century.  What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present-day?  Riff away.**
 
-I think no real building defines the current architectural paradigm. I feel that many buildings erected today are more of an homage to different styles of the past so you might say that the current paradigm is one of reflection and appreciation for what came before. This appreciation of what came before but repurposed for our modern needs is seen everywhere. The desire to preserve yet update drives this movement. Buildings in cities around the world are repurposed, the facades stay intact while their interiors are gutted and modernized.
+I think no real building defines the current architectural paradigm. I feel that many buildings erected today are more of an homage to different styles of the past so you might say that the current paradigm is one of reflection and appreciation for what came before. This appreciation of what came before but repurposed for our modern needs is seen everywhere. The desire to preserve yet update drives this movement. Buildings in cities around the world are repurposed, the facades stay intact while their interiors are gutted and modernized. I guess what I'm getting at is that the current architectural movements are ones of adaptation and flexibility. They bring the past into modern contexts adapting it to fit current needs and new structures take knowledge of the past to create space that maximizes its utility.
 
-Architecture starts to take on a commercial representation of functional buildings as a architectural importance 
-representational role to show their monetary role and to further reinforce national identity 
-architecture in history comes to be the cultural ethos and its representational role change through time
-
-The temple in greek times is a physical structure that encapsulates the  ethos of democracy and intellectual life
-
-During the Christian church
-
-Palazzo changes the perspective from the church to monarchical figures
-
-Industrial capitalism is the new cultural ethos. based on the production of steam turbines.  
-
-
-What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.
 Coming on the home stretch of the project, how's it going now?
+It's going ok. Managing time between this project and my other classes has been hard but I think we are making great progress towards the end look of our mall. There are still a few key details I want to iron out in the lighting to really convey the feeling we want. Apart from that, I think just some minor updates here and there to really polish the space up is our main objective. 
