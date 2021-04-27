@@ -1,3 +1,19 @@
+# Devlog Week 13
+This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century. 
+What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.
+
+In all honesty, I don't think there is an architectural paradigm for our present day- namely because the way human beings exist in and designate space differs drastically across cultures. While iconic structures such as Greek Temples and cathedrals have certainly influenced the architecture of their periods and beyond, I remain critical about how architectural historical consciousness is informed by colonialism and imperialism. 
+
+The thesis of western modern architecture was to create an "international" style, yet another attempt at proclaiming the myth of their own supposed perfection, while leveraging freshly stolen wealth to continue the colonization of cityscapes worldwide. While I'm not a fan of the simile, [Hewitt's point](https://www.archdaily.com/906063/modernism-the-international-style-that-wasnt) says it all: "Putting flat roofs on a building in Bangladesh or central Africa to get kudos from critics in New York or London is as silly as wearing a grass skirt to go whale watching in Nome, yet many young architects will do just that in the name of Modernism— at least until they understand what that term really means."
+
+Coming on the home stretch of the project, how's it going now?
+
+As we continue to work, it  can sometimes feel like the more time I spend working on the level, the more there is to do. Partly because the world we're constructing feels so vast with a combination of the town, temple, and the space in which they are situated in. That being said, I'm really proud of the work we've done and I'm excited to continue exploring the possibilities of lighting (which is also definitely one of our biggest hurdles). TLDR; challenges are fun!
+
+# Devlog Week 12
+
+
+
 # Devlog Week 11
 Upon first entering my small apartment, the first thing one usually notices is my massive monitor. Space is limited, and so my desk is almost totally adjacent to the foyer. The classic comment I hear when I invite a new friend over is "Yep, you're a game designer".
 
