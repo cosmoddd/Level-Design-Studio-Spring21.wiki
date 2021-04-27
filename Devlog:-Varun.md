@@ -22,7 +22,7 @@ The Lakhta Center in Saint Petersburg, Russia is inspired from the particular ph
 
 **Q2.** Coming on the home stretch of the project, how's it going now?
 
-**Ans.** Yeah the project is going well. The module pieces have helped us a lot and so we are still experimenting with different layouts to see what will work best. Will has also started adding in PBR materials at certain sections which retains the clean minimalist look of the structures but also adds some noise to them. The feedback we got last Tuesday helped us in pointing out that the structure in itself was great to look at and walk around and so we are deciding to keep it simple like that instead of populating it with more foliage
+**Ans.** Yeah the project is going well. The module pieces have helped us a lot and so we are still experimenting with different layouts to see what will work best. Will has also started adding in PBR materials at certain sections which retains the clean minimalist look of the structures but also adds some noise to them. The feedback we got last Tuesday helped us in pointing out that the structure in itself was great to look at and walk around and so we are deciding to keep it simple like that instead of populating it with more foliage like we were planning earlier.
 
 
 ***
