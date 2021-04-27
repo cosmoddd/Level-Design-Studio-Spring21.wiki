@@ -1,3 +1,13 @@
+# Week 12 - Glass and Steel
+
+### This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century. What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.
+
+Hmm, that's a good question haha. I guess I'm a little hard pressed to think of a specific building type / paradigm that represents the entirety of this era, since it is a bit difficult to take a step back from the time you're living in. I'm sure years from now it'll be much easier to look back on this time to figure it out. My thoughts to tend to go towards more of a digital paradigm as my first instinct actually, since the internet is such a prominent part of society now. It goes against the idea of it being an architectural thing, but if the internet were physical, it would be that for sure.
+
+### Coming on the home stretch of the project, how's it going now?
+
+It's coming along, once again got a lot on my plate as we crunch a bit towards the end of the semester, but as the models and aesthetics all finally come together fully it'll finally feel like a completed space. Already as we put more items around the area, looking from one end of the kitchen counter and seeing all the stuff on the other side is really cool! At the moment, we're working mostly on refining the levels and especially with a tutorial, trying to make it clear and polished.
+
 # Week 11 - Deus Ex
 
 ### What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work? Or, what would you want to apply from their approach?
