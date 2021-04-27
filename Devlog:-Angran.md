@@ -1,3 +1,15 @@
+# Week 13
+#1: What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.
+
+There’s actually a term for this-Contemporary architecture. Unfortunately, just like many other “contemporary” categories from various fields of study, Contemporary architecture is described to have no “dominant style.” When I googled it, you can see postmodernism, organic, high-tech, complementary, etc. We are beyond the point of “form follows function,” as architects has the freedom and capability to express themselves. One thing is clear, however, is that these buildings have to be achieved in and only in 21st century. Therefore, comparing with all the eras before us, I think Skyscrapers are the best representation of current architecture.
+Above everything else, while skyscrapers appeared more than a century ago, the reasons why skyscrapers have become the common sight of every major city are: 1. Computer-aided design 2. Usage of vertical space 3. Its representation of info-era.
+First of all, skyscrapers are required to hold vast amount of resource and personale, which means no errors allowed. Architects need a trustworthy tool to simulate the physics, and only a machine capable of computing millions of times has the capacity of doing so. Without computer, none of these would be achievable in the first place. 
+Second, represented by their name, skyscrapers are utilizing the sky. At certain point, we started to notice the consequences of our actions. We are beyond leaving problems for next generations to solve (*whisper* although we are still doing that) and started to realize that the horrendous speed of industrialization will stretch our cities way too wide, and take way too much space. Skyscrapers are a perfect representation of increasing population and requirement of workers the current society has.
+Third, quick question, have you ever taken a look at Manhattan from the sky, or from Brooklyn across the East River? Have you ever seen as the sun rises and falls, the skyscrapers would reflect the shimmer of the sun; As cloud and storm approach, you can feel the same coldness from the reflection of the sky; As night falls, the skyscrapers would shine as bright as if it’s day. Skyscrapers have unique facades that reflect the time of the day. Living in a society where everyone has to be on the clock, instead of installing clocks everywhere, I believe that skyscrapers act as a beautiful alternative solution.
+
+#2: I'm still working on modeling. It's easy to find a model for your everyday object. But it's not so easy when you want a specific art style. However, I still believe we could make the final deadline. The only concern I currently have is related to some technical problems with baking light maps in Unity. I might take a look at the recordings before asking questions.
+
+
 # Week 12
 #1: What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
 
