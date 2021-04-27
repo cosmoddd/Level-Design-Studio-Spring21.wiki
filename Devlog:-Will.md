@@ -1,3 +1,20 @@
+### 04.27
+# Hays - Dialectics of Glass and Steel
+
+_This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century.
+What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away._
+
+Hays mentions the idea that these architectural paradigms were arrived at through their relationship to the prevailing social or cultural zeitgeist in Europe at the time. The cathedral is the architectural paradigm of the Medieval period because of it's relationship to the Church, the seat of power. The palazzo, because of it's association with the aristocracy. The turbine factory served as an icon of modern capitalism. So following that logic, if there is an architectural paradigm for our current moment it must have some relationship to whatever social or cultural force holds sway (in the global West) right now. I once had a college professor who once proclaimed that the zeitgeist of the contemporary moment is plurality itself. That the outstanding characteristic of our culture is it's very lack of a singular, normalizing feature. So the same could be said about the architectural paradigm of our present day: that it is a paradigm of multiplicity, complexity, fluidity. A paradigm of meshes, networks, and topologies. It's difficult to see the edges of things these days.
+
+This is the Blur Building, a pavilion at the 2002 Swiss Expo designed by Diller Scofidio + Renfro:
+![](https://cdn.sanity.io/images/q2tdbkqz/production/4ef0d451dcc8a25cee6abf2a9a3aae1a7c39eac4-2949x1467.jpg?w=1500&fit=max&q=90)
+[https://dsrny.com/project/blur-building](https://dsrny.com/project/blur-building)
+
+_Coming on the home stretch of the project, how's it going now?_
+
+It's going pretty well. We've got a good thing going with the modules. I think we've arrived at a much more interesting layout than the original spiral, and this way we can lean on the level structure itself to provide interest, rather than worrying about filling it with "content" or props or whatever. People seem to be responding really positively to the minimal, restrained approach to the visuals and it's been an interesting challenge figuring out how to do "realistic" materials that don't interfere too much with that sensation. I think we've landed on a good approach: I'm using PBR materials but then either completely removing the albedo texture and just using a flat color, or photoshopping the albedo to be really low-contrast and desaturated. It's creating a nice look where the space still looks "abstract" but you're also getting those nice specular effects and you've got normal and height maps adding texture and detail. It also allows us to use otherwise very disparate-looking materials side by side. 
+
+
 ### 04.20
 # Deus Ex - Making of Mankind Divided
 
