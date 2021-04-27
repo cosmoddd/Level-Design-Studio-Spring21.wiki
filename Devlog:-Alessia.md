@@ -1,9 +1,19 @@
 # Week 13 Devlog #
 
 This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century. 
+
 **What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.**
 
+I believe the skyscraper represents the architectural paradigm of the present day, both from it's exterior appearance and its interior construction. It is a testament to our building power today, with many skyscrapers reaching dizzying heights. Despite the immense size of these structures that loom in cities, there is a certain delicateness that is built into them, as they make heavy use of nearly entirely glass exteriors all the way up. 
+
+![](https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/17530_500x650.jpg)
+
+Aesthetically, this does a few things. The first is that the building on the exterior appears to be a testament to this building strength, to use glass rather than stone or even metal as the most prominent feature. Skyscrapers carry a certain lightness to them, and in the case where the glass utilized is blue-toned, it emulates the sky and the clouds in colour and in reflection during daylight hours. 
+
+
+
 **Coming on the home stretch of the project, how's it going now?**
+
 I think the biggest thing that stands out to me is that no matter how many things we add to the world, it still feels very empty at times. It makes me realize just how many items there are even just in my own room in real life, and we're multiplying that over a much larger scale both indoors and outdoors. I think as a team we are moving in the right direction, but at a slower rate than we had intended. Sketchfab is an absolute lifesaver in this regard, as there's not a chance we'd be able to custom make every model for this game. 
 
 The biggest hurdle to overcome has been lighting. The transition from outdoor to indoor lighting has been a large  task that we are slowly overcoming. The interior of the temple is much better lit now, but some of the buildings could still use some work to make them feel a little more cohesive with the rest of the lighting scheme. 
