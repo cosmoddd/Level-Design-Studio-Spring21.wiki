@@ -1,4 +1,37 @@
 ***
+## Week 13 Devlog Final
+### This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century. What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?  Riff away.
+The architectural paradigms not only change according to the evolution of materials and technology, but also according to the location and social form.
+For example, in the Soviet Union in the 1960s, in order to solve the housing problem of the working class, the Soviet government launched a campaign to build a large number of Khrushchyovka buildings. These Khrushchyovka buildings are low-cost, concrete-paneled or brick three- to five-storied apartment building.
+And this architectural form has spread to many places in the world, especially eastern Europe under the Soviet government, and country like China that has a close relationship with the Soviet Union.
+Until now, these countries still have a large number of Khrushchyovka-style buildings. Although Khrushchyovka is not valued by modern architectural theory, this kind of architecture does exist as an architectural paradigm in many parts of the world.
+
+![赫鲁晓夫楼（Khrushchyovka）](https://user-images.githubusercontent.com/56196639/116240209-286b8480-a796-11eb-896f-babf95220d82.jpg)
+
+
+
+### Coming on the home stretch of the project, how's it going now?
+We have completed the production of the space station scene and are connecting the game part of the brutalist architecture with the space station part.
+We are currently debugging the post processing and texture of the space station scene. We changed the rendering pipeline to the universal render pipeline, so now there are some bugs in ambient occlusion, and we are trying to solve these problems.
+
+![2021-04-26_002227](https://user-images.githubusercontent.com/56196639/116241570-9b292f80-a797-11eb-82b5-5cbe6efa24b6.jpg)
+
+![2021-04-26_002633](https://user-images.githubusercontent.com/56196639/116241581-9f554d00-a797-11eb-8cfc-20b47d3afe4b.jpg)
+
+![2021-04-26_002657](https://user-images.githubusercontent.com/56196639/116241585-9fede380-a797-11eb-90e9-d42fcad0ac78.jpg)
+
+![微信图片_20210427202611](https://user-images.githubusercontent.com/56196639/116241587-9fede380-a797-11eb-8c82-041fbbe65ca9.png)
+
+
+
+
+
+
+
+
+
+
+***
 ## Week 12 Devlog Final
 ### What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
 I think the process of making a game is a process of intellectual competition between the designer and the player. Once the player finds the traces of the designer, such as the "world boundaries" described by Eidos Montreal, the designer can be said to have been defeated by the player.
