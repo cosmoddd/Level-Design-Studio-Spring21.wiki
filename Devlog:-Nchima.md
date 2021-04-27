@@ -1,4 +1,13 @@
-# Devlog 9: Finals V
+# Devlog 12: Finals VI
+**This video talks about architectural paradigms - the Greek temple the architectural paradigm for Antiquity, the cathedral for medieval times, the palazzo for the Renaissance, the turbine factory for the turn of the 20th century. What about now? What building (specific or broad type) do you think represents the architectural paradigm for our present day?**
+
+Personally, I think the architectural paradigm that most represents present day is the use of glass to create tall and tall sky piercing ladders to heaven. While the material properties of glass started as a means to cut a hole of visibility in stone masonry, the production of stronger and lighter materials changed the dynamic. As construction materials became stronger and lighter, buildings pierce higher into the sky. It seems to me that at some point architects unshackled themselves from creating buildings asking how they can recreate the heavy symbolism of masonry to embracing the fact that class is an inherently lightweight material. As buildings extended further into the sky, the near-endless views of glass created an architecture that allowed occupants to feel like they are in the air, inching ever so closely to the heavens.
+
+**Coming on the home stretch of the project, how's it going now?**
+Much better now, Struggling less with 3D modelling. An aesthetic and design principle for the game is finally starting to form. It feels like the project is now just beginning.
+
+
+# Devlog 11: Finals V
 
 1. What techniques did Eidos Montreal use to design the world of Mankind Divided that you are applying to your own work?   Or, what would you want to apply from their approach?
 
@@ -10,7 +19,7 @@
 Better now, getting more to grips with my 3D modelling troubles and created a nice well lit scene based on the aesthetic of concept images from Tarkovsky's Solaris. Sadly this is still consuming a lot of my time and making me late on my devlogs.
 
 
-# Devlog 9: Finals IV
+# Devlog 10: Finals IV
 
 ## Look around a room you spend a lot of time in. Any room will suffice. If someone were to go in that room, name one or two items that they might see that would give an indication of who lives there.   (example: pictures, plants, musical instrument, posters, old jacket, singing fish, etc)
 I would pick my room. An off-campus student housing building deliberately built with students in mind. You can tell that from the moment you walk into the apartment; there is no common area (a living room of sorts) simply a kitchenette, 3 doors leading into two bedrooms and a bathroom. Everything has a function. Walking into one of the bedrooms, the first thing you notice is a desk with an "ergo" chair. 
